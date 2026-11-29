@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-11-28T10:56:35.206Z",
+  "generatedAt": "2026-11-29T11:03:24.170Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -2118,7 +2118,7 @@
           "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-11-28T10:51:04.294Z"
+      "refreshedAt": "2026-11-29T10:57:28.449Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -3078,7 +3078,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-11-28T10:55:10.974Z"
+      "refreshedAt": "2026-11-29T11:01:43.742Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -3090,7 +3090,7 @@
         "Kimya"
       ],
       "archiveIndex": "media/my-teachers/ferrum/index.json",
-      "videoCount": 1193,
+      "videoCount": 1192,
       "playlistCount": 46,
       "archiveComplete": true,
       "playlists": [
@@ -4303,7 +4303,7 @@
           "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-11-28T10:55:33.616Z"
+      "refreshedAt": "2026-11-29T11:02:10.638Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -6529,7 +6529,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-11-28T10:55:42.371Z"
+      "refreshedAt": "2026-11-29T11:02:20.871Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -9048,7 +9048,7 @@
           "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-11-28T10:55:52.070Z"
+      "refreshedAt": "2026-11-29T11:02:32.239Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9917,7 +9917,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-11-28T10:56:00.490Z"
+      "refreshedAt": "2026-11-29T11:02:42.322Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10746,7 +10746,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-11-28T10:56:02.697Z"
+      "refreshedAt": "2026-11-29T11:02:44.832Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10759,7 +10759,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2321,
+      "videoCount": 2323,
       "playlistCount": 53,
       "archiveComplete": true,
       "playlists": [
@@ -11580,6 +11580,20 @@
       ],
       "videos": [
         {
+          "id": "oub-30wg-Hc",
+          "title": "ÖSYM Böyle Soruyor | 10. Sınıf 1. Tema Türkçe Bağlam Temelli Soru Çözümü",
+          "url": "https://www.youtube.com/watch?v=oub-30wg-Hc",
+          "thumbnail": "https://i.ytimg.com/vi/oub-30wg-Hc/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
+          "id": "RaDZn4cfK70",
+          "title": "Paragrafa Nasıl Çalışılır? 14 Günlük Başlangıç Programı",
+          "url": "https://www.youtube.com/watch?v=RaDZn4cfK70",
+          "thumbnail": "https://i.ytimg.com/vi/RaDZn4cfK70/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
           "id": "wwCXgOFToDQ",
           "title": "SIFAT (ÖN AD) SORU ÇÖZÜMÜ | Meşakkat Dil Bilgisi",
           "url": "https://www.youtube.com/watch?v=wwCXgOFToDQ",
@@ -11648,23 +11662,9 @@
           "url": "https://www.youtube.com/watch?v=6lHBTxMqvAI",
           "thumbnail": "https://i.ytimg.com/vi/6lHBTxMqvAI/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "FAJ0rVKFIrM",
-          "title": "11.SINIF 1.DÖNEM 1.YAZILI SORULARI / 2.Prova / ORTAK SINAV",
-          "url": "https://www.youtube.com/watch?v=FAJ0rVKFIrM",
-          "thumbnail": "https://i.ytimg.com/vi/FAJ0rVKFIrM/hqdefault.jpg",
-          "channel": "Deniz Hoca"
-        },
-        {
-          "id": "Z84ZpW80MUY",
-          "title": "9.SINIF 1.DÖNEM 1.YAZILI SORULARI / Maarif Modeli / 2.Prova",
-          "url": "https://www.youtube.com/watch?v=Z84ZpW80MUY",
-          "thumbnail": "https://i.ytimg.com/vi/Z84ZpW80MUY/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-11-28T10:56:35.202Z"
+      "refreshedAt": "2026-11-29T11:03:24.166Z"
     }
   }
 }
