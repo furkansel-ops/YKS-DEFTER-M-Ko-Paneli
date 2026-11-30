@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-11-29T11:03:24.170Z",
+  "generatedAt": "2026-11-30T12:21:10.407Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -16,7 +16,7 @@
         "Geometri"
       ],
       "archiveIndex": "media/my-teachers/eyup-b/index.json",
-      "videoCount": 4252,
+      "videoCount": 4253,
       "playlistCount": 38,
       "archiveComplete": true,
       "playlists": [
@@ -625,7 +625,7 @@
           "id": "PLXH23KK5BEgk",
           "title": "2027 YKS REHBERLİK",
           "url": "https://www.youtube.com/playlist?list=PLXH23KK5BEgk",
-          "videoCount": 18,
+          "videoCount": 19,
           "videos": [
             {
               "id": "6-FykvTaYQo",
@@ -751,6 +751,13 @@
               "title": "Hızlanmanın Formülü | Sorular ,Arayışlar",
               "url": "https://www.youtube.com/watch?v=1nuBIdjhECM",
               "thumbnail": "https://i.ytimg.com/vi/1nuBIdjhECM/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "77wjmkEeeOs",
+              "title": "Deneme Nasıl Çözülür Nasıl Çözülmez? Sonuna Kadar Dinle",
+              "url": "https://www.youtube.com/watch?v=77wjmkEeeOs",
+              "thumbnail": "https://i.ytimg.com/vi/77wjmkEeeOs/hqdefault.jpg",
               "channel": "Eyüp B. Matematik Geometri"
             }
           ],
@@ -2034,6 +2041,13 @@
       ],
       "videos": [
         {
+          "id": "77wjmkEeeOs",
+          "title": "Deneme Nasıl Çözülür Nasıl Çözülmez? Sonuna Kadar Dinle",
+          "url": "https://www.youtube.com/watch?v=77wjmkEeeOs",
+          "thumbnail": "https://i.ytimg.com/vi/77wjmkEeeOs/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
           "id": "DRmoyZwxBck",
           "title": "EBOB-EKOK 7.Test 10.sınıf fav matematik",
           "url": "https://www.youtube.com/watch?v=DRmoyZwxBck",
@@ -2109,16 +2123,9 @@
           "url": "https://www.youtube.com/watch?v=2Ky5mBs_blk",
           "thumbnail": "https://i.ytimg.com/vi/2Ky5mBs_blk/hqdefault.jpg",
           "channel": "Eyüp B."
-        },
-        {
-          "id": "RUMm3tueCqk",
-          "title": "EBOB-EKOK 9.Test 10.sınıf fav matematik",
-          "url": "https://www.youtube.com/watch?v=RUMm3tueCqk",
-          "thumbnail": "https://i.ytimg.com/vi/RUMm3tueCqk/hqdefault.jpg",
-          "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-11-29T10:57:28.449Z"
+      "refreshedAt": "2026-11-30T12:15:13.426Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -3078,7 +3085,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-11-29T11:01:43.742Z"
+      "refreshedAt": "2026-11-30T12:19:27.999Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -3090,7 +3097,7 @@
         "Kimya"
       ],
       "archiveIndex": "media/my-teachers/ferrum/index.json",
-      "videoCount": 1192,
+      "videoCount": 1194,
       "playlistCount": 46,
       "archiveComplete": true,
       "playlists": [
@@ -4219,6 +4226,20 @@
       ],
       "videos": [
         {
+          "id": "Y4VQcbfZnoE",
+          "title": "10. Sınıf Kimya 13. Ders | Verim ve Yüzde Hesaplamaları | Kimyasal Hesaplamalar | MAARİF",
+          "url": "https://www.youtube.com/watch?v=Y4VQcbfZnoE",
+          "thumbnail": "https://i.ytimg.com/vi/Y4VQcbfZnoE/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
+          "id": "W5LYKGyAXPI",
+          "title": "10. Sınıf Kimya 12. Ders | Sınırlayıcı Bileşen ve Artan Madde | Kimyasal Hesaplamalar | MAARİF",
+          "url": "https://www.youtube.com/watch?v=W5LYKGyAXPI",
+          "thumbnail": "https://i.ytimg.com/vi/W5LYKGyAXPI/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
           "id": "ACIWyAj0C8s",
           "title": "10. Sınıf Kimya 11. Ders | Stokiyometrik Hesaplamalar | Kimyasal Tepkimeler ve Hesaplamalar | MAARİF",
           "url": "https://www.youtube.com/watch?v=ACIWyAj0C8s",
@@ -4287,23 +4308,9 @@
           "url": "https://www.youtube.com/watch?v=67vB2jOFKDo",
           "thumbnail": "https://i.ytimg.com/vi/67vB2jOFKDo/hqdefault.jpg",
           "channel": "Ferrum"
-        },
-        {
-          "id": "J8dfba1c3iU",
-          "title": "9. Sınıf Kimya 1. Dönem 1. Yazılı | OYSS Konu Tekrarı ve Soru Çözümü | MAARİF",
-          "url": "https://www.youtube.com/watch?v=J8dfba1c3iU",
-          "thumbnail": "https://i.ytimg.com/vi/J8dfba1c3iU/hqdefault.jpg",
-          "channel": "Ferrum"
-        },
-        {
-          "id": "H30R9do-Ptc",
-          "title": "10. Sınıf Kimya 1. Dönem 1. Yazılıya Hazırlık | OYSS Konu Tekrarı ve Soru Çözümü | MAARİF",
-          "url": "https://www.youtube.com/watch?v=H30R9do-Ptc",
-          "thumbnail": "https://i.ytimg.com/vi/H30R9do-Ptc/hqdefault.jpg",
-          "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-11-29T11:02:10.638Z"
+      "refreshedAt": "2026-11-30T12:19:55.770Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -6529,7 +6536,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-11-29T11:02:20.871Z"
+      "refreshedAt": "2026-11-30T12:20:06.206Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -9048,7 +9055,7 @@
           "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-11-29T11:02:32.239Z"
+      "refreshedAt": "2026-11-30T12:20:17.920Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9917,7 +9924,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-11-29T11:02:42.322Z"
+      "refreshedAt": "2026-11-30T12:20:27.857Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10746,7 +10753,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-11-29T11:02:44.832Z"
+      "refreshedAt": "2026-11-30T12:20:30.479Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10759,7 +10766,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2323,
+      "videoCount": 2324,
       "playlistCount": 53,
       "archiveComplete": true,
       "playlists": [
@@ -11580,6 +11587,13 @@
       ],
       "videos": [
         {
+          "id": "higBhNveATU",
+          "title": "Türk Dünyası ve Ortak Kültür / 11.Sınıf Edebiyat 2.TEMA: Kültür Yolculuğu 2027",
+          "url": "https://www.youtube.com/watch?v=higBhNveATU",
+          "thumbnail": "https://i.ytimg.com/vi/higBhNveATU/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
           "id": "oub-30wg-Hc",
           "title": "ÖSYM Böyle Soruyor | 10. Sınıf 1. Tema Türkçe Bağlam Temelli Soru Çözümü",
           "url": "https://www.youtube.com/watch?v=oub-30wg-Hc",
@@ -11655,16 +11669,9 @@
           "url": "https://www.youtube.com/watch?v=aiRvtEqeNaI",
           "thumbnail": "https://i.ytimg.com/vi/aiRvtEqeNaI/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "6lHBTxMqvAI",
-          "title": "11.SINIF 1.DÖNEM 1.YAZILI SORULARI / 3.Prova / ORTAK SINAV",
-          "url": "https://www.youtube.com/watch?v=6lHBTxMqvAI",
-          "thumbnail": "https://i.ytimg.com/vi/6lHBTxMqvAI/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-11-29T11:03:24.166Z"
+      "refreshedAt": "2026-11-30T12:21:10.403Z"
     }
   }
 }
