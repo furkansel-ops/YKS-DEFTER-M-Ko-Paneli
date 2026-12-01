@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-11-30T12:21:10.407Z",
+  "generatedAt": "2026-12-01T19:59:18.984Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -2125,7 +2125,7 @@
           "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-11-30T12:15:13.426Z"
+      "refreshedAt": "2026-12-01T19:53:11.411Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -3085,7 +3085,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-11-30T12:19:27.999Z"
+      "refreshedAt": "2026-12-01T19:57:30.875Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -3097,7 +3097,7 @@
         "Kimya"
       ],
       "archiveIndex": "media/my-teachers/ferrum/index.json",
-      "videoCount": 1194,
+      "videoCount": 1196,
       "playlistCount": 46,
       "archiveComplete": true,
       "playlists": [
@@ -4226,6 +4226,20 @@
       ],
       "videos": [
         {
+          "id": "xvuPHNdnwZo",
+          "title": "9. Sınıf Kimya 12. Ders | Periyodik Tabloda Yer Bulma: Grup ve Periyot | MAARİF",
+          "url": "https://www.youtube.com/watch?v=xvuPHNdnwZo",
+          "thumbnail": "https://i.ytimg.com/vi/xvuPHNdnwZo/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
+          "id": "0_aw8zGka8M",
+          "title": "10. Sınıf Kimya 14. Ders | Saflık ve Karışım Problemleri | Kimyasal Hesaplamalar | MAARİF",
+          "url": "https://www.youtube.com/watch?v=0_aw8zGka8M",
+          "thumbnail": "https://i.ytimg.com/vi/0_aw8zGka8M/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
           "id": "Y4VQcbfZnoE",
           "title": "10. Sınıf Kimya 13. Ders | Verim ve Yüzde Hesaplamaları | Kimyasal Hesaplamalar | MAARİF",
           "url": "https://www.youtube.com/watch?v=Y4VQcbfZnoE",
@@ -4294,23 +4308,9 @@
           "url": "https://www.youtube.com/watch?v=WmPfO5pgFfU",
           "thumbnail": "https://i.ytimg.com/vi/WmPfO5pgFfU/hqdefault.jpg",
           "channel": "Ferrum"
-        },
-        {
-          "id": "yDYTQM2iJSc",
-          "title": "11. Sınıf Kimya 1. Dönem 1. Yazılı | OYSS Yazılı Provası ve Soru Çözümü | MAARİF",
-          "url": "https://www.youtube.com/watch?v=yDYTQM2iJSc",
-          "thumbnail": "https://i.ytimg.com/vi/yDYTQM2iJSc/hqdefault.jpg",
-          "channel": "Ferrum"
-        },
-        {
-          "id": "67vB2jOFKDo",
-          "title": "12. Sınıf Kimya 1. Dönem 1. Yazılıya Hazırlık | Kimya ve Elektrik | Yazılı Provası",
-          "url": "https://www.youtube.com/watch?v=67vB2jOFKDo",
-          "thumbnail": "https://i.ytimg.com/vi/67vB2jOFKDo/hqdefault.jpg",
-          "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-11-30T12:19:55.770Z"
+      "refreshedAt": "2026-12-01T19:57:59.679Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -6536,7 +6536,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-11-30T12:20:06.206Z"
+      "refreshedAt": "2026-12-01T19:58:10.695Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -9055,7 +9055,7 @@
           "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-11-30T12:20:17.920Z"
+      "refreshedAt": "2026-12-01T19:58:23.439Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9924,7 +9924,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-11-30T12:20:27.857Z"
+      "refreshedAt": "2026-12-01T19:58:33.713Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10753,7 +10753,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-11-30T12:20:30.479Z"
+      "refreshedAt": "2026-12-01T19:58:36.773Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10766,7 +10766,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2324,
+      "videoCount": 2325,
       "playlistCount": 53,
       "archiveComplete": true,
       "playlists": [
@@ -11587,6 +11587,13 @@
       ],
       "videos": [
         {
+          "id": "rFXTvgvdtwU",
+          "title": "10.Sınıf Edebiyat 2. Tema Full Tekrar / Kelimelerin Ritmi",
+          "url": "https://www.youtube.com/watch?v=rFXTvgvdtwU",
+          "thumbnail": "https://i.ytimg.com/vi/rFXTvgvdtwU/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
           "id": "higBhNveATU",
           "title": "Türk Dünyası ve Ortak Kültür / 11.Sınıf Edebiyat 2.TEMA: Kültür Yolculuğu 2027",
           "url": "https://www.youtube.com/watch?v=higBhNveATU",
@@ -11662,16 +11669,9 @@
           "url": "https://www.youtube.com/watch?v=JBAfrLuRg3s",
           "thumbnail": "https://i.ytimg.com/vi/JBAfrLuRg3s/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "aiRvtEqeNaI",
-          "title": "9.SINIF 1.DÖNEM 1.YAZILI SORULARI / Maarif Modeli / 3.Prova",
-          "url": "https://www.youtube.com/watch?v=aiRvtEqeNaI",
-          "thumbnail": "https://i.ytimg.com/vi/aiRvtEqeNaI/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-11-30T12:21:10.403Z"
+      "refreshedAt": "2026-12-01T19:59:18.980Z"
     }
   }
 }
