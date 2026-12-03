@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-01T19:59:18.984Z",
+  "generatedAt": "2026-12-03T01:07:37.592Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -16,7 +16,7 @@
         "Geometri"
       ],
       "archiveIndex": "media/my-teachers/eyup-b/index.json",
-      "videoCount": 4253,
+      "videoCount": 4254,
       "playlistCount": 38,
       "archiveComplete": true,
       "playlists": [
@@ -2041,6 +2041,13 @@
       ],
       "videos": [
         {
+          "id": "hCoAaMpiP4Y",
+          "title": "Hoşuma Giden TYTde de çıkabilecek yeni model maarif sorusu",
+          "url": "https://www.youtube.com/watch?v=hCoAaMpiP4Y",
+          "thumbnail": "https://i.ytimg.com/vi/hCoAaMpiP4Y/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
           "id": "77wjmkEeeOs",
           "title": "Deneme Nasıl Çözülür Nasıl Çözülmez? Sonuna Kadar Dinle",
           "url": "https://www.youtube.com/watch?v=77wjmkEeeOs",
@@ -2116,16 +2123,9 @@
           "url": "https://www.youtube.com/watch?v=5dbPGbYiXxU",
           "thumbnail": "https://i.ytimg.com/vi/5dbPGbYiXxU/hqdefault.jpg",
           "channel": "Eyüp B."
-        },
-        {
-          "id": "2Ky5mBs_blk",
-          "title": "EBOB-EKOK Bağlam Temelli 1.Test",
-          "url": "https://www.youtube.com/watch?v=2Ky5mBs_blk",
-          "thumbnail": "https://i.ytimg.com/vi/2Ky5mBs_blk/hqdefault.jpg",
-          "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-01T19:53:11.411Z"
+      "refreshedAt": "2026-12-03T01:02:11.864Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -3085,7 +3085,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-01T19:57:30.875Z"
+      "refreshedAt": "2026-12-03T01:06:18.666Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -3099,7 +3099,7 @@
       "archiveIndex": "media/my-teachers/ferrum/index.json",
       "videoCount": 1196,
       "playlistCount": 46,
-      "archiveComplete": true,
+      "archiveComplete": false,
       "playlists": [
         {
           "id": "PLIXMHYf_cq-4",
@@ -4310,7 +4310,7 @@
           "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-01T19:57:59.679Z"
+      "refreshedAt": "2026-12-03T01:06:40.502Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -6536,7 +6536,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-01T19:58:10.695Z"
+      "refreshedAt": "2026-12-03T01:06:47.977Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -9055,7 +9055,7 @@
           "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-01T19:58:23.439Z"
+      "refreshedAt": "2026-12-03T01:06:58.098Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9924,7 +9924,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-01T19:58:33.713Z"
+      "refreshedAt": "2026-12-03T01:07:05.448Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10753,7 +10753,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-01T19:58:36.773Z"
+      "refreshedAt": "2026-12-03T01:07:08.852Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10766,7 +10766,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2325,
+      "videoCount": 2326,
       "playlistCount": 53,
       "archiveComplete": true,
       "playlists": [
@@ -11587,6 +11587,13 @@
       ],
       "videos": [
         {
+          "id": "Nl7DyEB8H6Y",
+          "title": "Seni yok sayacaklar, sen daha çok var olacaksın!!!",
+          "url": "https://www.youtube.com/watch?v=Nl7DyEB8H6Y",
+          "thumbnail": "https://i.ytimg.com/vi/Nl7DyEB8H6Y/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
           "id": "rFXTvgvdtwU",
           "title": "10.Sınıf Edebiyat 2. Tema Full Tekrar / Kelimelerin Ritmi",
           "url": "https://www.youtube.com/watch?v=rFXTvgvdtwU",
@@ -11662,16 +11669,9 @@
           "url": "https://www.youtube.com/watch?v=Ji9qtxf-qc8",
           "thumbnail": "https://i.ytimg.com/vi/Ji9qtxf-qc8/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "JBAfrLuRg3s",
-          "title": "10.SINIF 1.DÖNEM 1.YAZILI SORULARI / ORTAK SINAV / 3.Prova",
-          "url": "https://www.youtube.com/watch?v=JBAfrLuRg3s",
-          "thumbnail": "https://i.ytimg.com/vi/JBAfrLuRg3s/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-01T19:59:18.980Z"
+      "refreshedAt": "2026-12-03T01:07:37.589Z"
     }
   }
 }
