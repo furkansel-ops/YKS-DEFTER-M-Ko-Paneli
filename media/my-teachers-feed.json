@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-03T01:07:37.592Z",
+  "generatedAt": "2026-12-04T03:39:12.733Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -16,7 +16,7 @@
         "Geometri"
       ],
       "archiveIndex": "media/my-teachers/eyup-b/index.json",
-      "videoCount": 4254,
+      "videoCount": 4255,
       "playlistCount": 38,
       "archiveComplete": true,
       "playlists": [
@@ -2041,6 +2041,13 @@
       ],
       "videos": [
         {
+          "id": "Ck7AKmS58Wc",
+          "title": "Geometri üçgende alan ufak bir yorum sorusu",
+          "url": "https://www.youtube.com/watch?v=Ck7AKmS58Wc",
+          "thumbnail": "https://i.ytimg.com/vi/Ck7AKmS58Wc/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
           "id": "hCoAaMpiP4Y",
           "title": "Hoşuma Giden TYTde de çıkabilecek yeni model maarif sorusu",
           "url": "https://www.youtube.com/watch?v=hCoAaMpiP4Y",
@@ -2116,16 +2123,9 @@
           "url": "https://www.youtube.com/watch?v=_6QRYqgh4C4",
           "thumbnail": "https://i.ytimg.com/vi/_6QRYqgh4C4/hqdefault.jpg",
           "channel": "Eyüp B."
-        },
-        {
-          "id": "5dbPGbYiXxU",
-          "title": "￼￼Asal Çarpanlar 3.Test 10.Sınıf fav matematik",
-          "url": "https://www.youtube.com/watch?v=5dbPGbYiXxU",
-          "thumbnail": "https://i.ytimg.com/vi/5dbPGbYiXxU/hqdefault.jpg",
-          "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-03T01:02:11.864Z"
+      "refreshedAt": "2026-12-04T03:33:50.625Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -3085,7 +3085,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-03T01:06:18.666Z"
+      "refreshedAt": "2026-12-04T03:37:56.199Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -3099,7 +3099,7 @@
       "archiveIndex": "media/my-teachers/ferrum/index.json",
       "videoCount": 1196,
       "playlistCount": 46,
-      "archiveComplete": false,
+      "archiveComplete": true,
       "playlists": [
         {
           "id": "PLIXMHYf_cq-4",
@@ -4310,7 +4310,7 @@
           "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-03T01:06:40.502Z"
+      "refreshedAt": "2026-12-04T03:38:16.661Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -6536,7 +6536,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-03T01:06:47.977Z"
+      "refreshedAt": "2026-12-04T03:38:24.268Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -9055,7 +9055,7 @@
           "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-03T01:06:58.098Z"
+      "refreshedAt": "2026-12-04T03:38:32.771Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9924,7 +9924,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-03T01:07:05.448Z"
+      "refreshedAt": "2026-12-04T03:38:40.515Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10753,7 +10753,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-03T01:07:08.852Z"
+      "refreshedAt": "2026-12-04T03:38:42.553Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -11671,7 +11671,7 @@
           "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-03T01:07:37.589Z"
+      "refreshedAt": "2026-12-04T03:39:12.729Z"
     }
   }
 }
