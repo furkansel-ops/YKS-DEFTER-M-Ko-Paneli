@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-04T03:39:12.733Z",
+  "generatedAt": "2026-12-05T11:13:36.998Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -2125,7 +2125,7 @@
           "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-04T03:33:50.625Z"
+      "refreshedAt": "2026-12-05T11:08:14.999Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -3085,7 +3085,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-04T03:37:56.199Z"
+      "refreshedAt": "2026-12-05T11:12:20.735Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -4310,7 +4310,7 @@
           "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-04T03:38:16.661Z"
+      "refreshedAt": "2026-12-05T11:12:41.144Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -6536,7 +6536,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-04T03:38:24.268Z"
+      "refreshedAt": "2026-12-05T11:12:48.778Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -9055,7 +9055,7 @@
           "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-04T03:38:32.771Z"
+      "refreshedAt": "2026-12-05T11:12:57.366Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9924,7 +9924,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-04T03:38:40.515Z"
+      "refreshedAt": "2026-12-05T11:13:05.267Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10753,7 +10753,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-04T03:38:42.553Z"
+      "refreshedAt": "2026-12-05T11:13:07.261Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -11671,7 +11671,7 @@
           "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-04T03:39:12.729Z"
+      "refreshedAt": "2026-12-05T11:13:36.994Z"
     }
   }
 }
