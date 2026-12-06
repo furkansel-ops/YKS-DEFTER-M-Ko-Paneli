@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-05T11:13:36.998Z",
+  "generatedAt": "2026-12-06T10:57:11.411Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -16,8 +16,8 @@
         "Geometri"
       ],
       "archiveIndex": "media/my-teachers/eyup-b/index.json",
-      "videoCount": 4255,
-      "playlistCount": 38,
+      "videoCount": 4899,
+      "playlistCount": 71,
       "archiveComplete": true,
       "playlists": [
         {
@@ -2041,6 +2041,13 @@
       ],
       "videos": [
         {
+          "id": "CLJk0TTmXSI",
+          "title": "Uğraşmayı Sevenler İçin Güzel ve Zor Bir Soru",
+          "url": "https://www.youtube.com/watch?v=CLJk0TTmXSI",
+          "thumbnail": "https://i.ytimg.com/vi/CLJk0TTmXSI/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
           "id": "Ck7AKmS58Wc",
           "title": "Geometri üçgende alan ufak bir yorum sorusu",
           "url": "https://www.youtube.com/watch?v=Ck7AKmS58Wc",
@@ -2116,16 +2123,9 @@
           "url": "https://www.youtube.com/watch?v=rLkcybPLX20",
           "thumbnail": "https://i.ytimg.com/vi/rLkcybPLX20/hqdefault.jpg",
           "channel": "Eyüp B."
-        },
-        {
-          "id": "_6QRYqgh4C4",
-          "title": "Asal Çarpanlar 2.Test 10.sınıf fav matematik",
-          "url": "https://www.youtube.com/watch?v=_6QRYqgh4C4",
-          "thumbnail": "https://i.ytimg.com/vi/_6QRYqgh4C4/hqdefault.jpg",
-          "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-05T11:08:14.999Z"
+      "refreshedAt": "2026-12-06T10:50:26.040Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -2138,8 +2138,8 @@
         "Geometri"
       ],
       "archiveIndex": "media/my-teachers/3d-yayinlari/index.json",
-      "videoCount": 6653,
-      "playlistCount": 149,
+      "videoCount": 28468,
+      "playlistCount": 414,
       "archiveComplete": false,
       "playlists": [
         {
@@ -3085,7 +3085,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-05T11:12:20.735Z"
+      "refreshedAt": "2026-12-06T10:55:34.444Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -3098,7 +3098,7 @@
       ],
       "archiveIndex": "media/my-teachers/ferrum/index.json",
       "videoCount": 1196,
-      "playlistCount": 46,
+      "playlistCount": 114,
       "archiveComplete": true,
       "playlists": [
         {
@@ -3252,6 +3252,434 @@
               "title": "08. Deneme | Ferrum TYT Kimya Branş Denemeleri",
               "url": "https://www.youtube.com/watch?v=NmCRscvHYro",
               "thumbnail": "https://i.ytimg.com/vi/NmCRscvHYro/hqdefault.jpg",
+              "channel": "Ferrum"
+            }
+          ],
+          "contentComplete": true
+        },
+        {
+          "id": "PLTIdGhhzPaVQ",
+          "title": "2028 MAARİF 1. Aşama(TYT) Kampı | Yeni Müfredat",
+          "url": "https://www.youtube.com/playlist?list=PLTIdGhhzPaVQ",
+          "videoCount": 11,
+          "videos": [
+            {
+              "id": "YE5z728gskk",
+              "title": "9. Sınıf Kimya 11. Ders | Değerlik Elektronu ve Küresel Simetri | Atomdan Periyodik Tabloya | MAARİF",
+              "url": "https://www.youtube.com/watch?v=YE5z728gskk",
+              "thumbnail": "https://i.ytimg.com/vi/YE5z728gskk/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "cYHLkP3Egys",
+              "title": "9. Sınıf Kimya 10. Ders | Elektron Dizilimi - 1 | Atomdan Periyodik Tabloya | MAARİF",
+              "url": "https://www.youtube.com/watch?v=cYHLkP3Egys",
+              "thumbnail": "https://i.ytimg.com/vi/cYHLkP3Egys/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "yBx727j2RDk",
+              "title": "9. Sınıf Kimya 9. Ders | Atom Orbitalleri: s, p, d, f | Atomdan Periyodik Tabloya | MAARİF",
+              "url": "https://www.youtube.com/watch?v=yBx727j2RDk",
+              "thumbnail": "https://i.ytimg.com/vi/yBx727j2RDk/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "KQ2hB5Y4Vtg",
+              "title": "9. Sınıf Kimya 8. Ders | Bohr ve Modern Atom Teorisi | Atomdan Periyodik Tabloya | MAARİF",
+              "url": "https://www.youtube.com/watch?v=KQ2hB5Y4Vtg",
+              "thumbnail": "https://i.ytimg.com/vi/KQ2hB5Y4Vtg/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "TBfaF7AI7sY",
+              "title": "9. Sınıf Kimya 7. Ders | Atom Modelleri 1 | Atomdan Periyodik Tabloya | MAARİF",
+              "url": "https://www.youtube.com/watch?v=TBfaF7AI7sY",
+              "thumbnail": "https://i.ytimg.com/vi/TBfaF7AI7sY/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "8C6nfal6fqs",
+              "title": "9. Sınıf Kimya 6. Ders | Laboratuvar Araç ve Gereçleri | Kimya Hayattır | MAARİF",
+              "url": "https://www.youtube.com/watch?v=8C6nfal6fqs",
+              "thumbnail": "https://i.ytimg.com/vi/8C6nfal6fqs/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "Rn6eHr2Gpzw",
+              "title": "9. Sınıf Kimya 5. Ders | Laboratuvar Güvenliği ve Uyarı İşaretleri | Kimya Hayattır | MAARİF",
+              "url": "https://www.youtube.com/watch?v=Rn6eHr2Gpzw",
+              "thumbnail": "https://i.ytimg.com/vi/Rn6eHr2Gpzw/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "AcHVWMh3FGs",
+              "title": "9. Sınıf Kimya 4. Ders | Kimya Alanında Kariyer Olanakları | Kimya Hayattır | MAARİF",
+              "url": "https://www.youtube.com/watch?v=AcHVWMh3FGs",
+              "thumbnail": "https://i.ytimg.com/vi/AcHVWMh3FGs/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "_QL7NZfYj9w",
+              "title": "9. Sınıf Kimya 3. Ders | Kimyanın Alt Disiplinleri | Kimya Hayattır | MAARİF",
+              "url": "https://www.youtube.com/watch?v=_QL7NZfYj9w",
+              "thumbnail": "https://i.ytimg.com/vi/_QL7NZfYj9w/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "vDJnrbozOd8",
+              "title": "9. Sınıf Kimya 2. Ders | Günlük Hayatta Kimya Bağlamlar Kurma | Kimya Hayattır | MAARİF",
+              "url": "https://www.youtube.com/watch?v=vDJnrbozOd8",
+              "thumbnail": "https://i.ytimg.com/vi/vDJnrbozOd8/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "GPEn7YBf3Mw",
+              "title": "9. Sınıf Kimya 1. Ders | Günlük Hayatta Kimya: Asit, Baz ve pH | Kimya Hayattır | MAARİF",
+              "url": "https://www.youtube.com/watch?v=GPEn7YBf3Mw",
+              "thumbnail": "https://i.ytimg.com/vi/GPEn7YBf3Mw/hqdefault.jpg",
+              "channel": "Ferrum"
+            }
+          ],
+          "contentComplete": true
+        },
+        {
+          "id": "PLbNLh4XXuKso",
+          "title": "9. Sınıf Maarif Kimya | Yeni Müfredat",
+          "url": "https://www.youtube.com/playlist?list=PLbNLh4XXuKso",
+          "videoCount": 13,
+          "videos": [
+            {
+              "id": "GPEn7YBf3Mw",
+              "title": "9. Sınıf Kimya 1. Ders | Günlük Hayatta Kimya: Asit, Baz ve pH | Kimya Hayattır | MAARİF",
+              "url": "https://www.youtube.com/watch?v=GPEn7YBf3Mw",
+              "thumbnail": "https://i.ytimg.com/vi/GPEn7YBf3Mw/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "vDJnrbozOd8",
+              "title": "9. Sınıf Kimya 2. Ders | Günlük Hayatta Kimya Bağlamlar Kurma | Kimya Hayattır | MAARİF",
+              "url": "https://www.youtube.com/watch?v=vDJnrbozOd8",
+              "thumbnail": "https://i.ytimg.com/vi/vDJnrbozOd8/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "_QL7NZfYj9w",
+              "title": "9. Sınıf Kimya 3. Ders | Kimyanın Alt Disiplinleri | Kimya Hayattır | MAARİF",
+              "url": "https://www.youtube.com/watch?v=_QL7NZfYj9w",
+              "thumbnail": "https://i.ytimg.com/vi/_QL7NZfYj9w/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "AcHVWMh3FGs",
+              "title": "9. Sınıf Kimya 4. Ders | Kimya Alanında Kariyer Olanakları | Kimya Hayattır | MAARİF",
+              "url": "https://www.youtube.com/watch?v=AcHVWMh3FGs",
+              "thumbnail": "https://i.ytimg.com/vi/AcHVWMh3FGs/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "Rn6eHr2Gpzw",
+              "title": "9. Sınıf Kimya 5. Ders | Laboratuvar Güvenliği ve Uyarı İşaretleri | Kimya Hayattır | MAARİF",
+              "url": "https://www.youtube.com/watch?v=Rn6eHr2Gpzw",
+              "thumbnail": "https://i.ytimg.com/vi/Rn6eHr2Gpzw/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "8C6nfal6fqs",
+              "title": "9. Sınıf Kimya 6. Ders | Laboratuvar Araç ve Gereçleri | Kimya Hayattır | MAARİF",
+              "url": "https://www.youtube.com/watch?v=8C6nfal6fqs",
+              "thumbnail": "https://i.ytimg.com/vi/8C6nfal6fqs/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "TBfaF7AI7sY",
+              "title": "9. Sınıf Kimya 7. Ders | Atom Modelleri 1 | Atomdan Periyodik Tabloya | MAARİF",
+              "url": "https://www.youtube.com/watch?v=TBfaF7AI7sY",
+              "thumbnail": "https://i.ytimg.com/vi/TBfaF7AI7sY/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "KQ2hB5Y4Vtg",
+              "title": "9. Sınıf Kimya 8. Ders | Bohr ve Modern Atom Teorisi | Atomdan Periyodik Tabloya | MAARİF",
+              "url": "https://www.youtube.com/watch?v=KQ2hB5Y4Vtg",
+              "thumbnail": "https://i.ytimg.com/vi/KQ2hB5Y4Vtg/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "yBx727j2RDk",
+              "title": "9. Sınıf Kimya 9. Ders | Atom Orbitalleri: s, p, d, f | Atomdan Periyodik Tabloya | MAARİF",
+              "url": "https://www.youtube.com/watch?v=yBx727j2RDk",
+              "thumbnail": "https://i.ytimg.com/vi/yBx727j2RDk/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "cYHLkP3Egys",
+              "title": "9. Sınıf Kimya 10. Ders | Elektron Dizilimi - 1 | Atomdan Periyodik Tabloya | MAARİF",
+              "url": "https://www.youtube.com/watch?v=cYHLkP3Egys",
+              "thumbnail": "https://i.ytimg.com/vi/cYHLkP3Egys/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "YE5z728gskk",
+              "title": "9. Sınıf Kimya 11. Ders | Değerlik Elektronu ve Küresel Simetri | Atomdan Periyodik Tabloya | MAARİF",
+              "url": "https://www.youtube.com/watch?v=YE5z728gskk",
+              "thumbnail": "https://i.ytimg.com/vi/YE5z728gskk/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "J8dfba1c3iU",
+              "title": "9. Sınıf Kimya 1. Dönem 1. Yazılı | OYSS Konu Tekrarı ve Soru Çözümü | MAARİF",
+              "url": "https://www.youtube.com/watch?v=J8dfba1c3iU",
+              "thumbnail": "https://i.ytimg.com/vi/J8dfba1c3iU/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "xvuPHNdnwZo",
+              "title": "9. Sınıf Kimya 12. Ders | Periyodik Tabloda Yer Bulma: Grup ve Periyot | MAARİF",
+              "url": "https://www.youtube.com/watch?v=xvuPHNdnwZo",
+              "thumbnail": "https://i.ytimg.com/vi/xvuPHNdnwZo/hqdefault.jpg",
+              "channel": "Ferrum"
+            }
+          ],
+          "contentComplete": true
+        },
+        {
+          "id": "PLGGLtxp03_Gw",
+          "title": "10. Sınıf Maarif Kimya | Yeni Müfredat",
+          "url": "https://www.youtube.com/playlist?list=PLGGLtxp03_Gw",
+          "videoCount": 15,
+          "videos": [
+            {
+              "id": "GSVSmTbSC4E",
+              "title": "10. Sınıf 1. Ders | Kimyasal Değişimler | Kimyasal Tepkimeler | Maarif",
+              "url": "https://www.youtube.com/watch?v=GSVSmTbSC4E",
+              "thumbnail": "https://i.ytimg.com/vi/GSVSmTbSC4E/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "zFQy1zVUHZM",
+              "title": "10. Sınıf Kimya 2. Ders | Kimyasal Tepkimeler ve Modelleme | Kimyasal Tepkimeler | MAARİF",
+              "url": "https://www.youtube.com/watch?v=zFQy1zVUHZM",
+              "thumbnail": "https://i.ytimg.com/vi/zFQy1zVUHZM/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "vldW2j_fLFk",
+              "title": "10. Sınıf Kimya 3. Ders | Çökelme Tepkimeleri | Kimyasal Tepkimeler | MAARİF",
+              "url": "https://www.youtube.com/watch?v=vldW2j_fLFk",
+              "thumbnail": "https://i.ytimg.com/vi/vldW2j_fLFk/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "EkimXlihm2Y",
+              "title": "10. Sınıf Kimya 4. Ders | İndirgenme Yükseltgenme (Redoks) Tepkimeleri | Tepkime Türleri | MAARİF",
+              "url": "https://www.youtube.com/watch?v=EkimXlihm2Y",
+              "thumbnail": "https://i.ytimg.com/vi/EkimXlihm2Y/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "2Z6RhrDb-pU",
+              "title": "10. Sınıf Kimya 5. Ders | Asit–Baz ve Nötralleşme Tepkimeleri | Tepkime Türleri | MAARİF",
+              "url": "https://www.youtube.com/watch?v=2Z6RhrDb-pU",
+              "thumbnail": "https://i.ytimg.com/vi/2Z6RhrDb-pU/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "cdDIGFZmZvM",
+              "title": "10. Sınıf Kimya 6. Ders | Mol Nedir? Avogadro Sayısı ve AKB | Mol Kavramı | MAARİF",
+              "url": "https://www.youtube.com/watch?v=cdDIGFZmZvM",
+              "thumbnail": "https://i.ytimg.com/vi/cdDIGFZmZvM/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "YsaW6ie6NgI",
+              "title": "10. Sınıf Kimya 7. Ders | Mol–Atom ve Mol–Tanecik İlişkisi | Mol Kavramı | MAARİF",
+              "url": "https://www.youtube.com/watch?v=YsaW6ie6NgI",
+              "thumbnail": "https://i.ytimg.com/vi/YsaW6ie6NgI/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "xYAmgjRiZx0",
+              "title": "10. Sınıf Kimya 8. Ders | Mol–Kütle İlişkisi ve Mol Kütlesi Hesaplama | Mol Kavramı | MAARİF",
+              "url": "https://www.youtube.com/watch?v=xYAmgjRiZx0",
+              "thumbnail": "https://i.ytimg.com/vi/xYAmgjRiZx0/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "w2qop_4VEjQ",
+              "title": "10. Sınıf Kimya 9. Ders | Mol Soru Çözümü: Rutin Olmayan Sorular | Mol Kavramı | MAARİF",
+              "url": "https://www.youtube.com/watch?v=w2qop_4VEjQ",
+              "thumbnail": "https://i.ytimg.com/vi/w2qop_4VEjQ/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "H30R9do-Ptc",
+              "title": "10. Sınıf Kimya 1. Dönem 1. Yazılıya Hazırlık | OYSS Konu Tekrarı ve Soru Çözümü | MAARİF",
+              "url": "https://www.youtube.com/watch?v=H30R9do-Ptc",
+              "thumbnail": "https://i.ytimg.com/vi/H30R9do-Ptc/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "UsnuSJ9rrrM",
+              "title": "10. Sınıf Kimya 10. Ders | Tepkime Denkleştirme | Kimyasal Tepkimeler ve Hesaplamalar | MAARİF",
+              "url": "https://www.youtube.com/watch?v=UsnuSJ9rrrM",
+              "thumbnail": "https://i.ytimg.com/vi/UsnuSJ9rrrM/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "ACIWyAj0C8s",
+              "title": "10. Sınıf Kimya 11. Ders | Stokiyometrik Hesaplamalar | Kimyasal Tepkimeler ve Hesaplamalar | MAARİF",
+              "url": "https://www.youtube.com/watch?v=ACIWyAj0C8s",
+              "thumbnail": "https://i.ytimg.com/vi/ACIWyAj0C8s/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "W5LYKGyAXPI",
+              "title": "10. Sınıf Kimya 12. Ders | Sınırlayıcı Bileşen ve Artan Madde | Kimyasal Hesaplamalar | MAARİF",
+              "url": "https://www.youtube.com/watch?v=W5LYKGyAXPI",
+              "thumbnail": "https://i.ytimg.com/vi/W5LYKGyAXPI/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "Y4VQcbfZnoE",
+              "title": "10. Sınıf Kimya 13. Ders | Verim ve Yüzde Hesaplamaları | Kimyasal Hesaplamalar | MAARİF",
+              "url": "https://www.youtube.com/watch?v=Y4VQcbfZnoE",
+              "thumbnail": "https://i.ytimg.com/vi/Y4VQcbfZnoE/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "0_aw8zGka8M",
+              "title": "10. Sınıf Kimya 14. Ders | Saflık ve Karışım Problemleri | Kimyasal Hesaplamalar | MAARİF",
+              "url": "https://www.youtube.com/watch?v=0_aw8zGka8M",
+              "thumbnail": "https://i.ytimg.com/vi/0_aw8zGka8M/hqdefault.jpg",
+              "channel": "Ferrum"
+            }
+          ],
+          "contentComplete": true
+        },
+        {
+          "id": "PLUN9R7CN_oYY",
+          "title": "11. Sınıf Maarif Kimya | Yeni Müfredat",
+          "url": "https://www.youtube.com/playlist?list=PLUN9R7CN_oYY",
+          "videoCount": 17,
+          "videos": [
+            {
+              "id": "bBSB7Mr14YQ",
+              "title": "11. Sınıf Kimya 1. Ders | Tepkimelerde Meydana Gelen Enerji Değişimi | Enerji | MAARİF",
+              "url": "https://www.youtube.com/watch?v=bBSB7Mr14YQ",
+              "thumbnail": "https://i.ytimg.com/vi/bBSB7Mr14YQ/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "GFXhkNqp_EI",
+              "title": "11. Sınıf Kimya 2. Ders | Tepkimelerde Meydana Gelen Enerji Değişimi Soru Çözümü | Enerji | MAARİF",
+              "url": "https://www.youtube.com/watch?v=GFXhkNqp_EI",
+              "thumbnail": "https://i.ytimg.com/vi/GFXhkNqp_EI/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "IUq8uAKcd1g",
+              "title": "11. Sınıf Kimya 3. Ders | Maddelerin Enerji Kaynağı Olma Potansiyeli | Enerji | MAARİF",
+              "url": "https://www.youtube.com/watch?v=IUq8uAKcd1g",
+              "thumbnail": "https://i.ytimg.com/vi/IUq8uAKcd1g/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "tRkEgQr7q_w",
+              "title": "11. Sınıf Kimya 4. Ders | Bağ Enerjisi, Bağ Uzunluğu ve Bağ Sağlamlığı | Enerji | MAARİF",
+              "url": "https://www.youtube.com/watch?v=tRkEgQr7q_w",
+              "thumbnail": "https://i.ytimg.com/vi/tRkEgQr7q_w/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "l26bHN2DAiU",
+              "title": "11. Sınıf Kimya 5. Ders | Bağ Enerjileri ile Tepkime Entalpisi Hesaplama | Enerji | MAARİF",
+              "url": "https://www.youtube.com/watch?v=l26bHN2DAiU",
+              "thumbnail": "https://i.ytimg.com/vi/l26bHN2DAiU/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "z3673UacaYU",
+              "title": "11. Sınıf Kimya 6. Ders | Bağ Enerjisi ve Potansiyel Enerji Grafikleri | Enerji | MAARİF",
+              "url": "https://www.youtube.com/watch?v=z3673UacaYU",
+              "thumbnail": "https://i.ytimg.com/vi/z3673UacaYU/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "ffaA-LYy4e8",
+              "title": "11. Sınıf Kimya 7. Ders | Standart Oluşum Entalpisi | Enerji | MAARİF",
+              "url": "https://www.youtube.com/watch?v=ffaA-LYy4e8",
+              "thumbnail": "https://i.ytimg.com/vi/ffaA-LYy4e8/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "lU63lkYDNlM",
+              "title": "11. Sınıf Kimya 8. Ders | Oluşum Entalpilerinden Tepkime Entalpisi Hesaplama | Enerji | MAARİF",
+              "url": "https://www.youtube.com/watch?v=lU63lkYDNlM",
+              "thumbnail": "https://i.ytimg.com/vi/lU63lkYDNlM/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "QHgFF1oigdI",
+              "title": "11. Sınıf Kimya 9. Ders | Çarpışma Teorisi ve Aktivasyon Enerjisi | Tepkimelerde Hız | MAARİF",
+              "url": "https://www.youtube.com/watch?v=QHgFF1oigdI",
+              "thumbnail": "https://i.ytimg.com/vi/QHgFF1oigdI/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "XbACJ9I4SjA",
+              "title": "11. Sınıf Kimya 10. Ders | Ortalama Tepkime Hızı Hesaplama | Tepkimelerde Hız | MAARİF",
+              "url": "https://www.youtube.com/watch?v=XbACJ9I4SjA",
+              "thumbnail": "https://i.ytimg.com/vi/XbACJ9I4SjA/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "aGO23EnWfb8",
+              "title": "11. Sınıf Kimya 1. Dönem 1. Yazılıya Hazırlık | OYSS Konu Tekrarı ve Soru Çözümü | MAARİF",
+              "url": "https://www.youtube.com/watch?v=aGO23EnWfb8",
+              "thumbnail": "https://i.ytimg.com/vi/aGO23EnWfb8/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "yDYTQM2iJSc",
+              "title": "11. Sınıf Kimya 1. Dönem 1. Yazılı | OYSS Yazılı Provası ve Soru Çözümü | MAARİF",
+              "url": "https://www.youtube.com/watch?v=yDYTQM2iJSc",
+              "thumbnail": "https://i.ytimg.com/vi/yDYTQM2iJSc/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "OSUNbEpHTUQ",
+              "title": "11. Sınıf Kimya 11. Ders | Tepkime Hızı: Madde Cinsi, Fiziksel Hâl ve Derişim | MAARİF",
+              "url": "https://www.youtube.com/watch?v=OSUNbEpHTUQ",
+              "thumbnail": "https://i.ytimg.com/vi/OSUNbEpHTUQ/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "2b3Z0vRl8Ro",
+              "title": "11. Sınıf Kimya 12. Ders | Tepkime Hızı: Sıcaklık, Katalizör ve Temas Yüzeyi | MAARİF",
+              "url": "https://www.youtube.com/watch?v=2b3Z0vRl8Ro",
+              "thumbnail": "https://i.ytimg.com/vi/2b3Z0vRl8Ro/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "MHNy8WDcvq8",
+              "title": "11. Sınıf Kimya 13. Ders | Tek Basamaklı Tepkimelerde Hız Denklemi ve Soru Çözümü | MAARİF",
+              "url": "https://www.youtube.com/watch?v=MHNy8WDcvq8",
+              "thumbnail": "https://i.ytimg.com/vi/MHNy8WDcvq8/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "oeGPgncMgMk",
+              "title": "11. Sınıf Kimya 14. Ders | Çok Basamaklı Tepkimelerde Hız Denklemi ve Soru Çözümü | MAARİF",
+              "url": "https://www.youtube.com/watch?v=oeGPgncMgMk",
+              "thumbnail": "https://i.ytimg.com/vi/oeGPgncMgMk/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "5dBKlT8fwuY",
+              "title": "11. Sınıf Kimya 15. Ders | Deneysel Verilerden Hız Denklemi ve Soru Çözümü | MAARİF",
+              "url": "https://www.youtube.com/watch?v=5dBKlT8fwuY",
+              "thumbnail": "https://i.ytimg.com/vi/5dBKlT8fwuY/hqdefault.jpg",
               "channel": "Ferrum"
             }
           ],
@@ -3983,245 +4411,6 @@
             }
           ],
           "contentComplete": true
-        },
-        {
-          "id": "PLB0hn7Hw33sspyx3a8XSIQNPikMOGr-JP",
-          "title": "TUS Biyokimya",
-          "url": "https://www.youtube.com/playlist?list=PLB0hn7Hw33sspyx3a8XSIQNPikMOGr-JP",
-          "videoCount": 1,
-          "videos": [
-            {
-              "id": "OKOCkO4QKNQ",
-              "title": "Glukoneogenez Mantığı | TUS İçin Ezbersiz Anlatım | TUS Biyokimya, Prof. Dr. Servet Çete",
-              "url": "https://www.youtube.com/watch?v=OKOCkO4QKNQ",
-              "thumbnail": "https://i.ytimg.com/vi/OKOCkO4QKNQ/hqdefault.jpg",
-              "channel": "Ferrum"
-            }
-          ],
-          "contentComplete": true
-        },
-        {
-          "id": "PLB0hn7Hw33suxkuGWUKroLxwf0HFnnGLe",
-          "title": "Üniversite Kimyası Genel Kimya I ve II",
-          "url": "https://www.youtube.com/playlist?list=PLB0hn7Hw33suxkuGWUKroLxwf0HFnnGLe",
-          "videoCount": 1,
-          "videos": [
-            {
-              "id": "61-RUr3snkg",
-              "title": "Genel Kimya 2 Final Tekrarı - 1 | Vize-Final İçin, Tüm Fakülteler | Prof. Dr. Ertan Yıldırım",
-              "url": "https://www.youtube.com/watch?v=61-RUr3snkg",
-              "thumbnail": "https://i.ytimg.com/vi/61-RUr3snkg/hqdefault.jpg",
-              "channel": "Ferrum"
-            }
-          ],
-          "contentComplete": true
-        },
-        {
-          "id": "PLB0hn7Hw33su7rnL0aT7_m5RzFhvyeE_D",
-          "title": "Konu Denemeleri | TYT - AYT Kimya",
-          "url": "https://www.youtube.com/playlist?list=PLB0hn7Hw33su7rnL0aT7_m5RzFhvyeE_D",
-          "videoCount": 5,
-          "videos": [
-            {
-              "id": "u_rBPrueC8c",
-              "title": "Elektroliz, Aldehit-Keton, Kçç | Soru Çözümü",
-              "url": "https://www.youtube.com/watch?v=u_rBPrueC8c",
-              "thumbnail": "https://i.ytimg.com/vi/u_rBPrueC8c/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "_ntxZPPVxFs",
-              "title": "Bu Konu İçin Strese Girmen ŞAKA MIĞĞĞ? | Kimyasal Denge Konu Denemeleri",
-              "url": "https://www.youtube.com/watch?v=_ntxZPPVxFs",
-              "thumbnail": "https://i.ytimg.com/vi/_ntxZPPVxFs/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "9P6UNaua2Io",
-              "title": "Herkes ayt kimyanın vakkosu sanarken aslinda dingi dingi din konusu olma işi",
-              "url": "https://www.youtube.com/watch?v=9P6UNaua2Io",
-              "thumbnail": "https://i.ytimg.com/vi/9P6UNaua2Io/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "DP1fupBakLI",
-              "title": "Elektroliz (sadece 5 soru, 1 net var buradan) | Konu Denemesi",
-              "url": "https://www.youtube.com/watch?v=DP1fupBakLI",
-              "thumbnail": "https://i.ytimg.com/vi/DP1fupBakLI/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "kjkLop3Oiig",
-              "title": "Sınava Yaklaştıkça Organik Karışıyorsa Bu Video Sana Göre | Organik Kimya | Konu Denemesi",
-              "url": "https://www.youtube.com/watch?v=kjkLop3Oiig",
-              "thumbnail": "https://i.ytimg.com/vi/kjkLop3Oiig/hqdefault.jpg",
-              "channel": "Ferrum"
-            }
-          ],
-          "contentComplete": true
-        },
-        {
-          "id": "PLB0hn7Hw33stZNtM1vqxx9BeJiLzU5hLP",
-          "title": "13 Günde AYT Kimya Kampı",
-          "url": "https://www.youtube.com/playlist?list=PLB0hn7Hw33stZNtM1vqxx9BeJiLzU5hLP",
-          "videoCount": 22,
-          "videos": [
-            {
-              "id": "ni__RhQWaUg",
-              "title": "13 Günde AYT Kimya Bitiren Kamp! | 21 Deneme + Full Tekrar (2026 YKS)",
-              "url": "https://www.youtube.com/watch?v=ni__RhQWaUg",
-              "thumbnail": "https://i.ytimg.com/vi/ni__RhQWaUg/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "DxGcq-WY8HA",
-              "title": "AYT Kimya Modern Atom Teorisi | 13 Günde AYT Kampı 1. Gün (Full Tekrar)",
-              "url": "https://www.youtube.com/watch?v=DxGcq-WY8HA",
-              "thumbnail": "https://i.ytimg.com/vi/DxGcq-WY8HA/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "zk1WsGKZ3tg",
-              "title": "AYT Kimya Gazlar Full Tekrar | 13 Günde AYT Kampı 2. Gün (2026 YKS)",
-              "url": "https://www.youtube.com/watch?v=zk1WsGKZ3tg",
-              "thumbnail": "https://i.ytimg.com/vi/zk1WsGKZ3tg/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "CGUivpN2euo",
-              "title": "AYT Kimya Sıvı Çözeltiler Full Tekrar | 13 Günde AYT Kampı 3. Gün (2026 YKS)",
-              "url": "https://www.youtube.com/watch?v=CGUivpN2euo",
-              "thumbnail": "https://i.ytimg.com/vi/CGUivpN2euo/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "x262T1wo4yY",
-              "title": "AYT Kimya Kimyasal Tepkimelerde Enerji | Full Tekrar (13 Günde AYT Kampı 4. Gün – 2026)",
-              "url": "https://www.youtube.com/watch?v=x262T1wo4yY",
-              "thumbnail": "https://i.ytimg.com/vi/x262T1wo4yY/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "FE5VAUXF__k",
-              "title": "AYT Kimya Tepkimelerde Hız | Full Tekrar (13 Günde AYT Kampı 5. Gün – 2026)",
-              "url": "https://www.youtube.com/watch?v=FE5VAUXF__k",
-              "thumbnail": "https://i.ytimg.com/vi/FE5VAUXF__k/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "YrEAbJYMgqs",
-              "title": "AYT Kimya Kimyasal Tepkimelerde Denge | Full Tekrar (13 Günde AYT Kampı 6. Gün – 2026",
-              "url": "https://www.youtube.com/watch?v=YrEAbJYMgqs",
-              "thumbnail": "https://i.ytimg.com/vi/YrEAbJYMgqs/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "wXpfmbRYEes",
-              "title": "AYT Kimya Asit Baz Dengesi | Full Tekrar (13 Günde AYT Kampı 7. Gün – 2026)",
-              "url": "https://www.youtube.com/watch?v=wXpfmbRYEes",
-              "thumbnail": "https://i.ytimg.com/vi/wXpfmbRYEes/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "TAenHcQi47Y",
-              "title": "AYT Kimya Çözünürlük Dengesi | Full Tekrar (13 Günde AYT Kampı 8. Gün – 2026)",
-              "url": "https://www.youtube.com/watch?v=TAenHcQi47Y",
-              "thumbnail": "https://i.ytimg.com/vi/TAenHcQi47Y/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "3bDMLRNqOng",
-              "title": "AYT Kimya Kimya ve Elektrik | Full Tekrar (13 Günde AYT Kampı 9. Gün – 2026)",
-              "url": "https://www.youtube.com/watch?v=3bDMLRNqOng",
-              "thumbnail": "https://i.ytimg.com/vi/3bDMLRNqOng/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "gGkMDpBbBic",
-              "title": "AYT Kimya Karbon Kimyasına Giriş | Full Tekrar (13 Günde AYT Kampı 10. Gün – 2026)",
-              "url": "https://www.youtube.com/watch?v=gGkMDpBbBic",
-              "thumbnail": "https://i.ytimg.com/vi/gGkMDpBbBic/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "oxt2MXyQ29c",
-              "title": "AYT Kimya Hidrokarbonlar | Full Tekrar (13 Günde AYT Kampı 11. Gün – 2026)",
-              "url": "https://www.youtube.com/watch?v=oxt2MXyQ29c",
-              "thumbnail": "https://i.ytimg.com/vi/oxt2MXyQ29c/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "1A6R2WAXYGA",
-              "title": "AYT Kimya Organik Bileşikler | Full Tekrar (13 Günde AYT Kampı 12. Gün – 2026)",
-              "url": "https://www.youtube.com/watch?v=1A6R2WAXYGA",
-              "thumbnail": "https://i.ytimg.com/vi/1A6R2WAXYGA/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "BsZigE37CvQ",
-              "title": "AYT Kimya Enerji Kaynakları ve Bilimsel Gelişmeler | Full Tekrar (13 Günde AYT Kampı 13. Gün – 2026)",
-              "url": "https://www.youtube.com/watch?v=BsZigE37CvQ",
-              "thumbnail": "https://i.ytimg.com/vi/BsZigE37CvQ/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "XhMshquWqn4",
-              "title": "01. Deneme | Ferrum AYT Kimya Branş Denemeleri",
-              "url": "https://www.youtube.com/watch?v=XhMshquWqn4",
-              "thumbnail": "https://i.ytimg.com/vi/XhMshquWqn4/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "zWwOOW-rKDU",
-              "title": "02. Deneme | Ferrum AYT Kimya Branş Denemeleri",
-              "url": "https://www.youtube.com/watch?v=zWwOOW-rKDU",
-              "thumbnail": "https://i.ytimg.com/vi/zWwOOW-rKDU/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "upqlJwlTRgA",
-              "title": "03. Deneme | Ferrum AYT Kimya Branş Denemeleri",
-              "url": "https://www.youtube.com/watch?v=upqlJwlTRgA",
-              "thumbnail": "https://i.ytimg.com/vi/upqlJwlTRgA/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "mYW3jrnP8zE",
-              "title": "04. Deneme | Ferrum AYT Kimya Branş Denemeleri",
-              "url": "https://www.youtube.com/watch?v=mYW3jrnP8zE",
-              "thumbnail": "https://i.ytimg.com/vi/mYW3jrnP8zE/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "VxhRe9bzeGY",
-              "title": "05. Deneme | Ferrum AYT Kimya Branş Denemeleri",
-              "url": "https://www.youtube.com/watch?v=VxhRe9bzeGY",
-              "thumbnail": "https://i.ytimg.com/vi/VxhRe9bzeGY/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "mRe9OMGjCak",
-              "title": "06. Deneme | Ferrum AYT Kimya Branş Denemeleri",
-              "url": "https://www.youtube.com/watch?v=mRe9OMGjCak",
-              "thumbnail": "https://i.ytimg.com/vi/mRe9OMGjCak/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "U3mhl6ma5DE",
-              "title": "07. Deneme | Ferrum AYT Kimya Branş Denemeleri",
-              "url": "https://www.youtube.com/watch?v=U3mhl6ma5DE",
-              "thumbnail": "https://i.ytimg.com/vi/U3mhl6ma5DE/hqdefault.jpg",
-              "channel": "Ferrum"
-            },
-            {
-              "id": "PDiH9wmGrTc",
-              "title": "AYT'nin Temeli Burada Atılıyor | 11. Sınıf Konuları TEK PART",
-              "url": "https://www.youtube.com/watch?v=PDiH9wmGrTc",
-              "thumbnail": "https://i.ytimg.com/vi/PDiH9wmGrTc/hqdefault.jpg",
-              "channel": "Ferrum"
-            }
-          ],
-          "contentComplete": true
         }
       ],
       "videos": [
@@ -4310,7 +4499,7 @@
           "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-05T11:12:41.144Z"
+      "refreshedAt": "2026-12-06T10:56:07.653Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -4322,8 +4511,8 @@
         "Biyoloji"
       ],
       "archiveIndex": "media/my-teachers/biosem/index.json",
-      "videoCount": 478,
-      "playlistCount": 9,
+      "videoCount": 481,
+      "playlistCount": 16,
       "archiveComplete": true,
       "playlists": [
         {
@@ -5165,767 +5354,116 @@
           "contentComplete": true
         },
         {
-          "id": "PLqLwBmByktJXYLOn2HhcXWpIH0fuIa_pk",
-          "title": "42 GÜNDE AYT BİYOLOJİ KAMPI | YKS 2027 AYT",
-          "url": "https://www.youtube.com/playlist?list=PLqLwBmByktJXYLOn2HhcXWpIH0fuIa_pk",
-          "videoCount": 101,
+          "id": "PLqLwBmByktJXOzBkuTJi2228xEWkGPwS8",
+          "title": "12 GÜNDE AYT BİYOLOJİ | KRİTİK KONULAR | YKS 2027 AYT",
+          "url": "https://www.youtube.com/playlist?list=PLqLwBmByktJXOzBkuTJi2228xEWkGPwS8",
+          "videoCount": 13,
           "videos": [
             {
-              "id": "4gbxoMHYNJ8",
-              "title": "AYT Biyoloji Kampı | 2026-2027 | Biosem Biyoloji",
-              "url": "https://www.youtube.com/watch?v=4gbxoMHYNJ8",
-              "thumbnail": "https://i.ytimg.com/vi/4gbxoMHYNJ8/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
+              "id": "78KEOnIwdCg",
+              "title": "AYT Biyolojide Bu Sene Ne Çıkar? | 12 GÜNDE AYT KRİTİK KONULAR KAMPI | 0. GÜN",
+              "url": "https://www.youtube.com/watch?v=78KEOnIwdCg",
+              "thumbnail": "https://i.ytimg.com/vi/78KEOnIwdCg/hqdefault.jpg",
+              "channel": "Biosem"
             },
             {
-              "id": "NcJXW80OtWA",
-              "title": "AYT Biyoloji Kampı | 42 Gün Kamp Takvimi | Biosem AYT Biyoloji | Zeduva",
-              "url": "https://www.youtube.com/watch?v=NcJXW80OtWA",
-              "thumbnail": "https://i.ytimg.com/vi/NcJXW80OtWA/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
+              "id": "Ulva--bG-S8",
+              "title": "AYT Biyoloji Kritik Konular 1.Gün | Sinir Sistemi | Biosem",
+              "url": "https://www.youtube.com/watch?v=Ulva--bG-S8",
+              "thumbnail": "https://i.ytimg.com/vi/Ulva--bG-S8/hqdefault.jpg",
+              "channel": "Biosem"
             },
             {
-              "id": "pU9hM9rhkOI",
-              "title": "Nöron Yapısı ve İmpuls İletimi | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 1.GÜN",
-              "url": "https://www.youtube.com/watch?v=pU9hM9rhkOI",
-              "thumbnail": "https://i.ytimg.com/vi/pU9hM9rhkOI/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
+              "id": "3Yaq-QrozyM",
+              "title": "AYT Biyoloji Kritik Konular 2.Gün | Endokrin Sistem | Biosem",
+              "url": "https://www.youtube.com/watch?v=3Yaq-QrozyM",
+              "thumbnail": "https://i.ytimg.com/vi/3Yaq-QrozyM/hqdefault.jpg",
+              "channel": "Biosem"
             },
             {
-              "id": "y-yI0JBT1zA",
-              "title": "Nöron Yapısı ve İmpuls İletimi Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 1.GÜN",
-              "url": "https://www.youtube.com/watch?v=y-yI0JBT1zA",
-              "thumbnail": "https://i.ytimg.com/vi/y-yI0JBT1zA/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
+              "id": "BvziVtgJjzc",
+              "title": "AYT Biyoloji Kritik Konular 3.Gün | Duyu Organları | Biosem",
+              "url": "https://www.youtube.com/watch?v=BvziVtgJjzc",
+              "thumbnail": "https://i.ytimg.com/vi/BvziVtgJjzc/hqdefault.jpg",
+              "channel": "Biosem"
             },
             {
-              "id": "C6HSM3oNx6c",
-              "title": "Beyin | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 1.GÜN",
-              "url": "https://www.youtube.com/watch?v=C6HSM3oNx6c",
-              "thumbnail": "https://i.ytimg.com/vi/C6HSM3oNx6c/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
+              "id": "nTbxsp--PYc",
+              "title": "AYT Biyoloji Kritik Konular 4.Gün | Destek Hareket - Sindirim Sistemi | Biosem",
+              "url": "https://www.youtube.com/watch?v=nTbxsp--PYc",
+              "thumbnail": "https://i.ytimg.com/vi/nTbxsp--PYc/hqdefault.jpg",
+              "channel": "Biosem"
             },
             {
-              "id": "OxSrIQOMUYg",
-              "title": "Beyin Yapısı ve Görevleri Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 1.GÜN",
-              "url": "https://www.youtube.com/watch?v=OxSrIQOMUYg",
-              "thumbnail": "https://i.ytimg.com/vi/OxSrIQOMUYg/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
+              "id": "wSdAwh23O1U",
+              "title": "AYT Biyoloji Kritik Konular 5.Gün | Dolaşım Sistemi | Biosem",
+              "url": "https://www.youtube.com/watch?v=wSdAwh23O1U",
+              "thumbnail": "https://i.ytimg.com/vi/wSdAwh23O1U/hqdefault.jpg",
+              "channel": "Biosem"
             },
             {
-              "id": "hodnZXx7G-o",
-              "title": "Omurilik ve Çevresel Sinir Sistemi | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 2.GÜN",
-              "url": "https://www.youtube.com/watch?v=hodnZXx7G-o",
-              "thumbnail": "https://i.ytimg.com/vi/hodnZXx7G-o/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
+              "id": "6w9t9LiztT8",
+              "title": "AYT Biyoloji Kritik Konular 6.Gün | Solunum Üriner Sistem | Biosem",
+              "url": "https://www.youtube.com/watch?v=6w9t9LiztT8",
+              "thumbnail": "https://i.ytimg.com/vi/6w9t9LiztT8/hqdefault.jpg",
+              "channel": "Biosem"
             },
             {
-              "id": "ZPWxY77k_gg",
-              "title": "Omurilik ÇSS Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 2.GÜN",
-              "url": "https://www.youtube.com/watch?v=ZPWxY77k_gg",
-              "thumbnail": "https://i.ytimg.com/vi/ZPWxY77k_gg/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
+              "id": "ffhuEEnxZBA",
+              "title": "AYT Biyoloji Kritik Konular 7.Gün | Üreme Sistemi | Biosem",
+              "url": "https://www.youtube.com/watch?v=ffhuEEnxZBA",
+              "thumbnail": "https://i.ytimg.com/vi/ffhuEEnxZBA/hqdefault.jpg",
+              "channel": "Biosem"
             },
             {
-              "id": "g3jrMT9BFbk",
-              "title": "Endokrin Sistem - Hormonlar | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 3.GÜN",
-              "url": "https://www.youtube.com/watch?v=g3jrMT9BFbk",
-              "thumbnail": "https://i.ytimg.com/vi/g3jrMT9BFbk/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
+              "id": "JTtymV7MX_w",
+              "title": "AYT Biyoloji Kritik Konular 8.Gün | Komünite ve Popülasyon Ekolojisi | Biosem",
+              "url": "https://www.youtube.com/watch?v=JTtymV7MX_w",
+              "thumbnail": "https://i.ytimg.com/vi/JTtymV7MX_w/hqdefault.jpg",
+              "channel": "Biosem"
             },
             {
-              "id": "05shz33arQE",
-              "title": "Hipofiz Bezi | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 3.GÜN",
-              "url": "https://www.youtube.com/watch?v=05shz33arQE",
-              "thumbnail": "https://i.ytimg.com/vi/05shz33arQE/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
+              "id": "Z8NjDLJKysE",
+              "title": "AYT Biyoloji Kritik Konular 9.Gün | Nükleik Asitler ve Protein Sentezi | Biosem",
+              "url": "https://www.youtube.com/watch?v=Z8NjDLJKysE",
+              "thumbnail": "https://i.ytimg.com/vi/Z8NjDLJKysE/hqdefault.jpg",
+              "channel": "Biosem"
             },
             {
-              "id": "nw7ShClFvbc",
-              "title": "Endokrin bezler - Hipofiz bezi Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 3.GÜN",
-              "url": "https://www.youtube.com/watch?v=nw7ShClFvbc",
-              "thumbnail": "https://i.ytimg.com/vi/nw7ShClFvbc/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
+              "id": "cFqLBbJt84s",
+              "title": "AYT Biyoloji Kritik Konular 10.Gün | Hücresel Solunum Fermantasyon | Biosem",
+              "url": "https://www.youtube.com/watch?v=cFqLBbJt84s",
+              "thumbnail": "https://i.ytimg.com/vi/cFqLBbJt84s/hqdefault.jpg",
+              "channel": "Biosem"
             },
             {
-              "id": "-6ZZuty7uVo",
-              "title": "Tiroit Paratiroit Bezi | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 4.GÜN",
-              "url": "https://www.youtube.com/watch?v=-6ZZuty7uVo",
-              "thumbnail": "https://i.ytimg.com/vi/-6ZZuty7uVo/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
+              "id": "GWkF8HFyuRQ",
+              "title": "AYT Biyoloji Kritik Konular 11.Gün | Fotosentez Kemosentez | Biosem",
+              "url": "https://www.youtube.com/watch?v=GWkF8HFyuRQ",
+              "thumbnail": "https://i.ytimg.com/vi/GWkF8HFyuRQ/hqdefault.jpg",
+              "channel": "Biosem"
             },
             {
-              "id": "OcKP8qBoqeM",
-              "title": "Tiroit Paratiroit Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 4.GÜN",
-              "url": "https://www.youtube.com/watch?v=OcKP8qBoqeM",
-              "thumbnail": "https://i.ytimg.com/vi/OcKP8qBoqeM/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "KXINHR2XJVo",
-              "title": "Böbrek Üstü Bezi Pankreas | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 4.GÜN",
-              "url": "https://www.youtube.com/watch?v=KXINHR2XJVo",
-              "thumbnail": "https://i.ytimg.com/vi/KXINHR2XJVo/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "rVzZZPBTrdE",
-              "title": "Böbrek üstü - Pankreas Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 4.GÜN",
-              "url": "https://www.youtube.com/watch?v=rVzZZPBTrdE",
-              "thumbnail": "https://i.ytimg.com/vi/rVzZZPBTrdE/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "D55K0V2VeLg",
-              "title": "Eşeysel Bezler ve Diğer Hormonlar | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 4.GÜN",
-              "url": "https://www.youtube.com/watch?v=D55K0V2VeLg",
-              "thumbnail": "https://i.ytimg.com/vi/D55K0V2VeLg/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "rHZHs2AE-XY",
-              "title": "Eşeysel Bezler Diğer Hormonlar Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 4.GÜN",
-              "url": "https://www.youtube.com/watch?v=rHZHs2AE-XY",
-              "thumbnail": "https://i.ytimg.com/vi/rHZHs2AE-XY/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "yPZyQghFvxI",
-              "title": "Endokrin Sistem Genel Tekrar Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 4.GÜN",
-              "url": "https://www.youtube.com/watch?v=yPZyQghFvxI",
-              "thumbnail": "https://i.ytimg.com/vi/yPZyQghFvxI/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "vfinbdM92mc",
-              "title": "Göz - Duyu Organları | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 5.GÜN",
-              "url": "https://www.youtube.com/watch?v=vfinbdM92mc",
-              "thumbnail": "https://i.ytimg.com/vi/vfinbdM92mc/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "rmiDsAtgMGg",
-              "title": "Göz Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 5.GÜN",
-              "url": "https://www.youtube.com/watch?v=rmiDsAtgMGg",
-              "thumbnail": "https://i.ytimg.com/vi/rmiDsAtgMGg/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "F0WoiToThsA",
-              "title": "Kulak - Duyu Organları | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 6.GÜN",
-              "url": "https://www.youtube.com/watch?v=F0WoiToThsA",
-              "thumbnail": "https://i.ytimg.com/vi/F0WoiToThsA/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "mkAXoCDwuPE",
-              "title": "Kulak Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 6.GÜN",
-              "url": "https://www.youtube.com/watch?v=mkAXoCDwuPE",
-              "thumbnail": "https://i.ytimg.com/vi/mkAXoCDwuPE/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "9fCOT4F6mmw",
-              "title": "Burun Dil Deri - Duyu Organları | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 6.GÜN",
-              "url": "https://www.youtube.com/watch?v=9fCOT4F6mmw",
-              "thumbnail": "https://i.ytimg.com/vi/9fCOT4F6mmw/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "EmeektXjgt4",
-              "title": "Burun Dil Deri Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 6.GÜN",
-              "url": "https://www.youtube.com/watch?v=EmeektXjgt4",
-              "thumbnail": "https://i.ytimg.com/vi/EmeektXjgt4/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "tLsPQU4slGo",
-              "title": "Kemik Doku | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 7.GÜN",
-              "url": "https://www.youtube.com/watch?v=tLsPQU4slGo",
-              "thumbnail": "https://i.ytimg.com/vi/tLsPQU4slGo/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "WjZrh5c9c6w",
-              "title": "Kemik Doku Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 7.GÜN",
-              "url": "https://www.youtube.com/watch?v=WjZrh5c9c6w",
-              "thumbnail": "https://i.ytimg.com/vi/WjZrh5c9c6w/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "L9bVEM6IQbs",
-              "title": "Kıkırdak ve Kas Doku | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 8.GÜN",
-              "url": "https://www.youtube.com/watch?v=L9bVEM6IQbs",
-              "thumbnail": "https://i.ytimg.com/vi/L9bVEM6IQbs/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "2GFlRJpylxk",
-              "title": "Kas Kıkırdak Doku Eklemler Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 8.GÜN",
-              "url": "https://www.youtube.com/watch?v=2GFlRJpylxk",
-              "thumbnail": "https://i.ytimg.com/vi/2GFlRJpylxk/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "_Ryw9n8E4o8",
-              "title": "Kas Kasılma Mekanizması | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 9.GÜN",
-              "url": "https://www.youtube.com/watch?v=_Ryw9n8E4o8",
-              "thumbnail": "https://i.ytimg.com/vi/_Ryw9n8E4o8/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "ZdVMTSdHsVQ",
-              "title": "Kas Kasılması ve Genel Tekrar Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 9.GÜN",
-              "url": "https://www.youtube.com/watch?v=ZdVMTSdHsVQ",
-              "thumbnail": "https://i.ytimg.com/vi/ZdVMTSdHsVQ/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "yjnw3jWbwqM",
-              "title": "Sindirim Organları | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 10.GÜN",
-              "url": "https://www.youtube.com/watch?v=yjnw3jWbwqM",
-              "thumbnail": "https://i.ytimg.com/vi/yjnw3jWbwqM/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "ZnYp2HlgJ4U",
-              "title": "Sindirim Organları Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 10.GÜN",
-              "url": "https://www.youtube.com/watch?v=ZnYp2HlgJ4U",
-              "thumbnail": "https://i.ytimg.com/vi/ZnYp2HlgJ4U/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "aJnJVKPubVc",
-              "title": "Karaciğer Pankreas Safra Kesesi | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 11.GÜN",
-              "url": "https://www.youtube.com/watch?v=aJnJVKPubVc",
-              "thumbnail": "https://i.ytimg.com/vi/aJnJVKPubVc/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "lF5k5vT7Uys",
-              "title": "Sindirime Yardımcı Organlar Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 11.GÜN",
-              "url": "https://www.youtube.com/watch?v=lF5k5vT7Uys",
-              "thumbnail": "https://i.ytimg.com/vi/lF5k5vT7Uys/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "gCAl1sk8cic",
-              "title": "Kimyasal Sindirim | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 12.GÜN",
-              "url": "https://www.youtube.com/watch?v=gCAl1sk8cic",
-              "thumbnail": "https://i.ytimg.com/vi/gCAl1sk8cic/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "d1LRXqvPf04",
-              "title": "Emilim Sindirim Hastalıkları | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 13.GÜN",
-              "url": "https://www.youtube.com/watch?v=d1LRXqvPf04",
-              "thumbnail": "https://i.ytimg.com/vi/d1LRXqvPf04/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "IRcZHRUYe9k",
-              "title": "Sindirim Emilim Genel Tekrar Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 13.GÜN",
-              "url": "https://www.youtube.com/watch?v=IRcZHRUYe9k",
-              "thumbnail": "https://i.ytimg.com/vi/IRcZHRUYe9k/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "fSjrDyg76_A",
-              "title": "Kalp | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 14.GÜN",
-              "url": "https://www.youtube.com/watch?v=fSjrDyg76_A",
-              "thumbnail": "https://i.ytimg.com/vi/fSjrDyg76_A/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "Q14g8dOhFxM",
-              "title": "Kalp Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 14.GÜN",
-              "url": "https://www.youtube.com/watch?v=Q14g8dOhFxM",
-              "thumbnail": "https://i.ytimg.com/vi/Q14g8dOhFxM/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "5jtNqurkZtQ",
-              "title": "Atar Toplar Kılcal Damar Kan Dolaşımı | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 15.GÜN",
-              "url": "https://www.youtube.com/watch?v=5jtNqurkZtQ",
-              "thumbnail": "https://i.ytimg.com/vi/5jtNqurkZtQ/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "IOOh_xFPRZM",
-              "title": "Kan Damarları Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 15.GÜN",
-              "url": "https://www.youtube.com/watch?v=IOOh_xFPRZM",
-              "thumbnail": "https://i.ytimg.com/vi/IOOh_xFPRZM/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "FH6H8-I0C9w",
-              "title": "Kan Yapısı ve Lenf Dolaşımı | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 16.GÜN",
-              "url": "https://www.youtube.com/watch?v=FH6H8-I0C9w",
-              "thumbnail": "https://i.ytimg.com/vi/FH6H8-I0C9w/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "gbZueD--mzM",
-              "title": "Kan Yapısı ve Lenf Dolaşımı Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 16.GÜN",
-              "url": "https://www.youtube.com/watch?v=gbZueD--mzM",
-              "thumbnail": "https://i.ytimg.com/vi/gbZueD--mzM/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "x9H7-Q1biSg",
-              "title": "Bağışıklık Sistemi | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 17.GÜN",
-              "url": "https://www.youtube.com/watch?v=x9H7-Q1biSg",
-              "thumbnail": "https://i.ytimg.com/vi/x9H7-Q1biSg/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "oqbkyxnqSmQ",
-              "title": "Bağışıklık Sistemi Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 17.GÜN",
-              "url": "https://www.youtube.com/watch?v=oqbkyxnqSmQ",
-              "thumbnail": "https://i.ytimg.com/vi/oqbkyxnqSmQ/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "nCO8yLDJtTg",
-              "title": "Dolaşım - Bağışıklık Sistemi Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 17.GÜN",
-              "url": "https://www.youtube.com/watch?v=nCO8yLDJtTg",
-              "thumbnail": "https://i.ytimg.com/vi/nCO8yLDJtTg/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "dzHKTJbQbJg",
-              "title": "Solunum Sistemi - Solunum Organları | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 18.GÜN",
-              "url": "https://www.youtube.com/watch?v=dzHKTJbQbJg",
-              "thumbnail": "https://i.ytimg.com/vi/dzHKTJbQbJg/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "cFDyO2l-tlQ",
-              "title": "Solunum Sistemi - Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 18.GÜN",
-              "url": "https://www.youtube.com/watch?v=cFDyO2l-tlQ",
-              "thumbnail": "https://i.ytimg.com/vi/cFDyO2l-tlQ/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "j52uZGPpJKw",
-              "title": "Solunum Gazlarının Taşınması | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 18.GÜN",
-              "url": "https://www.youtube.com/watch?v=j52uZGPpJKw",
-              "thumbnail": "https://i.ytimg.com/vi/j52uZGPpJKw/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "ZfuOH8a2tgo",
-              "title": "Solunum Gazlarının Taşınması Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 18.GÜN",
-              "url": "https://www.youtube.com/watch?v=ZfuOH8a2tgo",
-              "thumbnail": "https://i.ytimg.com/vi/ZfuOH8a2tgo/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "Tq1561o7xeY",
-              "title": "Böbrek Yapısı - Üriner Sistem | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 19.GÜN",
-              "url": "https://www.youtube.com/watch?v=Tq1561o7xeY",
-              "thumbnail": "https://i.ytimg.com/vi/Tq1561o7xeY/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "gprj2gff1yI",
-              "title": "Böbrek Yapısı - Üriner Sistem Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 19.GÜN",
-              "url": "https://www.youtube.com/watch?v=gprj2gff1yI",
-              "thumbnail": "https://i.ytimg.com/vi/gprj2gff1yI/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "UqB81-b8VJI",
-              "title": "İdrar Oluşumu - Üriner Sistem | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 20.GÜN",
-              "url": "https://www.youtube.com/watch?v=UqB81-b8VJI",
-              "thumbnail": "https://i.ytimg.com/vi/UqB81-b8VJI/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "R2EHOi_HgQI",
-              "title": "İdrar Oluşumu Soru Çözümü - Üriner Sistem | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 20.GÜN",
-              "url": "https://www.youtube.com/watch?v=R2EHOi_HgQI",
-              "thumbnail": "https://i.ytimg.com/vi/R2EHOi_HgQI/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "qSnUatDJwAU",
-              "title": "Üriner Sistem Genel Tekrar | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 21.GÜN",
-              "url": "https://www.youtube.com/watch?v=qSnUatDJwAU",
-              "thumbnail": "https://i.ytimg.com/vi/qSnUatDJwAU/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "YUOqq99S4dU",
-              "title": "Erkek ve Dişi Üreme Sistemi | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 22.GÜN",
-              "url": "https://www.youtube.com/watch?v=YUOqq99S4dU",
-              "thumbnail": "https://i.ytimg.com/vi/YUOqq99S4dU/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "bR1y-rHJpcY",
-              "title": "Erkek ve Dişi Üreme Sistemi Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 22.GÜN",
-              "url": "https://www.youtube.com/watch?v=bR1y-rHJpcY",
-              "thumbnail": "https://i.ytimg.com/vi/bR1y-rHJpcY/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "4Iox2kZNwCg",
-              "title": "Embriyonik Gelişim | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 23.GÜN",
-              "url": "https://www.youtube.com/watch?v=4Iox2kZNwCg",
-              "thumbnail": "https://i.ytimg.com/vi/4Iox2kZNwCg/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "hKiVEFUuF14",
-              "title": "Embriyonik Gelişim- Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 23.GÜN",
-              "url": "https://www.youtube.com/watch?v=hKiVEFUuF14",
-              "thumbnail": "https://i.ytimg.com/vi/hKiVEFUuF14/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "q8m---PIrC0",
-              "title": "Komünite Ekolojisi-1 | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 24.GÜN",
-              "url": "https://www.youtube.com/watch?v=q8m---PIrC0",
-              "thumbnail": "https://i.ytimg.com/vi/q8m---PIrC0/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "7-4TQwOFlJg",
-              "title": "Komünite Ekolojisi-1 Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 24.GÜN",
-              "url": "https://www.youtube.com/watch?v=7-4TQwOFlJg",
-              "thumbnail": "https://i.ytimg.com/vi/7-4TQwOFlJg/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "bS0N0Emx8B8",
-              "title": "Komünite Ekolojisi-2 | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 25.GÜN",
-              "url": "https://www.youtube.com/watch?v=bS0N0Emx8B8",
-              "thumbnail": "https://i.ytimg.com/vi/bS0N0Emx8B8/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "FHrRmO7lmoM",
-              "title": "Komünite Ekolojisi-2 Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 25.GÜN",
-              "url": "https://www.youtube.com/watch?v=FHrRmO7lmoM",
-              "thumbnail": "https://i.ytimg.com/vi/FHrRmO7lmoM/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "zK2W2vggrM4",
-              "title": "Komünite Ekolojisi-2 Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 25.GÜN",
-              "url": "https://www.youtube.com/watch?v=zK2W2vggrM4",
-              "thumbnail": "https://i.ytimg.com/vi/zK2W2vggrM4/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "tfPW0RvZTAA",
-              "title": "Popülasyon Ekolojisi | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 26-27.GÜN",
-              "url": "https://www.youtube.com/watch?v=tfPW0RvZTAA",
-              "thumbnail": "https://i.ytimg.com/vi/tfPW0RvZTAA/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "XUSrzjdq0qs",
-              "title": "Popülasyon Ekolojisi Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 26-27.GÜN",
-              "url": "https://www.youtube.com/watch?v=XUSrzjdq0qs",
-              "thumbnail": "https://i.ytimg.com/vi/XUSrzjdq0qs/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "1aeG1KcghDU",
-              "title": "Popülasyon Ekolojisi Genel Tekrar | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 26-27.GÜN",
-              "url": "https://www.youtube.com/watch?v=1aeG1KcghDU",
-              "thumbnail": "https://i.ytimg.com/vi/1aeG1KcghDU/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "6VuqedeRoOg",
-              "title": "Nükleik Asitler, Replikasyon | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 28.GÜN",
-              "url": "https://www.youtube.com/watch?v=6VuqedeRoOg",
-              "thumbnail": "https://i.ytimg.com/vi/6VuqedeRoOg/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "ZYSVUXPCkMw",
-              "title": "Nükleik Asitler, Replikasyon -Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 28.GÜN",
-              "url": "https://www.youtube.com/watch?v=ZYSVUXPCkMw",
-              "thumbnail": "https://i.ytimg.com/vi/ZYSVUXPCkMw/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "jJnzZEtSOR8",
-              "title": "Protein Sentezi | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 29.GÜN",
-              "url": "https://www.youtube.com/watch?v=jJnzZEtSOR8",
-              "thumbnail": "https://i.ytimg.com/vi/jJnzZEtSOR8/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "ASl3FOp7h38",
-              "title": "Protein Sentezi - Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 29.GÜN",
-              "url": "https://www.youtube.com/watch?v=ASl3FOp7h38",
-              "thumbnail": "https://i.ytimg.com/vi/ASl3FOp7h38/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "dNmAzT9xjoY",
-              "title": "Biyoteknoloji ve Gen Mühendisliği | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 30.GÜN",
-              "url": "https://www.youtube.com/watch?v=dNmAzT9xjoY",
-              "thumbnail": "https://i.ytimg.com/vi/dNmAzT9xjoY/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "C9SMC82MSJ8",
-              "title": "Biyoteknoloji - Gen Mühendisliği Soru Çözümü |42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027|30.GÜN",
-              "url": "https://www.youtube.com/watch?v=C9SMC82MSJ8",
-              "thumbnail": "https://i.ytimg.com/vi/C9SMC82MSJ8/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "DAZFyLfpzhg",
-              "title": "Hücresel Solunum Özet | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 31.GÜN",
-              "url": "https://www.youtube.com/watch?v=DAZFyLfpzhg",
-              "thumbnail": "https://i.ytimg.com/vi/DAZFyLfpzhg/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "KRpV-eK9zY0",
-              "title": "Glikoliz - Son Ürün Evresi | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 32.GÜN",
-              "url": "https://www.youtube.com/watch?v=KRpV-eK9zY0",
-              "thumbnail": "https://i.ytimg.com/vi/KRpV-eK9zY0/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "EREKDmAsZvk",
-              "title": "Glikoliz - Son Ürün Evresi Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 32.GÜN",
-              "url": "https://www.youtube.com/watch?v=EREKDmAsZvk",
-              "thumbnail": "https://i.ytimg.com/vi/EREKDmAsZvk/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "vbhHjTezrTo",
-              "title": "Krebs Döngüsü (Sitrik Asit Döngüsü) | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 33.GÜN",
-              "url": "https://www.youtube.com/watch?v=vbhHjTezrTo",
-              "thumbnail": "https://i.ytimg.com/vi/vbhHjTezrTo/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "lnNvHiNyz3o",
-              "title": "ETS ve Anaerobik Solunum | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 33.GÜN",
-              "url": "https://www.youtube.com/watch?v=lnNvHiNyz3o",
-              "thumbnail": "https://i.ytimg.com/vi/lnNvHiNyz3o/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "Ly2ECmDCbOE",
-              "title": "Hücresel solunum Fermantasyon Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 33.GÜN",
-              "url": "https://www.youtube.com/watch?v=Ly2ECmDCbOE",
-              "thumbnail": "https://i.ytimg.com/vi/Ly2ECmDCbOE/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "7HRudQ2owE8",
-              "title": "Fotosentez Özet | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 34.GÜN",
-              "url": "https://www.youtube.com/watch?v=7HRudQ2owE8",
-              "thumbnail": "https://i.ytimg.com/vi/7HRudQ2owE8/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "VwoLSnwHQEo",
-              "title": "Fotosentez Evreleri | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 34.GÜN",
-              "url": "https://www.youtube.com/watch?v=VwoLSnwHQEo",
-              "thumbnail": "https://i.ytimg.com/vi/VwoLSnwHQEo/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "Foaj6bPl7Vs",
-              "title": "Fotosentez Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 34.GÜN",
-              "url": "https://www.youtube.com/watch?v=Foaj6bPl7Vs",
-              "thumbnail": "https://i.ytimg.com/vi/Foaj6bPl7Vs/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "oxJO6ZBM45E",
-              "title": "Fotosentez Kemosentez | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 35.GÜN",
-              "url": "https://www.youtube.com/watch?v=oxJO6ZBM45E",
-              "thumbnail": "https://i.ytimg.com/vi/oxJO6ZBM45E/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "bsh-lkGfkxQ",
-              "title": "Fotosentez Kemosentez Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 35.GÜN",
-              "url": "https://www.youtube.com/watch?v=bsh-lkGfkxQ",
-              "thumbnail": "https://i.ytimg.com/vi/bsh-lkGfkxQ/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "lotZMYNiC78",
-              "title": "Solunum Fotosentez Kemosentez Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 35.GÜN",
-              "url": "https://www.youtube.com/watch?v=lotZMYNiC78",
-              "thumbnail": "https://i.ytimg.com/vi/lotZMYNiC78/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "__rs9PAqWvA",
-              "title": "Bitkisel Dokular | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 36.GÜN",
-              "url": "https://www.youtube.com/watch?v=__rs9PAqWvA",
-              "thumbnail": "https://i.ytimg.com/vi/__rs9PAqWvA/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "vYfDzc7_jqQ",
-              "title": "Bitkisel Dokular Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 36.GÜN",
-              "url": "https://www.youtube.com/watch?v=vYfDzc7_jqQ",
-              "thumbnail": "https://i.ytimg.com/vi/vYfDzc7_jqQ/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "8Nj-t7B2FaM",
-              "title": "Bitki Organları | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 37.GÜN",
-              "url": "https://www.youtube.com/watch?v=8Nj-t7B2FaM",
-              "thumbnail": "https://i.ytimg.com/vi/8Nj-t7B2FaM/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "hUz-zbynWQ0",
-              "title": "Bitki Organları Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 37.GÜN",
-              "url": "https://www.youtube.com/watch?v=hUz-zbynWQ0",
-              "thumbnail": "https://i.ytimg.com/vi/hUz-zbynWQ0/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "Cu8D1It1COo",
-              "title": "Bitkide Taşıma | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 38.GÜN",
-              "url": "https://www.youtube.com/watch?v=Cu8D1It1COo",
-              "thumbnail": "https://i.ytimg.com/vi/Cu8D1It1COo/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "n6d1ThkRUbg",
-              "title": "Bitkide Taşıma Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 38.GÜN",
-              "url": "https://www.youtube.com/watch?v=n6d1ThkRUbg",
-              "thumbnail": "https://i.ytimg.com/vi/n6d1ThkRUbg/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "EPMHNZz5Io8",
-              "title": "Bitkisel Hormonlar | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 39.GÜN",
-              "url": "https://www.youtube.com/watch?v=EPMHNZz5Io8",
-              "thumbnail": "https://i.ytimg.com/vi/EPMHNZz5Io8/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "Uyd7r3TbUWw",
-              "title": "Bitkisel Hormonlar Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 39.GÜN",
-              "url": "https://www.youtube.com/watch?v=Uyd7r3TbUWw",
-              "thumbnail": "https://i.ytimg.com/vi/Uyd7r3TbUWw/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "U1nEblJS6R4",
-              "title": "Bitkide Hareket | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 40.GÜN",
-              "url": "https://www.youtube.com/watch?v=U1nEblJS6R4",
-              "thumbnail": "https://i.ytimg.com/vi/U1nEblJS6R4/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "C9rzaYo8wBs",
-              "title": "Bitkide Hareket Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 40.GÜN",
-              "url": "https://www.youtube.com/watch?v=C9rzaYo8wBs",
-              "thumbnail": "https://i.ytimg.com/vi/C9rzaYo8wBs/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "qSRb-0PM_08",
-              "title": "Bitkide Üreme ve Gelişme | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 41.GÜN",
-              "url": "https://www.youtube.com/watch?v=qSRb-0PM_08",
-              "thumbnail": "https://i.ytimg.com/vi/qSRb-0PM_08/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "ZpZoOO8XPoM",
-              "title": "Bitkide Üreme ve Gelişme Soru Çözümü | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 41.GÜN",
-              "url": "https://www.youtube.com/watch?v=ZpZoOO8XPoM",
-              "thumbnail": "https://i.ytimg.com/vi/ZpZoOO8XPoM/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "gfP7ytMaUW4",
-              "title": "Canlılar ve Çevre | 42 GÜNDE AYRINTILI AYT BİYOLOJİ KAMPI 2026-2027 | 42.GÜN",
-              "url": "https://www.youtube.com/watch?v=gfP7ytMaUW4",
-              "thumbnail": "https://i.ytimg.com/vi/gfP7ytMaUW4/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "Wm-m3L9XmDw",
-              "title": "58 Soruyla AYT Biyoloji Deneme Çözümü | Mart Full Tekrar | Biosem | Zeduva",
-              "url": "https://www.youtube.com/watch?v=Wm-m3L9XmDw",
-              "thumbnail": "https://i.ytimg.com/vi/Wm-m3L9XmDw/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "ircNeDuE88o",
-              "title": "51 Soruyla AYT Biyoloji Deneme Çözümü | Son Full Tekrar Biosem | Zeduva",
-              "url": "https://www.youtube.com/watch?v=ircNeDuE88o",
-              "thumbnail": "https://i.ytimg.com/vi/ircNeDuE88o/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
-            },
-            {
-              "id": "oJ1z7spDyDs",
-              "title": "AYT Biyoloji Full Tekrar - Biosem Cep Kitabı | Zeduva",
-              "url": "https://www.youtube.com/watch?v=oJ1z7spDyDs",
-              "thumbnail": "https://i.ytimg.com/vi/oJ1z7spDyDs/hqdefault.jpg",
-              "channel": "Biosem Biyoloji"
+              "id": "kCv0CRHWqK0",
+              "title": "AYT Biyoloji Kritik Konular 12.Gün | Bitki Biyolojisi - Canlılar ve Çevre | Biosem",
+              "url": "https://www.youtube.com/watch?v=kCv0CRHWqK0",
+              "thumbnail": "https://i.ytimg.com/vi/kCv0CRHWqK0/hqdefault.jpg",
+              "channel": "Biosem"
             }
           ],
           "contentComplete": true
         },
         {
-          "id": "PLqLwBmByktJWEP58XKgI5LE1BeMTOkhjJ",
-          "title": "39 GÜNDE TYT BİYOLOJİ KAMPI YKS 2027 TYT",
-          "url": "https://www.youtube.com/playlist?list=PLqLwBmByktJWEP58XKgI5LE1BeMTOkhjJ",
-          "videoCount": 80,
+          "id": "PLqLwBmByktJUWt7gO0ZtV9oghOUv18IKm",
+          "title": "Zeduva TYT Biyoloji Soru Bankası Çözümleri | Biosem Biyoloji",
+          "url": "https://www.youtube.com/playlist?list=PLqLwBmByktJUWt7gO0ZtV9oghOUv18IKm",
+          "videoCount": 27,
           "videos": [
-            {
-              "id": "kP_Iw5sDn6o",
-              "title": "TYT Biyoloji - 39 Günde Biyolojiyi Fullemek İçin - 2027 Yol Haritası",
-              "url": "https://www.youtube.com/watch?v=kP_Iw5sDn6o",
-              "thumbnail": "https://i.ytimg.com/vi/kP_Iw5sDn6o/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "4TSDgTt83yw",
-              "title": "39 Günde tyt biyoloji kampı 2027 - 2028 | ZEDUVA 1 KİTAP 3 KAMP",
-              "url": "https://www.youtube.com/watch?v=4TSDgTt83yw",
-              "thumbnail": "https://i.ytimg.com/vi/4TSDgTt83yw/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "IQwcp4Az-Go",
-              "title": "Biyoloji Zemin Hazırla 2027",
-              "url": "https://www.youtube.com/watch?v=IQwcp4Az-Go",
-              "thumbnail": "https://i.ytimg.com/vi/IQwcp4Az-Go/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "c_hxtT8aAME",
-              "title": "Canlıların Genel Özellikleri - Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 1",
-              "url": "https://www.youtube.com/watch?v=c_hxtT8aAME",
-              "thumbnail": "https://i.ytimg.com/vi/c_hxtT8aAME/hqdefault.jpg",
-              "channel": "Biosem"
-            },
             {
               "id": "54aCAbk_nyk",
               "title": "Canlıların Genel Özellikleri - Soru Çözümü | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 1",
               "url": "https://www.youtube.com/watch?v=54aCAbk_nyk",
               "thumbnail": "https://i.ytimg.com/vi/54aCAbk_nyk/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "n6ctBdXpHio",
-              "title": "İnorganik Bileşikler - Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 2",
-              "url": "https://www.youtube.com/watch?v=n6ctBdXpHio",
-              "thumbnail": "https://i.ytimg.com/vi/n6ctBdXpHio/hqdefault.jpg",
               "channel": "Biosem"
             },
             {
@@ -5936,24 +5474,10 @@
               "channel": "Biosem"
             },
             {
-              "id": "153mncgjI_0",
-              "title": "Karbohidratlar - Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 3",
-              "url": "https://www.youtube.com/watch?v=153mncgjI_0",
-              "thumbnail": "https://i.ytimg.com/vi/153mncgjI_0/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
               "id": "LHGLFmyC7Wg",
               "title": "Karbohidratlar - Soru Çözümü | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 3",
               "url": "https://www.youtube.com/watch?v=LHGLFmyC7Wg",
               "thumbnail": "https://i.ytimg.com/vi/LHGLFmyC7Wg/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "gHXf_ivOAj4",
-              "title": "Lipitler(Yağlar) - Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 4",
-              "url": "https://www.youtube.com/watch?v=gHXf_ivOAj4",
-              "thumbnail": "https://i.ytimg.com/vi/gHXf_ivOAj4/hqdefault.jpg",
               "channel": "Biosem"
             },
             {
@@ -5964,45 +5488,10 @@
               "channel": "Biosem"
             },
             {
-              "id": "1b6us0n7nyM",
-              "title": "Proteinler - Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 5",
-              "url": "https://www.youtube.com/watch?v=1b6us0n7nyM",
-              "thumbnail": "https://i.ytimg.com/vi/1b6us0n7nyM/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
               "id": "QgRM1En9CrI",
               "title": "Proteinler - Soru Çözümü | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 5",
               "url": "https://www.youtube.com/watch?v=QgRM1En9CrI",
               "thumbnail": "https://i.ytimg.com/vi/QgRM1En9CrI/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "jR28GYW0FWQ",
-              "title": "Hormonlar - Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 6",
-              "url": "https://www.youtube.com/watch?v=jR28GYW0FWQ",
-              "thumbnail": "https://i.ytimg.com/vi/jR28GYW0FWQ/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "Ibl9i-dhoIw",
-              "title": "Vitaminler - Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 6",
-              "url": "https://www.youtube.com/watch?v=Ibl9i-dhoIw",
-              "thumbnail": "https://i.ytimg.com/vi/Ibl9i-dhoIw/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "UbbyKptspmE",
-              "title": "Enzimler - Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 7",
-              "url": "https://www.youtube.com/watch?v=UbbyKptspmE",
-              "thumbnail": "https://i.ytimg.com/vi/UbbyKptspmE/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "4sekssArxv8",
-              "title": "Enzimleri Etkileyen Faktörler - Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 8",
-              "url": "https://www.youtube.com/watch?v=4sekssArxv8",
-              "thumbnail": "https://i.ytimg.com/vi/4sekssArxv8/hqdefault.jpg",
               "channel": "Biosem"
             },
             {
@@ -6013,38 +5502,10 @@
               "channel": "Biosem"
             },
             {
-              "id": "fzu-BucFTTI",
-              "title": "Nükleik Asitler - Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 9",
-              "url": "https://www.youtube.com/watch?v=fzu-BucFTTI",
-              "thumbnail": "https://i.ytimg.com/vi/fzu-BucFTTI/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "fmYkNegIxVU",
-              "title": "DNA Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 9",
-              "url": "https://www.youtube.com/watch?v=fmYkNegIxVU",
-              "thumbnail": "https://i.ytimg.com/vi/fmYkNegIxVU/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
               "id": "uLLhOCr9qCI",
               "title": "DNA Soru Çözümü | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 9",
               "url": "https://www.youtube.com/watch?v=uLLhOCr9qCI",
               "thumbnail": "https://i.ytimg.com/vi/uLLhOCr9qCI/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "wENDnI16bKs",
-              "title": "RNA | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 10",
-              "url": "https://www.youtube.com/watch?v=wENDnI16bKs",
-              "thumbnail": "https://i.ytimg.com/vi/wENDnI16bKs/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "flUWKmeAShA",
-              "title": "ATP Metabolizma | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 10",
-              "url": "https://www.youtube.com/watch?v=flUWKmeAShA",
-              "thumbnail": "https://i.ytimg.com/vi/flUWKmeAShA/hqdefault.jpg",
               "channel": "Biosem"
             },
             {
@@ -6055,38 +5516,10 @@
               "channel": "Biosem"
             },
             {
-              "id": "m6tfPJqIOoM",
-              "title": "Canlıların Temel Bileşenleri Full Tekrar | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 10",
-              "url": "https://www.youtube.com/watch?v=m6tfPJqIOoM",
-              "thumbnail": "https://i.ytimg.com/vi/m6tfPJqIOoM/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "AlKUMvdiav0",
-              "title": "Hücre - Hücre Zarı Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 11",
-              "url": "https://www.youtube.com/watch?v=AlKUMvdiav0",
-              "thumbnail": "https://i.ytimg.com/vi/AlKUMvdiav0/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
               "id": "ng-xl0wowhA",
               "title": "Hücre - Hücre Zarı Soru Çözümü | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 11",
               "url": "https://www.youtube.com/watch?v=ng-xl0wowhA",
               "thumbnail": "https://i.ytimg.com/vi/ng-xl0wowhA/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "U4yZyaWbP34",
-              "title": "Pasif Taşıma Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 12",
-              "url": "https://www.youtube.com/watch?v=U4yZyaWbP34",
-              "thumbnail": "https://i.ytimg.com/vi/U4yZyaWbP34/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "Wb4fnAXthyU",
-              "title": "Aktif Taşıma Endositoz Ekzositoz Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 13",
-              "url": "https://www.youtube.com/watch?v=Wb4fnAXthyU",
-              "thumbnail": "https://i.ytimg.com/vi/Wb4fnAXthyU/hqdefault.jpg",
               "channel": "Biosem"
             },
             {
@@ -6097,38 +5530,10 @@
               "channel": "Biosem"
             },
             {
-              "id": "uQQut8TKzJM",
-              "title": "Ribozom Sentrozom Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 14",
-              "url": "https://www.youtube.com/watch?v=uQQut8TKzJM",
-              "thumbnail": "https://i.ytimg.com/vi/uQQut8TKzJM/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "ZG8LnifzZME",
-              "title": "Tek Zarlı Organeller Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 15",
-              "url": "https://www.youtube.com/watch?v=ZG8LnifzZME",
-              "thumbnail": "https://i.ytimg.com/vi/ZG8LnifzZME/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
               "id": "cK63kJTVXPw",
               "title": "Tek Zarlı Organeller Soru Çözümü | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 15",
               "url": "https://www.youtube.com/watch?v=cK63kJTVXPw",
               "thumbnail": "https://i.ytimg.com/vi/cK63kJTVXPw/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "pAMJqQk0GU8",
-              "title": "Çift Zarlı Organeller Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 16",
-              "url": "https://www.youtube.com/watch?v=pAMJqQk0GU8",
-              "thumbnail": "https://i.ytimg.com/vi/pAMJqQk0GU8/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "4IfwblGdRDc",
-              "title": "Çekirdek Hücre İskeleti Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 17",
-              "url": "https://www.youtube.com/watch?v=4IfwblGdRDc",
-              "thumbnail": "https://i.ytimg.com/vi/4IfwblGdRDc/hqdefault.jpg",
               "channel": "Biosem"
             },
             {
@@ -6139,45 +5544,10 @@
               "channel": "Biosem"
             },
             {
-              "id": "hQK6fnfpnto",
-              "title": "Bilimsel Yöntem Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 18",
-              "url": "https://www.youtube.com/watch?v=hQK6fnfpnto",
-              "thumbnail": "https://i.ytimg.com/vi/hQK6fnfpnto/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
               "id": "ly7Fe7C-MrA",
               "title": "Bilimsel Yöntem Organeller Soru Çözümü | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 18",
               "url": "https://www.youtube.com/watch?v=ly7Fe7C-MrA",
               "thumbnail": "https://i.ytimg.com/vi/ly7Fe7C-MrA/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "cpMg4ywOXsI",
-              "title": "Hücre Genel Tekrar | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 18",
-              "url": "https://www.youtube.com/watch?v=cpMg4ywOXsI",
-              "thumbnail": "https://i.ytimg.com/vi/cpMg4ywOXsI/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "ln-8TpKO5Yw",
-              "title": "Ekoloji İle İlgili Kavramlar | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 19",
-              "url": "https://www.youtube.com/watch?v=ln-8TpKO5Yw",
-              "thumbnail": "https://i.ytimg.com/vi/ln-8TpKO5Yw/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "PvpUD5bgjOI",
-              "title": "Ekosistemi Oluşturan Bileşenler | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 20",
-              "url": "https://www.youtube.com/watch?v=PvpUD5bgjOI",
-              "thumbnail": "https://i.ytimg.com/vi/PvpUD5bgjOI/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "Yr4wDH_aE5c",
-              "title": "Besin Zinciri Besin Piramidi Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 21",
-              "url": "https://www.youtube.com/watch?v=Yr4wDH_aE5c",
-              "thumbnail": "https://i.ytimg.com/vi/Yr4wDH_aE5c/hqdefault.jpg",
               "channel": "Biosem"
             },
             {
@@ -6188,38 +5558,10 @@
               "channel": "Biosem"
             },
             {
-              "id": "fO5ErlbFFKg",
-              "title": "Madde Döngüleri Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 22",
-              "url": "https://www.youtube.com/watch?v=fO5ErlbFFKg",
-              "thumbnail": "https://i.ytimg.com/vi/fO5ErlbFFKg/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "egUF5SS90Go",
-              "title": "Güncel Çevre Sorunları Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 22",
-              "url": "https://www.youtube.com/watch?v=egUF5SS90Go",
-              "thumbnail": "https://i.ytimg.com/vi/egUF5SS90Go/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
               "id": "gUEe_peRoyc",
               "title": "Madde Döngüleri ve Güncel Çevre Sorunları | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 22",
               "url": "https://www.youtube.com/watch?v=gUEe_peRoyc",
               "thumbnail": "https://i.ytimg.com/vi/gUEe_peRoyc/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "Q7GTxJk3EB8",
-              "title": "Ekosistem Ekolojisi Genel Tekrar-Full Tekrar | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 22",
-              "url": "https://www.youtube.com/watch?v=Q7GTxJk3EB8",
-              "thumbnail": "https://i.ytimg.com/vi/Q7GTxJk3EB8/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "C0Mo8REVrJU",
-              "title": "İkili Adlandırma Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 23",
-              "url": "https://www.youtube.com/watch?v=C0Mo8REVrJU",
-              "thumbnail": "https://i.ytimg.com/vi/C0Mo8REVrJU/hqdefault.jpg",
               "channel": "Biosem"
             },
             {
@@ -6230,24 +5572,10 @@
               "channel": "Biosem"
             },
             {
-              "id": "rHkrzq2pr-8",
-              "title": "Bakteriler Alemi Konu Anlatımı| 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 24",
-              "url": "https://www.youtube.com/watch?v=rHkrzq2pr-8",
-              "thumbnail": "https://i.ytimg.com/vi/rHkrzq2pr-8/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
               "id": "71IWKAo36ws",
               "title": "Arkeler Alemi Konu Anlatımı ve Soru Çözümü | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 25",
               "url": "https://www.youtube.com/watch?v=71IWKAo36ws",
               "thumbnail": "https://i.ytimg.com/vi/71IWKAo36ws/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "XfcZzqSOdV8",
-              "title": "Protista Bitki Mantar Alemi | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-27 | 26",
-              "url": "https://www.youtube.com/watch?v=XfcZzqSOdV8",
-              "thumbnail": "https://i.ytimg.com/vi/XfcZzqSOdV8/hqdefault.jpg",
               "channel": "Biosem"
             },
             {
@@ -6258,45 +5586,10 @@
               "channel": "Biosem"
             },
             {
-              "id": "yQYSwXn_MxI",
-              "title": "Omurgasız Hayvanlar Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-2027 | 27",
-              "url": "https://www.youtube.com/watch?v=yQYSwXn_MxI",
-              "thumbnail": "https://i.ytimg.com/vi/yQYSwXn_MxI/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "pPRCXyeh8hA",
-              "title": "Omurgalı Hayvanlar ve Virüsler Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-2027 | 28",
-              "url": "https://www.youtube.com/watch?v=pPRCXyeh8hA",
-              "thumbnail": "https://i.ytimg.com/vi/pPRCXyeh8hA/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
               "id": "0nEsI3vPrNI",
               "title": "Omurgalı Hayvanlar ve Virüsler Soru Çözümü | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-2027 | 28",
               "url": "https://www.youtube.com/watch?v=0nEsI3vPrNI",
               "thumbnail": "https://i.ytimg.com/vi/0nEsI3vPrNI/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "4DfGjH7vOgo",
-              "title": "Sınıflandırma Genel Tekrar | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-2027 | 28",
-              "url": "https://www.youtube.com/watch?v=4DfGjH7vOgo",
-              "thumbnail": "https://i.ytimg.com/vi/4DfGjH7vOgo/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "daAQxQJy9Mk",
-              "title": "Bölünme İle İlgili Kavramlar Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-2027 | 29",
-              "url": "https://www.youtube.com/watch?v=daAQxQJy9Mk",
-              "thumbnail": "https://i.ytimg.com/vi/daAQxQJy9Mk/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "ThWXpE6hpuk",
-              "title": "Mitoz Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-2027 | 30",
-              "url": "https://www.youtube.com/watch?v=ThWXpE6hpuk",
-              "thumbnail": "https://i.ytimg.com/vi/ThWXpE6hpuk/hqdefault.jpg",
               "channel": "Biosem"
             },
             {
@@ -6307,31 +5600,10 @@
               "channel": "Biosem"
             },
             {
-              "id": "sDMw3uCBhUg",
-              "title": "Mayoz Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-2027 | 31",
-              "url": "https://www.youtube.com/watch?v=sDMw3uCBhUg",
-              "thumbnail": "https://i.ytimg.com/vi/sDMw3uCBhUg/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "ef-xhEHLfkY",
-              "title": "Eşeysiz Üreme Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-2027 | 31",
-              "url": "https://www.youtube.com/watch?v=ef-xhEHLfkY",
-              "thumbnail": "https://i.ytimg.com/vi/ef-xhEHLfkY/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
               "id": "lXJBvn_kr3c",
               "title": "Mayoz Soru Çözümü | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-2027 | 31",
               "url": "https://www.youtube.com/watch?v=lXJBvn_kr3c",
               "thumbnail": "https://i.ytimg.com/vi/lXJBvn_kr3c/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "zrfUdZioZN0",
-              "title": "Eşeyli Üreme Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-2027 | 32",
-              "url": "https://www.youtube.com/watch?v=zrfUdZioZN0",
-              "thumbnail": "https://i.ytimg.com/vi/zrfUdZioZN0/hqdefault.jpg",
               "channel": "Biosem"
             },
             {
@@ -6342,45 +5614,10 @@
               "channel": "Biosem"
             },
             {
-              "id": "AoLmIicicfw",
-              "title": "Hücre Bölünmeleri Full Tekrar | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-2027 | 32",
-              "url": "https://www.youtube.com/watch?v=AoLmIicicfw",
-              "thumbnail": "https://i.ytimg.com/vi/AoLmIicicfw/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "FhlLVm2IV_0",
-              "title": "Kalıtımla İlgili Kavramlar Gamet Çeşiti Bulma | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-2027 | 33",
-              "url": "https://www.youtube.com/watch?v=FhlLVm2IV_0",
-              "thumbnail": "https://i.ytimg.com/vi/FhlLVm2IV_0/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "2VPQjUvzn4A",
-              "title": "Çaprazlamalar | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-2027 | 34",
-              "url": "https://www.youtube.com/watch?v=2VPQjUvzn4A",
-              "thumbnail": "https://i.ytimg.com/vi/2VPQjUvzn4A/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
               "id": "OkLSI6V9Dos",
               "title": "Çaprazlamalar Soru Çözümü | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-2027 | 34",
               "url": "https://www.youtube.com/watch?v=OkLSI6V9Dos",
               "thumbnail": "https://i.ytimg.com/vi/OkLSI6V9Dos/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "xyT3RfN0P0Q",
-              "title": "Eş baskınlık Çok Alellik Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-2027 | 35",
-              "url": "https://www.youtube.com/watch?v=xyT3RfN0P0Q",
-              "thumbnail": "https://i.ytimg.com/vi/xyT3RfN0P0Q/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "TzG7_jpYVwI",
-              "title": "Kan Grupları Konu Anlatımı | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-2027 | 36",
-              "url": "https://www.youtube.com/watch?v=TzG7_jpYVwI",
-              "thumbnail": "https://i.ytimg.com/vi/TzG7_jpYVwI/hqdefault.jpg",
               "channel": "Biosem"
             },
             {
@@ -6391,27 +5628,6 @@
               "channel": "Biosem"
             },
             {
-              "id": "L5ZkTF0AdCg",
-              "title": "Eşeye Bağlı Kalıtım| 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-2027 | 37",
-              "url": "https://www.youtube.com/watch?v=L5ZkTF0AdCg",
-              "thumbnail": "https://i.ytimg.com/vi/L5ZkTF0AdCg/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "O79kJtny6CA",
-              "title": "Otozomal Çekinik Baskın | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-2027 | 38",
-              "url": "https://www.youtube.com/watch?v=O79kJtny6CA",
-              "thumbnail": "https://i.ytimg.com/vi/O79kJtny6CA/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "jwdz_0lAn9o",
-              "title": "X ve Y'ye Bağlı Kalıtım | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-2027 | 39",
-              "url": "https://www.youtube.com/watch?v=jwdz_0lAn9o",
-              "thumbnail": "https://i.ytimg.com/vi/jwdz_0lAn9o/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
               "id": "ANth1WQe2No",
               "title": "Soy Ağaçları Soru Çözümü | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-2027 | 39",
               "url": "https://www.youtube.com/watch?v=ANth1WQe2No",
@@ -6419,24 +5635,10 @@
               "channel": "Biosem"
             },
             {
-              "id": "PxL73jp6LBI",
-              "title": "Kalıtım Genel Tekrar | 39 GÜNDE AYRINTILI TYT BİYOLOJİ KAMPI 2026-2027 | 39",
-              "url": "https://www.youtube.com/watch?v=PxL73jp6LBI",
-              "thumbnail": "https://i.ytimg.com/vi/PxL73jp6LBI/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "na8Neg40aCw",
-              "title": "MSÜ 2026 Biyoloji'de ne sorarlar? MSÜ Biyoloji Analizi | Zeduva",
-              "url": "https://www.youtube.com/watch?v=na8Neg40aCw",
-              "thumbnail": "https://i.ytimg.com/vi/na8Neg40aCw/hqdefault.jpg",
-              "channel": "Biosem"
-            },
-            {
-              "id": "hLGlPmULuhQ",
-              "title": "MSÜ-TYT Biyoloji Son Full Tekrar - ZEDUVA 1 Kitap 3 Kamp",
-              "url": "https://www.youtube.com/watch?v=hLGlPmULuhQ",
-              "thumbnail": "https://i.ytimg.com/vi/hLGlPmULuhQ/hqdefault.jpg",
+              "id": "HRegYyFXMEo",
+              "title": "MSÜ - TYT Biyoloji Ocak Genel Tekrar Kampı - 1 Kitap 3 Kamp - Zeduva",
+              "url": "https://www.youtube.com/watch?v=HRegYyFXMEo",
+              "thumbnail": "https://i.ytimg.com/vi/HRegYyFXMEo/hqdefault.jpg",
               "channel": "Biosem"
             },
             {
@@ -6536,7 +5738,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-05T11:12:48.778Z"
+      "refreshedAt": "2026-12-06T10:56:16.510Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -6548,8 +5750,8 @@
         "Fizik"
       ],
       "archiveIndex": "media/my-teachers/ozcan-aykin/index.json",
-      "videoCount": 646,
-      "playlistCount": 4,
+      "videoCount": 648,
+      "playlistCount": 14,
       "archiveComplete": true,
       "playlists": [
         {
@@ -8967,6 +8169,1421 @@
             }
           ],
           "contentComplete": true
+        },
+        {
+          "id": "PLhhV4F6NB0-sJqF9Ra8m9VGVr9afgRiIm",
+          "title": "AYT Denemeler",
+          "url": "https://www.youtube.com/playlist?list=PLhhV4F6NB0-sJqF9Ra8m9VGVr9afgRiIm",
+          "videoCount": 23,
+          "videos": [
+            {
+              "id": "vedztkHK-70",
+              "title": "AYT Deneme No: 1 | 1. Bölüm | PDF",
+              "url": "https://www.youtube.com/watch?v=vedztkHK-70",
+              "thumbnail": "https://i.ytimg.com/vi/vedztkHK-70/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "vkJPtcedNLg",
+              "title": "AYT Deneme No: 1 | 2. Bölüm | PDF",
+              "url": "https://www.youtube.com/watch?v=vkJPtcedNLg",
+              "thumbnail": "https://i.ytimg.com/vi/vkJPtcedNLg/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "Vw91UrJi4_o",
+              "title": "AYT Deneme No: 2 | 1. Bölüm | PDF",
+              "url": "https://www.youtube.com/watch?v=Vw91UrJi4_o",
+              "thumbnail": "https://i.ytimg.com/vi/Vw91UrJi4_o/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "dzRPkRGE0N4",
+              "title": "AYT Deneme No: 2 | 2. Bölüm | PDF",
+              "url": "https://www.youtube.com/watch?v=dzRPkRGE0N4",
+              "thumbnail": "https://i.ytimg.com/vi/dzRPkRGE0N4/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "9PYoXdXVRUk",
+              "title": "AYT Deneme No: 3 | 1. Bölüm | PDF",
+              "url": "https://www.youtube.com/watch?v=9PYoXdXVRUk",
+              "thumbnail": "https://i.ytimg.com/vi/9PYoXdXVRUk/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "tS7qPvx8_zY",
+              "title": "AYT Deneme No: 3 | 2. Bölüm | PDF",
+              "url": "https://www.youtube.com/watch?v=tS7qPvx8_zY",
+              "thumbnail": "https://i.ytimg.com/vi/tS7qPvx8_zY/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "-l0O9AC1op4",
+              "title": "AYT Deneme No: 4 | 1. Bölüm | PDF",
+              "url": "https://www.youtube.com/watch?v=-l0O9AC1op4",
+              "thumbnail": "https://i.ytimg.com/vi/-l0O9AC1op4/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "TaOzoz1PrK8",
+              "title": "AYT Deneme No: 4 | 2. Bölüm | PDF",
+              "url": "https://www.youtube.com/watch?v=TaOzoz1PrK8",
+              "thumbnail": "https://i.ytimg.com/vi/TaOzoz1PrK8/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "AO0KB6U8pjQ",
+              "title": "AYT Deneme No: 5 | 1. Bölüm | PDF",
+              "url": "https://www.youtube.com/watch?v=AO0KB6U8pjQ",
+              "thumbnail": "https://i.ytimg.com/vi/AO0KB6U8pjQ/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "IZJDf6CoJ_c",
+              "title": "AYT Deneme No: 5 | 2. Bölüm | PDF",
+              "url": "https://www.youtube.com/watch?v=IZJDf6CoJ_c",
+              "thumbnail": "https://i.ytimg.com/vi/IZJDf6CoJ_c/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "HV5AKllYbVI",
+              "title": "AYT Deneme No: 6 | 1. Bölüm | PDF",
+              "url": "https://www.youtube.com/watch?v=HV5AKllYbVI",
+              "thumbnail": "https://i.ytimg.com/vi/HV5AKllYbVI/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "n1SB-scKr04",
+              "title": "AYT Deneme No: 6 | 2. Bölüm | PDF",
+              "url": "https://www.youtube.com/watch?v=n1SB-scKr04",
+              "thumbnail": "https://i.ytimg.com/vi/n1SB-scKr04/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "WI27v-Xn92I",
+              "title": "AYT Deneme No: 7 | 1. Bölüm | PDF",
+              "url": "https://www.youtube.com/watch?v=WI27v-Xn92I",
+              "thumbnail": "https://i.ytimg.com/vi/WI27v-Xn92I/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "WdIB92x21OY",
+              "title": "AYT Deneme No: 7 | 2. Bölüm | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=WdIB92x21OY",
+              "thumbnail": "https://i.ytimg.com/vi/WdIB92x21OY/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "QOaizm4MMYA",
+              "title": "AYT Deneme No: 8 | 1. Bölüm | PDF",
+              "url": "https://www.youtube.com/watch?v=QOaizm4MMYA",
+              "thumbnail": "https://i.ytimg.com/vi/QOaizm4MMYA/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "dlV5zFZL7n8",
+              "title": "AYT Deneme No: 8 | 2. Bölüm | PDF",
+              "url": "https://www.youtube.com/watch?v=dlV5zFZL7n8",
+              "thumbnail": "https://i.ytimg.com/vi/dlV5zFZL7n8/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "_1vsTS-x6u0",
+              "title": "AYT Deneme No: 9 | 1. Bölüm | PDF",
+              "url": "https://www.youtube.com/watch?v=_1vsTS-x6u0",
+              "thumbnail": "https://i.ytimg.com/vi/_1vsTS-x6u0/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "yclZILKfeDo",
+              "title": "AYT Deneme No: 9 | 2. Bölüm | PDF",
+              "url": "https://www.youtube.com/watch?v=yclZILKfeDo",
+              "thumbnail": "https://i.ytimg.com/vi/yclZILKfeDo/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "DdZV0wuYrks",
+              "title": "AYT Deneme No: 10 | 1. Bölüm | PDF",
+              "url": "https://www.youtube.com/watch?v=DdZV0wuYrks",
+              "thumbnail": "https://i.ytimg.com/vi/DdZV0wuYrks/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "aI4TfK3d__Y",
+              "title": "AYT Deneme No: 10 | 2. Bölüm | PDF",
+              "url": "https://www.youtube.com/watch?v=aI4TfK3d__Y",
+              "thumbnail": "https://i.ytimg.com/vi/aI4TfK3d__Y/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "-JAGxjxi1kw",
+              "title": "YouTube videosu",
+              "url": "https://www.youtube.com/watch?v=-JAGxjxi1kw",
+              "thumbnail": "https://i.ytimg.com/vi/-JAGxjxi1kw/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "DLzFACIdmLA",
+              "title": "YouTube videosu",
+              "url": "https://www.youtube.com/watch?v=DLzFACIdmLA",
+              "thumbnail": "https://i.ytimg.com/vi/DLzFACIdmLA/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "sHmNeV9Zz6w",
+              "title": "2024 TYT ve AYT Denemelerimizin İncelemesi | 3 AYT Sorusu ile Birlikte",
+              "url": "https://www.youtube.com/watch?v=sHmNeV9Zz6w",
+              "thumbnail": "https://i.ytimg.com/vi/sHmNeV9Zz6w/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            }
+          ],
+          "contentComplete": true
+        },
+        {
+          "id": "PLhhV4F6NB0-uplM4YlsOf2f4SkrNdWAx5",
+          "title": "TYT Denemeler",
+          "url": "https://www.youtube.com/playlist?list=PLhhV4F6NB0-uplM4YlsOf2f4SkrNdWAx5",
+          "videoCount": 6,
+          "videos": [
+            {
+              "id": "QADDHgS3W-g",
+              "title": "TYT Deneme No: 1 | PDF",
+              "url": "https://www.youtube.com/watch?v=QADDHgS3W-g",
+              "thumbnail": "https://i.ytimg.com/vi/QADDHgS3W-g/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "yxWmFbOUgrE",
+              "title": "TYT Deneme No: 2 | PDF",
+              "url": "https://www.youtube.com/watch?v=yxWmFbOUgrE",
+              "thumbnail": "https://i.ytimg.com/vi/yxWmFbOUgrE/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "uFX15S68FOw",
+              "title": "TYT Deneme No: 3 | PDF",
+              "url": "https://www.youtube.com/watch?v=uFX15S68FOw",
+              "thumbnail": "https://i.ytimg.com/vi/uFX15S68FOw/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "IPTQ0G40tR4",
+              "title": "TYT Deneme No: 4 | PDF",
+              "url": "https://www.youtube.com/watch?v=IPTQ0G40tR4",
+              "thumbnail": "https://i.ytimg.com/vi/IPTQ0G40tR4/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "O44Brg5-rtY",
+              "title": "TYT Deneme No: 5 | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=O44Brg5-rtY",
+              "thumbnail": "https://i.ytimg.com/vi/O44Brg5-rtY/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "sHmNeV9Zz6w",
+              "title": "2024 TYT ve AYT Denemelerimizin İncelemesi | 3 AYT Sorusu ile Birlikte",
+              "url": "https://www.youtube.com/watch?v=sHmNeV9Zz6w",
+              "thumbnail": "https://i.ytimg.com/vi/sHmNeV9Zz6w/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            }
+          ],
+          "contentComplete": true
+        },
+        {
+          "id": "PLhhV4F6NB0-vBJJd0N9pKrQfO3qN4zNFs",
+          "title": "12. Sınıf",
+          "url": "https://www.youtube.com/playlist?list=PLhhV4F6NB0-vBJJd0N9pKrQfO3qN4zNFs",
+          "videoCount": 67,
+          "videos": [
+            {
+              "id": "_AChhovUe5g",
+              "title": "Düzgün Çembersel Hareket - 1 | Temel Kavramlar | PDF",
+              "url": "https://www.youtube.com/watch?v=_AChhovUe5g",
+              "thumbnail": "https://i.ytimg.com/vi/_AChhovUe5g/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "WznjzKDOJZ0",
+              "title": "Cisimler Nasıl Çember Çizer? | Merkezcil İvme - Merkezcil Kuvvet | Deney + PDF",
+              "url": "https://www.youtube.com/watch?v=WznjzKDOJZ0",
+              "thumbnail": "https://i.ytimg.com/vi/WznjzKDOJZ0/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "IHlwAjyQ4kU",
+              "title": "Merkezcil İvme - Merkezcil Kuvvet 2. Bölüm | PDF",
+              "url": "https://www.youtube.com/watch?v=IHlwAjyQ4kU",
+              "thumbnail": "https://i.ytimg.com/vi/IHlwAjyQ4kU/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "xL6dpPRd94k",
+              "title": "Yatay Düzlemde Düzgün Çembersel Hareket - 1. Bölüm | Yatay Viraj | PDF",
+              "url": "https://www.youtube.com/watch?v=xL6dpPRd94k",
+              "thumbnail": "https://i.ytimg.com/vi/xL6dpPRd94k/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "--HpNBIyKS0",
+              "title": "Yatay Düzlemde Düzgün Çembersel Hareket - 2. Bölüm | Örnek Sorular | Deney + PDF",
+              "url": "https://www.youtube.com/watch?v=--HpNBIyKS0",
+              "thumbnail": "https://i.ytimg.com/vi/--HpNBIyKS0/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "ow2ZbzuArI0",
+              "title": "Düşey Düzlemde Düzgün Çembersel Hareket - 1. Bölüm | Minimum Hızla Dönme | PDF",
+              "url": "https://www.youtube.com/watch?v=ow2ZbzuArI0",
+              "thumbnail": "https://i.ytimg.com/vi/ow2ZbzuArI0/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "UEbrpELI0b0",
+              "title": "Eğimli Viraj - Konik Sarkaç - Dönen Silindir | Deney + PDF",
+              "url": "https://www.youtube.com/watch?v=UEbrpELI0b0",
+              "thumbnail": "https://i.ytimg.com/vi/UEbrpELI0b0/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "FydzPmU9Qzk",
+              "title": "Çembersel Hareket Soru Çözümü | Orta - Zor Seviye | PDF",
+              "url": "https://www.youtube.com/watch?v=FydzPmU9Qzk",
+              "thumbnail": "https://i.ytimg.com/vi/FydzPmU9Qzk/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "vf_SiJ9Xe9s",
+              "title": "Dönerek Öteleme Hareketi | Deney + Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=vf_SiJ9Xe9s",
+              "thumbnail": "https://i.ytimg.com/vi/vf_SiJ9Xe9s/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "-vRALyw3m_c",
+              "title": "Eylemsizlik Momenti ve Dönme Kinetik Enerjisi | Deney + Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=-vRALyw3m_c",
+              "thumbnail": "https://i.ytimg.com/vi/-vRALyw3m_c/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "qJYf-sB0cJ8",
+              "title": "Açısal Momentum | PDF",
+              "url": "https://www.youtube.com/watch?v=qJYf-sB0cJ8",
+              "thumbnail": "https://i.ytimg.com/vi/qJYf-sB0cJ8/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "jO5Repw4AbI",
+              "title": "Açısal İvme - Tork İlişkisi | Simülasyon + PDF",
+              "url": "https://www.youtube.com/watch?v=jO5Repw4AbI",
+              "thumbnail": "https://i.ytimg.com/vi/jO5Repw4AbI/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "RH70XydJkjQ",
+              "title": "Açısal Momentumun Korunumu | Jiroskop Nedir? | Deney | PDF",
+              "url": "https://www.youtube.com/watch?v=RH70XydJkjQ",
+              "thumbnail": "https://i.ytimg.com/vi/RH70XydJkjQ/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "4UsU8PeLFRc",
+              "title": "Açısal Momentum - Yanlış Çözülen Sorular | Orta - Zor Seviye Soru Çözümü | PDF",
+              "url": "https://www.youtube.com/watch?v=4UsU8PeLFRc",
+              "thumbnail": "https://i.ytimg.com/vi/4UsU8PeLFRc/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "fr7j4hYOjq8",
+              "title": "Kütle Çekim Kuvveti | Deney + Simülasyon | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=fr7j4hYOjq8",
+              "thumbnail": "https://i.ytimg.com/vi/fr7j4hYOjq8/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "2-RntqWB6yY",
+              "title": "Kütle Çekim Potansiyel Enerjisi - Bağlanma - Kurtulma Enerjileri | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=2-RntqWB6yY",
+              "thumbnail": "https://i.ytimg.com/vi/2-RntqWB6yY/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "jaqHCRF8AvM",
+              "title": "Kepler Kanunları | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=jaqHCRF8AvM",
+              "thumbnail": "https://i.ytimg.com/vi/jaqHCRF8AvM/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "h-GnJxTRrpU",
+              "title": "Basit Harmonik Hareket Nedir? Nasıl Yapılır? | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=h-GnJxTRrpU",
+              "thumbnail": "https://i.ytimg.com/vi/h-GnJxTRrpU/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "Kg5QpDaxmvc",
+              "title": "Basit Harmonik Hareket ile Düzgün Çembersel Hareket Arasındaki İlişki | PDF",
+              "url": "https://www.youtube.com/watch?v=Kg5QpDaxmvc",
+              "thumbnail": "https://i.ytimg.com/vi/Kg5QpDaxmvc/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "Uv4sYz_31-U",
+              "title": "Konum - Zaman Grafiği ve Kuvvet - Konum İlişkisi | Basit Harmonik Hareket | Animasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=Uv4sYz_31-U",
+              "thumbnail": "https://i.ytimg.com/vi/Uv4sYz_31-U/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "KqZz7OhNO7U",
+              "title": "İvme - Konum , Hız - Konum İlişkisi | Basit Harmonik Hareket | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=KqZz7OhNO7U",
+              "thumbnail": "https://i.ytimg.com/vi/KqZz7OhNO7U/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "QIh13ZOpcaU",
+              "title": "Yay Sarkacı | Simülasyonla Periyot İncelemesi | Basit Harmonik Hareket | PDF",
+              "url": "https://www.youtube.com/watch?v=QIh13ZOpcaU",
+              "thumbnail": "https://i.ytimg.com/vi/QIh13ZOpcaU/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "LVQUcb8-ir0",
+              "title": "Basit Sarkaç | Simülasyonla Periyot İncelemesi | Basit Harmonik Hareket | PDF",
+              "url": "https://www.youtube.com/watch?v=LVQUcb8-ir0",
+              "thumbnail": "https://i.ytimg.com/vi/LVQUcb8-ir0/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "Bf7TxSnluEI",
+              "title": "Soru Çözümü | Basit Harmonik Hareket | Orta - Zor Seviye | PDF",
+              "url": "https://www.youtube.com/watch?v=Bf7TxSnluEI",
+              "thumbnail": "https://i.ytimg.com/vi/Bf7TxSnluEI/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "izkL4K4_Xoo",
+              "title": "Su Dalgalarında Kırınım | Kırınım Neden Gerçekleşir? | Deney | PDF",
+              "url": "https://www.youtube.com/watch?v=izkL4K4_Xoo",
+              "thumbnail": "https://i.ytimg.com/vi/izkL4K4_Xoo/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "k2GyyyUhpl0",
+              "title": "Su Dalgalarında Girişim | Deney | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=k2GyyyUhpl0",
+              "thumbnail": "https://i.ytimg.com/vi/k2GyyyUhpl0/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "BBfFGncA6mA",
+              "title": "Soru Çözümü | Su Dalgalarında Kırınım ve Girişim | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=BBfFGncA6mA",
+              "thumbnail": "https://i.ytimg.com/vi/BBfFGncA6mA/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "sfD1dpvRvRQ",
+              "title": "Çift Yarıkta Girişim | Saçak Genişliği Nelere Bağlıdır? | Deney | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=sfD1dpvRvRQ",
+              "thumbnail": "https://i.ytimg.com/vi/sfD1dpvRvRQ/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "g4mXwHTeXFk",
+              "title": "Girişim Desenine Etki Eden Faktörler | Çift Yarıkta Girişim | PDF",
+              "url": "https://www.youtube.com/watch?v=g4mXwHTeXFk",
+              "thumbnail": "https://i.ytimg.com/vi/g4mXwHTeXFk/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "3W94j6u-e2A",
+              "title": "Tek Yarıkta Kırınım | Simülasyon | Deney | PDF",
+              "url": "https://www.youtube.com/watch?v=3W94j6u-e2A",
+              "thumbnail": "https://i.ytimg.com/vi/3W94j6u-e2A/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "T_vvGH9ufzA",
+              "title": "Soru Çözümü | Tek ve Çift Yarıkta Girişim | PDF",
+              "url": "https://www.youtube.com/watch?v=T_vvGH9ufzA",
+              "thumbnail": "https://i.ytimg.com/vi/T_vvGH9ufzA/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "UTaLNn1_SuE",
+              "title": "Doppler Olayı | Deney | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=UTaLNn1_SuE",
+              "thumbnail": "https://i.ytimg.com/vi/UTaLNn1_SuE/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "qLVj7Q0S3JE",
+              "title": "Elektromanyetik Dalgalar Nasıl Oluşur? | Simülasyon | Deney | PDF",
+              "url": "https://www.youtube.com/watch?v=qLVj7Q0S3JE",
+              "thumbnail": "https://i.ytimg.com/vi/qLVj7Q0S3JE/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "HBSq2NXWYuc",
+              "title": "Elektromanyetik Spektrum | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=HBSq2NXWYuc",
+              "thumbnail": "https://i.ytimg.com/vi/HBSq2NXWYuc/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "_ZV_VXzXSK4",
+              "title": "Soru Çözümü | Doppler Olayı ve Elektromanyetik Dalgalar | PDF",
+              "url": "https://www.youtube.com/watch?v=_ZV_VXzXSK4",
+              "thumbnail": "https://i.ytimg.com/vi/_ZV_VXzXSK4/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "KW3GQk_oZjo",
+              "title": "Dalton - Thomson Atom Modelleri | Milikan Yağ Damlası Deneyi | PDF",
+              "url": "https://www.youtube.com/watch?v=KW3GQk_oZjo",
+              "thumbnail": "https://i.ytimg.com/vi/KW3GQk_oZjo/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "_9UQsCjWdKg",
+              "title": "Rutherford Atom Modeli | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=_9UQsCjWdKg",
+              "thumbnail": "https://i.ytimg.com/vi/_9UQsCjWdKg/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "U8CtktQtCFY",
+              "title": "Bohr Atom Modeli | Açısal Momentum, Yarıçap ve Enerji Formülleri | PDF",
+              "url": "https://www.youtube.com/watch?v=U8CtktQtCFY",
+              "thumbnail": "https://i.ytimg.com/vi/U8CtktQtCFY/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "eXAU9Jr3Wfk",
+              "title": "Atom Nasıl Işıma Yapar ? | Uyarılma - Işıma - İyonlaşma | Deney | PDF",
+              "url": "https://www.youtube.com/watch?v=eXAU9Jr3Wfk",
+              "thumbnail": "https://i.ytimg.com/vi/eXAU9Jr3Wfk/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "avQ7QMCQWlc",
+              "title": "Atom Nasıl Uyarılır? | Franck Hertz Deneyi | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=avQ7QMCQWlc",
+              "thumbnail": "https://i.ytimg.com/vi/avQ7QMCQWlc/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "5ReZ6_JQvp4",
+              "title": "Modern Atom Teorisi | Heisenberg Belirsizlik İlkesi | Deney | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=5ReZ6_JQvp4",
+              "thumbnail": "https://i.ytimg.com/vi/5ReZ6_JQvp4/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "7sOrWDTnDq4",
+              "title": "Atom Modelleri Soru Çözümü",
+              "url": "https://www.youtube.com/watch?v=7sOrWDTnDq4",
+              "thumbnail": "https://i.ytimg.com/vi/7sOrWDTnDq4/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "hNXPgjPwnRQ",
+              "title": "Büyük Patlama ve Evrenin Oluşumu | Kırmızıya Kayma Nasıl Olur? | PDF",
+              "url": "https://www.youtube.com/watch?v=hNXPgjPwnRQ",
+              "thumbnail": "https://i.ytimg.com/vi/hNXPgjPwnRQ/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "1MaQVAkv2sk",
+              "title": "Temel Parçacıklar | Atom Altı Parçacıklar ve Standart Model | PDF",
+              "url": "https://www.youtube.com/watch?v=1MaQVAkv2sk",
+              "thumbnail": "https://i.ytimg.com/vi/1MaQVAkv2sk/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "nzQUf2ke9Sg",
+              "title": "Parçacıklar Nasıl Kütle Kazanır? | Atom Altı Parçacıklar ve Standart Model | PDF",
+              "url": "https://www.youtube.com/watch?v=nzQUf2ke9Sg",
+              "thumbnail": "https://i.ytimg.com/vi/nzQUf2ke9Sg/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "tCEpUxc69fg",
+              "title": "Soru Çözümü | Atom Altı Parçacıklar ve Büyük Patlama | PDF",
+              "url": "https://www.youtube.com/watch?v=tCEpUxc69fg",
+              "thumbnail": "https://i.ytimg.com/vi/tCEpUxc69fg/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "lebcQdK7rM0",
+              "title": "Neden Bazı Çekirdekler Kararsızdır? | Radyoaktivite | PDF",
+              "url": "https://www.youtube.com/watch?v=lebcQdK7rM0",
+              "thumbnail": "https://i.ytimg.com/vi/lebcQdK7rM0/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "meTg5OMlO58",
+              "title": "Alfa, Beta, Gama Işımaları | Radyoaktivite | Deney | PDF",
+              "url": "https://www.youtube.com/watch?v=meTg5OMlO58",
+              "thumbnail": "https://i.ytimg.com/vi/meTg5OMlO58/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "9LP6XSWCI94",
+              "title": "Fisyon ve Füzyon Tepkimeleri | Radyoaktivite | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=9LP6XSWCI94",
+              "thumbnail": "https://i.ytimg.com/vi/9LP6XSWCI94/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "M2Os7fjDoUA",
+              "title": "Soru Çözümü | Radyoaktivite | PDF",
+              "url": "https://www.youtube.com/watch?v=M2Os7fjDoUA",
+              "thumbnail": "https://i.ytimg.com/vi/M2Os7fjDoUA/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "-laLxwXfSx0",
+              "title": "Michelson - Morley Deneyi | Animasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=-laLxwXfSx0",
+              "thumbnail": "https://i.ytimg.com/vi/-laLxwXfSx0/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "BNE2Fl_fmO4",
+              "title": "Zaman Nasıl Yavaşlar? | Temel Postulatlar - Göreli Zaman | Özel Görelilik | PDF",
+              "url": "https://www.youtube.com/watch?v=BNE2Fl_fmO4",
+              "thumbnail": "https://i.ytimg.com/vi/BNE2Fl_fmO4/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "r1eWDJF3duo",
+              "title": "Uzunluk Nasıl Kısalır? | İkizler Paradoksu - Göreli Uzunluk | Özel Görelilik | PDF",
+              "url": "https://www.youtube.com/watch?v=r1eWDJF3duo",
+              "thumbnail": "https://i.ytimg.com/vi/r1eWDJF3duo/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "meLyLr8N-Ro",
+              "title": "Işıma Nasıl Gerçekleşir? | Siyah Cisim Işıması | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=meLyLr8N-Ro",
+              "thumbnail": "https://i.ytimg.com/vi/meLyLr8N-Ro/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "1eL5sn07Or0",
+              "title": "Kesikli Enerji Ne Demektir? | Siyah Cisim Işıması | PDF",
+              "url": "https://www.youtube.com/watch?v=1eL5sn07Or0",
+              "thumbnail": "https://i.ytimg.com/vi/1eL5sn07Or0/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "91GSWLSdkdI",
+              "title": "Hertz Deneyi - Foton Kavramı | Fotoelektrik Olay | Deney - Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=91GSWLSdkdI",
+              "thumbnail": "https://i.ytimg.com/vi/91GSWLSdkdI/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "EmNLNbSBQKc",
+              "title": "Fotoelektrik Denklemi - Enerji Frekans Grafiği | Fotoelektrik Olay | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=EmNLNbSBQKc",
+              "thumbnail": "https://i.ytimg.com/vi/EmNLNbSBQKc/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "uAUG8lU0yOw",
+              "title": "Fotoelektrik Akımı - Doyma Gerilimi | Fotoelektrik Olay | PDF",
+              "url": "https://www.youtube.com/watch?v=uAUG8lU0yOw",
+              "thumbnail": "https://i.ytimg.com/vi/uAUG8lU0yOw/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "HWZJNAHMRao",
+              "title": "Kesme Gerilimi - Günlük Hayat Uygulamaları | Fotoelektrik Olay | PDF",
+              "url": "https://www.youtube.com/watch?v=HWZJNAHMRao",
+              "thumbnail": "https://i.ytimg.com/vi/HWZJNAHMRao/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "9KedBxY3iOo",
+              "title": "Soru Çözümü | Fotoelektrik Olay | PDF",
+              "url": "https://www.youtube.com/watch?v=9KedBxY3iOo",
+              "thumbnail": "https://i.ytimg.com/vi/9KedBxY3iOo/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "EsIkO1k5dEk",
+              "title": "Compton Saçılması | Deney | PDF",
+              "url": "https://www.youtube.com/watch?v=EsIkO1k5dEk",
+              "thumbnail": "https://i.ytimg.com/vi/EsIkO1k5dEk/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "NuVSkBbKeEM",
+              "title": "Işığın İkili Doğası - De Broglie Dalga Boyu | Madde Dalgaları | Animasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=NuVSkBbKeEM",
+              "thumbnail": "https://i.ytimg.com/vi/NuVSkBbKeEM/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "g3CF1AwOeuY",
+              "title": "Görüntüleme Teknolojileri | Modern Fiziğin Teknolojideki Uygulamaları | PDF",
+              "url": "https://www.youtube.com/watch?v=g3CF1AwOeuY",
+              "thumbnail": "https://i.ytimg.com/vi/g3CF1AwOeuY/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "eeHL7Bx_B8I",
+              "title": "Güneş Pilleri Nasıl Çalışır? | Yarı İletken Teknolojileri | PDF",
+              "url": "https://www.youtube.com/watch?v=eeHL7Bx_B8I",
+              "thumbnail": "https://i.ytimg.com/vi/eeHL7Bx_B8I/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "iBBLcA0_1lQ",
+              "title": "Süper İletkenler | Deney | Modern Fiziğin Teknolojideki Uygulamaları | PDF",
+              "url": "https://www.youtube.com/watch?v=iBBLcA0_1lQ",
+              "thumbnail": "https://i.ytimg.com/vi/iBBLcA0_1lQ/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "n-N8DthY01Q",
+              "title": "Nanoteknoloji ve Lazer Işınları | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=n-N8DthY01Q",
+              "thumbnail": "https://i.ytimg.com/vi/n-N8DthY01Q/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "2x2VCEdrgIU",
+              "title": "Soru Çözümü | Modern Fiziğin Teknolojideki Uygulamaları | PDF",
+              "url": "https://www.youtube.com/watch?v=2x2VCEdrgIU",
+              "thumbnail": "https://i.ytimg.com/vi/2x2VCEdrgIU/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            }
+          ],
+          "contentComplete": true
+        },
+        {
+          "id": "PLhhV4F6NB0-sbHA-xDZS_oXr4ByM4iVmZ",
+          "title": "11. Sınıf",
+          "url": "https://www.youtube.com/playlist?list=PLhhV4F6NB0-sbHA-xDZS_oXr4ByM4iVmZ",
+          "videoCount": 101,
+          "videos": [
+            {
+              "id": "dJcUXGHhr2Q",
+              "title": "Vektörler - 1 | Vektörlerin Genel Özellikleri | Pdf Destekli",
+              "url": "https://www.youtube.com/watch?v=dJcUXGHhr2Q",
+              "thumbnail": "https://i.ytimg.com/vi/dJcUXGHhr2Q/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "mnEVG_9CwPs",
+              "title": "Vektörler - 2 | Vektörlerin Bileşkesi | Pdf Destekli",
+              "url": "https://www.youtube.com/watch?v=mnEVG_9CwPs",
+              "thumbnail": "https://i.ytimg.com/vi/mnEVG_9CwPs/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "WUlRyCqoSrc",
+              "title": "Vektörler - 3 | Vektörlerin Bileşenlerine Ayrılması | Pdf Destekli",
+              "url": "https://www.youtube.com/watch?v=WUlRyCqoSrc",
+              "thumbnail": "https://i.ytimg.com/vi/WUlRyCqoSrc/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "JhIn9_HbMmE",
+              "title": "Vektörler Soru Çözümü | Pdf Destekli",
+              "url": "https://www.youtube.com/watch?v=JhIn9_HbMmE",
+              "thumbnail": "https://i.ytimg.com/vi/JhIn9_HbMmE/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "j2bLRcAby4k",
+              "title": "Bağıl Hareket | Deney + Pdf Destekli",
+              "url": "https://www.youtube.com/watch?v=j2bLRcAby4k",
+              "thumbnail": "https://i.ytimg.com/vi/j2bLRcAby4k/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "u2e9kVURBMM",
+              "title": "Bağıl Hareket - 2 | Nehirde Hareket | PDF",
+              "url": "https://www.youtube.com/watch?v=u2e9kVURBMM",
+              "thumbnail": "https://i.ytimg.com/vi/u2e9kVURBMM/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "V7anr_m1zFw",
+              "title": "Bağıl Hareket - 3 | İki Boyutta Nehirde Hareket | Simülasyon + PDF",
+              "url": "https://www.youtube.com/watch?v=V7anr_m1zFw",
+              "thumbnail": "https://i.ytimg.com/vi/V7anr_m1zFw/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "EgQkj4xgFlA",
+              "title": "Bağıl Hareket | Soru Çözümü | Seviye Soruları + PDF",
+              "url": "https://www.youtube.com/watch?v=EgQkj4xgFlA",
+              "thumbnail": "https://i.ytimg.com/vi/EgQkj4xgFlA/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "CNJ_Of5Ecsk",
+              "title": "Serbest Cisim Diyagramı | Newton Hareket Yasaları | PDF",
+              "url": "https://www.youtube.com/watch?v=CNJ_Of5Ecsk",
+              "thumbnail": "https://i.ytimg.com/vi/CNJ_Of5Ecsk/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "Zij_X42Hjn4",
+              "title": "Sürtünme Kuvvetinin Hesaplanması | Newton Hareket Yasaları | PDF",
+              "url": "https://www.youtube.com/watch?v=Zij_X42Hjn4",
+              "thumbnail": "https://i.ytimg.com/vi/Zij_X42Hjn4/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "poREuISndUQ",
+              "title": "Net Kuvvetin Etkisinde Cisimler | Newton Hareket Yasaları | PDF",
+              "url": "https://www.youtube.com/watch?v=poREuISndUQ",
+              "thumbnail": "https://i.ytimg.com/vi/poREuISndUQ/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "ZAWEnwWmLew",
+              "title": "Üst Üste Cisimler ve Makaralı Sorular | Newton Hareket Yasaları | PDF",
+              "url": "https://www.youtube.com/watch?v=ZAWEnwWmLew",
+              "thumbnail": "https://i.ytimg.com/vi/ZAWEnwWmLew/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "6hqc-pmt6Ao",
+              "title": "Eğik Düzlemde İvmeli Hareket | Newton Hareket Yasaları | PDF",
+              "url": "https://www.youtube.com/watch?v=6hqc-pmt6Ao",
+              "thumbnail": "https://i.ytimg.com/vi/6hqc-pmt6Ao/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "YxVn8h6cbJ8",
+              "title": "Eylemsizlik ve Asansör soruları | Newton Hareket Yasaları | PDF",
+              "url": "https://www.youtube.com/watch?v=YxVn8h6cbJ8",
+              "thumbnail": "https://i.ytimg.com/vi/YxVn8h6cbJ8/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "EJ4_NP9MAVc",
+              "title": "Soru Çözümü - 1 | Newton'ın Hareket Yasaları | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=EJ4_NP9MAVc",
+              "thumbnail": "https://i.ytimg.com/vi/EJ4_NP9MAVc/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "z0KiF6ZYzM4",
+              "title": "N, G'den Büyük Olabilir Mi? | Soru Çözümü - 2 | Newton'ın Hareket Yasaları | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=z0KiF6ZYzM4",
+              "thumbnail": "https://i.ytimg.com/vi/z0KiF6ZYzM4/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "ev5ymZlNZf8",
+              "title": "Hızlanan Makarada Net Kuvvet 0 Olmaz... Mı? | Soru Çözümü-3 | Newton'ın Hareket Yasaları | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=ev5ymZlNZf8",
+              "thumbnail": "https://i.ytimg.com/vi/ev5ymZlNZf8/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "a4HZKNjRArw",
+              "title": "Eylemsizlik Kuvveti Neden Yoktur? | Soru Çözümü - 4 | Newton'ın Hareket Yasaları | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=a4HZKNjRArw",
+              "thumbnail": "https://i.ytimg.com/vi/a4HZKNjRArw/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "A9ILXjZpFR8",
+              "title": "Hareket Denklemleri ve Grafiklerin Çizimi | Bir Boyutta Sabit İvmeli Hareket | PDF",
+              "url": "https://www.youtube.com/watch?v=A9ILXjZpFR8",
+              "thumbnail": "https://i.ytimg.com/vi/A9ILXjZpFR8/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "1JK69L2T8N4",
+              "title": "Grafik Yorumlama | Bir Boyutta Sabit İvmeli Hareket | PDF",
+              "url": "https://www.youtube.com/watch?v=1JK69L2T8N4",
+              "thumbnail": "https://i.ytimg.com/vi/1JK69L2T8N4/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "Nhu1G5Uj1sc",
+              "title": "Anlayarak Çöz! - 1. Bölüm | Sabit İvmeli Hareket | PDF",
+              "url": "https://www.youtube.com/watch?v=Nhu1G5Uj1sc",
+              "thumbnail": "https://i.ytimg.com/vi/Nhu1G5Uj1sc/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "eCZOyRCPY9Q",
+              "title": "Anlayarak Çöz! - 2. Bölüm | Sabit İvmeli Hareket | PDF",
+              "url": "https://www.youtube.com/watch?v=eCZOyRCPY9Q",
+              "thumbnail": "https://i.ytimg.com/vi/eCZOyRCPY9Q/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "tIC7AmIo9VU",
+              "title": "Serbest Düşme | Atışlar | Deney + PDF",
+              "url": "https://www.youtube.com/watch?v=tIC7AmIo9VU",
+              "thumbnail": "https://i.ytimg.com/vi/tIC7AmIo9VU/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "ABXezb5pevg",
+              "title": "Limit Hız | Atışlar | PDF",
+              "url": "https://www.youtube.com/watch?v=ABXezb5pevg",
+              "thumbnail": "https://i.ytimg.com/vi/ABXezb5pevg/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "5U6mxWauD2I",
+              "title": "Yukarıdan Aşağıya Atış Hareketi | Atışlar | PDF",
+              "url": "https://www.youtube.com/watch?v=5U6mxWauD2I",
+              "thumbnail": "https://i.ytimg.com/vi/5U6mxWauD2I/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "JkBCpz-i9Ps",
+              "title": "Aşağıdan Yukarıya Atış Hareketi | Atışlar | PDF",
+              "url": "https://www.youtube.com/watch?v=JkBCpz-i9Ps",
+              "thumbnail": "https://i.ytimg.com/vi/JkBCpz-i9Ps/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "OKrBhfNPPXQ",
+              "title": "Soru Çözümü - 1 | Bir Boyutta Atış Hareketi | Atışlar | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=OKrBhfNPPXQ",
+              "thumbnail": "https://i.ytimg.com/vi/OKrBhfNPPXQ/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "wxDL-5eKaqk",
+              "title": "Yavaşlayarak Limit Hıza Ulaşılır Mı? | Soru Çözümü - 2 | Bir Boyutta Atış Hareketi | Atışlar | PDF",
+              "url": "https://www.youtube.com/watch?v=wxDL-5eKaqk",
+              "thumbnail": "https://i.ytimg.com/vi/wxDL-5eKaqk/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "xA2uD12rSlI",
+              "title": "Yatay Atış | Atışlar | Simülasyon + PDF",
+              "url": "https://www.youtube.com/watch?v=xA2uD12rSlI",
+              "thumbnail": "https://i.ytimg.com/vi/xA2uD12rSlI/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "PPP_fJtD1cM",
+              "title": "Eğik Atış - 1 | Atışlar | Simülasyon + PDF",
+              "url": "https://www.youtube.com/watch?v=PPP_fJtD1cM",
+              "thumbnail": "https://i.ytimg.com/vi/PPP_fJtD1cM/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "YVNvyTq2t9Q",
+              "title": "Eğik Atış-2 \"Özel Durumlar\" | Atışlar | Deney + Simülasyon + PDF",
+              "url": "https://www.youtube.com/watch?v=YVNvyTq2t9Q",
+              "thumbnail": "https://i.ytimg.com/vi/YVNvyTq2t9Q/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "yhvHgJM3WX4",
+              "title": "İki Boyutta Atış Soru Çözümü | Atışlar | PDF",
+              "url": "https://www.youtube.com/watch?v=yhvHgJM3WX4",
+              "thumbnail": "https://i.ytimg.com/vi/yhvHgJM3WX4/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "JBXi3CIA6YQ",
+              "title": "Soru Çözümü - 2 | İki Boyutta Atış Hareketi | Simülasyon | Atışlar | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=JBXi3CIA6YQ",
+              "thumbnail": "https://i.ytimg.com/vi/JBXi3CIA6YQ/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "NwT9MO2XypI",
+              "title": "Soru Çözümü - 3 | İki Boyutta Atış Hareketi | Deney | Atışlar | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=NwT9MO2XypI",
+              "thumbnail": "https://i.ytimg.com/vi/NwT9MO2XypI/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "wPULAe13biI",
+              "title": "İş ve Enerji | Harekete Dik Kuvvet Neden İş Yapmaz? | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=wPULAe13biI",
+              "thumbnail": "https://i.ytimg.com/vi/wPULAe13biI/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "4_ZRtPJr8nQ",
+              "title": "İş ve Enerji - 2 | Hooke Yasası ve Yay Potansiyel Enerjisi | AYT | Simülasyon + PDF",
+              "url": "https://www.youtube.com/watch?v=4_ZRtPJr8nQ",
+              "thumbnail": "https://i.ytimg.com/vi/4_ZRtPJr8nQ/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "bHqH1l0tero",
+              "title": "İş ve Enerji - 3 | Kinetik Enerji ve Yer Çekimi Potansiyel Enerjisi | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=bHqH1l0tero",
+              "thumbnail": "https://i.ytimg.com/vi/bHqH1l0tero/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "PrX9jkX2VMA",
+              "title": "Mekanik Enerjinin Korunumu | Korunumlu Kuvvetin Yaptığı İş | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=PrX9jkX2VMA",
+              "thumbnail": "https://i.ytimg.com/vi/PrX9jkX2VMA/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "SFSLS2XO18w",
+              "title": "Sürtünme Kuvvetinin Yaptığı İş | Korunumsuz Kuvvetin Yaptığı İş | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=SFSLS2XO18w",
+              "thumbnail": "https://i.ytimg.com/vi/SFSLS2XO18w/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "44SVyi1wWqQ",
+              "title": "Ağırlık Kuvveti Mekanik Enerjiyi Neden Değiştiremez? | Soru Çözümü - 1| İş ve Enerji | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=44SVyi1wWqQ",
+              "thumbnail": "https://i.ytimg.com/vi/44SVyi1wWqQ/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "67hFLehj3lM",
+              "title": "Sürtünme Kuvveti Pozitif İş Yapabilir Mi? | Soru Çözümü - 2 | Enerji ve Hareket | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=67hFLehj3lM",
+              "thumbnail": "https://i.ytimg.com/vi/67hFLehj3lM/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "VcuK2kQNtwU",
+              "title": "Soru Çözümü - 3 | Enerji ve Hareket | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=VcuK2kQNtwU",
+              "thumbnail": "https://i.ytimg.com/vi/VcuK2kQNtwU/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "mQlOgHXKkfA",
+              "title": "Soru Çözümü - 4 | Enerji ve Hareket | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=mQlOgHXKkfA",
+              "thumbnail": "https://i.ytimg.com/vi/mQlOgHXKkfA/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "EhNyNFuLYSs",
+              "title": "İtme ve Çizgisel Momentum | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=EhNyNFuLYSs",
+              "thumbnail": "https://i.ytimg.com/vi/EhNyNFuLYSs/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "Ry0irloqWCA",
+              "title": "Grafikler ve Çizgisel Momentumun Korunumu | Momentum Neden Korunur? | Deney + PDF",
+              "url": "https://www.youtube.com/watch?v=Ry0irloqWCA",
+              "thumbnail": "https://i.ytimg.com/vi/Ry0irloqWCA/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "VWeFYCngm-c",
+              "title": "Bir Boyutta Esnek Çarpışma | Esnek Olmayan Ne Demek? | Simülasyon + PDF",
+              "url": "https://www.youtube.com/watch?v=VWeFYCngm-c",
+              "thumbnail": "https://i.ytimg.com/vi/VWeFYCngm-c/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "r0GkNMPwfnQ",
+              "title": "İki Boyutta Esnek Çarpışma | Özel Durumun İspatı | PDF",
+              "url": "https://www.youtube.com/watch?v=r0GkNMPwfnQ",
+              "thumbnail": "https://i.ytimg.com/vi/r0GkNMPwfnQ/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "Nvi3HrJ39qI",
+              "title": "Bir Boyutta Esnek Olmayan Çarpışma | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=Nvi3HrJ39qI",
+              "thumbnail": "https://i.ytimg.com/vi/Nvi3HrJ39qI/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "76IegLjeTh0",
+              "title": "İki Boyutta Esnek Olmayan Çarpışma | Çarpışma-Patlama-Fırlatma Soruları | PDF",
+              "url": "https://www.youtube.com/watch?v=76IegLjeTh0",
+              "thumbnail": "https://i.ytimg.com/vi/76IegLjeTh0/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "g4FqZ3zQbho",
+              "title": "Momentumun Korunumu | Çarpışma-Patlama-Fırlatma Soruları - 2 | Simülasyon + PDF",
+              "url": "https://www.youtube.com/watch?v=g4FqZ3zQbho",
+              "thumbnail": "https://i.ytimg.com/vi/g4FqZ3zQbho/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "sDBYBZoSz0I",
+              "title": "Sorularla Tekrar | İtme ve Momentum | PDF",
+              "url": "https://www.youtube.com/watch?v=sDBYBZoSz0I",
+              "thumbnail": "https://i.ytimg.com/vi/sDBYBZoSz0I/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "ylqco0wl4xo",
+              "title": "Sorularla Tekrar - 2 | İtme ve Momentum | PDF",
+              "url": "https://www.youtube.com/watch?v=ylqco0wl4xo",
+              "thumbnail": "https://i.ytimg.com/vi/ylqco0wl4xo/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "XfeILys1usY",
+              "title": "Tork | Animasyon + PDF | AYT",
+              "url": "https://www.youtube.com/watch?v=XfeILys1usY",
+              "thumbnail": "https://i.ytimg.com/vi/XfeILys1usY/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "ojyHxdwVDqI",
+              "title": "Tork Soru Çözümü | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=ojyHxdwVDqI",
+              "thumbnail": "https://i.ytimg.com/vi/ojyHxdwVDqI/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "8Rr3kdgz-sk",
+              "title": "Denge - 1 | Paralel Kuvvetlerin Dengesi | Deney + PDF",
+              "url": "https://www.youtube.com/watch?v=8Rr3kdgz-sk",
+              "thumbnail": "https://i.ytimg.com/vi/8Rr3kdgz-sk/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "O4sn_3crjN8",
+              "title": "Paralel Kuvvetlerin Dengesi Soru Çözümü | Çubuk Soruları | PDF",
+              "url": "https://www.youtube.com/watch?v=O4sn_3crjN8",
+              "thumbnail": "https://i.ytimg.com/vi/O4sn_3crjN8/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "466hfTWY82U",
+              "title": "Denge - 2 | Kesişen Kuvvetlerin Dengesi + Lami Teoreminin İspatı | PDF",
+              "url": "https://www.youtube.com/watch?v=466hfTWY82U",
+              "thumbnail": "https://i.ytimg.com/vi/466hfTWY82U/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "uuvbnD5JZ18",
+              "title": "Hacıyatmaz Neden Yatmaz? | Ağırlık Merkezi - 1 | Deney + PDF",
+              "url": "https://www.youtube.com/watch?v=uuvbnD5JZ18",
+              "thumbnail": "https://i.ytimg.com/vi/uuvbnD5JZ18/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "WBXlL71D-O4",
+              "title": "Ağırlık Merkezi - 2 | Parça Ekleme - Çıkarma | PDF",
+              "url": "https://www.youtube.com/watch?v=WBXlL71D-O4",
+              "thumbnail": "https://i.ytimg.com/vi/WBXlL71D-O4/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "LCM_qrLgQkU",
+              "title": "Ağırlık Merkezi Soru Çözümü | PDF",
+              "url": "https://www.youtube.com/watch?v=LCM_qrLgQkU",
+              "thumbnail": "https://i.ytimg.com/vi/LCM_qrLgQkU/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "luqivY6nWT8",
+              "title": "Kuvvet Kazancı ve Verim | Basit Makineler | PDF",
+              "url": "https://www.youtube.com/watch?v=luqivY6nWT8",
+              "thumbnail": "https://i.ytimg.com/vi/luqivY6nWT8/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "YVVFs3E_zQE",
+              "title": "Kaldıraçlar | Basit Makineler | Deney | PDF",
+              "url": "https://www.youtube.com/watch?v=YVVFs3E_zQE",
+              "thumbnail": "https://i.ytimg.com/vi/YVVFs3E_zQE/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "BGocSxp1L04",
+              "title": "Sabit ve Hareketli Makaralar | Yükselme Miktarı Nelere Bağlıdır? | Deney | Basit Makineler | PDF",
+              "url": "https://www.youtube.com/watch?v=BGocSxp1L04",
+              "thumbnail": "https://i.ytimg.com/vi/BGocSxp1L04/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "pb_eWNB7cwI",
+              "title": "Palangalar | Deney | Basit Makineler | PDF",
+              "url": "https://www.youtube.com/watch?v=pb_eWNB7cwI",
+              "thumbnail": "https://i.ytimg.com/vi/pb_eWNB7cwI/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "JIJnasypoH0",
+              "title": "Eğik Düzlem ve Çıkrık | Deney | Basit Makineler | PDF",
+              "url": "https://www.youtube.com/watch?v=JIJnasypoH0",
+              "thumbnail": "https://i.ytimg.com/vi/JIJnasypoH0/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "hZu2gNiUx54",
+              "title": "Dişli Çarklar ve Kasnaklar | Vites Nasıl Çalışır? | Deney | PDF",
+              "url": "https://www.youtube.com/watch?v=hZu2gNiUx54",
+              "thumbnail": "https://i.ytimg.com/vi/hZu2gNiUx54/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "n3PrNDEU03w",
+              "title": "Dönerek İlerleyen Kasnaklar ve Vida | Deney | Basit Makineler | PDF",
+              "url": "https://www.youtube.com/watch?v=n3PrNDEU03w",
+              "thumbnail": "https://i.ytimg.com/vi/n3PrNDEU03w/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "e4kdJ0aOdGg",
+              "title": "Soru Çözümü | Basit Makineler | PDF",
+              "url": "https://www.youtube.com/watch?v=e4kdJ0aOdGg",
+              "thumbnail": "https://i.ytimg.com/vi/e4kdJ0aOdGg/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "Dj-X76g2gcE",
+              "title": "Elektriksel Kuvvet (Coulomb Kuvveti) | Deney | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=Dj-X76g2gcE",
+              "thumbnail": "https://i.ytimg.com/vi/Dj-X76g2gcE/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "00KhaA82Yg8",
+              "title": "Elektrik Alan - 1 | Simülasyon | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=00KhaA82Yg8",
+              "thumbnail": "https://i.ytimg.com/vi/00KhaA82Yg8/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "3XNoxpxJfa0",
+              "title": "Elektrik Alan - 2 | Çizgiler Neden Birbirini Kesmez? | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=3XNoxpxJfa0",
+              "thumbnail": "https://i.ytimg.com/vi/3XNoxpxJfa0/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "2tyLnooOocQ",
+              "title": "Soru Çözümü | Elektriksel Kuvvet - Alan | Orta - Zor Seviye | PDF",
+              "url": "https://www.youtube.com/watch?v=2tyLnooOocQ",
+              "thumbnail": "https://i.ytimg.com/vi/2tyLnooOocQ/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "VjtfwAUkKSM",
+              "title": "Elektriksel Potansiyel Enerji | Elektriksel Kuvvetlere Karşı Yapılan İş | PDF",
+              "url": "https://www.youtube.com/watch?v=VjtfwAUkKSM",
+              "thumbnail": "https://i.ytimg.com/vi/VjtfwAUkKSM/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "lpawTn-INXM",
+              "title": "Elektriksel Potansiyel | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=lpawTn-INXM",
+              "thumbnail": "https://i.ytimg.com/vi/lpawTn-INXM/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "5dUJpA6e5hw",
+              "title": "Elektriksel Potansiyel Fark ve İş | Yükler Neden Hareket Eder? | Deney | PDF",
+              "url": "https://www.youtube.com/watch?v=5dUJpA6e5hw",
+              "thumbnail": "https://i.ytimg.com/vi/5dUJpA6e5hw/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "Kj2FCkP39OI",
+              "title": "Soru Çözümü | Elektriksel Potansiyel ve İş | Orta - Zor Seviye | PDF",
+              "url": "https://www.youtube.com/watch?v=Kj2FCkP39OI",
+              "thumbnail": "https://i.ytimg.com/vi/Kj2FCkP39OI/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "zl14cSDceAk",
+              "title": "Düzgün Elektrik Alan - 1 | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=zl14cSDceAk",
+              "thumbnail": "https://i.ytimg.com/vi/zl14cSDceAk/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "st6zX4w73Rs",
+              "title": "Yüklü Parçacıkların Düzgün Elektrik Alandaki Hareketi | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=st6zX4w73Rs",
+              "thumbnail": "https://i.ytimg.com/vi/st6zX4w73Rs/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "lgxdhprvqy0",
+              "title": "Sığa Kavramı ve Sığaçlar | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=lgxdhprvqy0",
+              "thumbnail": "https://i.ytimg.com/vi/lgxdhprvqy0/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "fVhKaRaj-n8",
+              "title": "Soru Çözümü | Sığaçlar | Orta - Zor Seviye | PDF",
+              "url": "https://www.youtube.com/watch?v=fVhKaRaj-n8",
+              "thumbnail": "https://i.ytimg.com/vi/fVhKaRaj-n8/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "cVNRnMDSLZw",
+              "title": "Üzerinden Akım Geçen Düz Telin Manyetik Alanı | Deney | PDF",
+              "url": "https://www.youtube.com/watch?v=cVNRnMDSLZw",
+              "thumbnail": "https://i.ytimg.com/vi/cVNRnMDSLZw/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "t0w38DRDl5M",
+              "title": "Akım Geçen Halkanın Manyetik Alanı | Deney | PDF",
+              "url": "https://www.youtube.com/watch?v=t0w38DRDl5M",
+              "thumbnail": "https://i.ytimg.com/vi/t0w38DRDl5M/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "N_1HcV9f4kI",
+              "title": "Akım Makarasının (Bobin) Manyetik Alanı | Deney | PDF",
+              "url": "https://www.youtube.com/watch?v=N_1HcV9f4kI",
+              "thumbnail": "https://i.ytimg.com/vi/N_1HcV9f4kI/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "jjciQ8di_qs",
+              "title": "Akım Geçen Tele Etki Eden Manyetik Kuvvet | Deney | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=jjciQ8di_qs",
+              "thumbnail": "https://i.ytimg.com/vi/jjciQ8di_qs/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "xCuhaSpfQJw",
+              "title": "Basit Elektrik Motoru | Akım Geçen Dikdörtgen Çerçevede Tork | Deney + Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=xCuhaSpfQJw",
+              "thumbnail": "https://i.ytimg.com/vi/xCuhaSpfQJw/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "uFHS9DBSwkM",
+              "title": "Yüklü Parçacıkların Manyetik Alandaki Hareketi | Deney | PDF",
+              "url": "https://www.youtube.com/watch?v=uFHS9DBSwkM",
+              "thumbnail": "https://i.ytimg.com/vi/uFHS9DBSwkM/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "XWpIvpHiC0I",
+              "title": "Manyetik Alan ve Manyetik Kuvvet Soru Çözümü | Orta - Zor Seviye | AYT | PDF",
+              "url": "https://www.youtube.com/watch?v=XWpIvpHiC0I",
+              "thumbnail": "https://i.ytimg.com/vi/XWpIvpHiC0I/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "HBqr5LTb3zI",
+              "title": "Hareket Eden Telde Oluşan İndüksiyon EMK | Deney | PDF",
+              "url": "https://www.youtube.com/watch?v=HBqr5LTb3zI",
+              "thumbnail": "https://i.ytimg.com/vi/HBqr5LTb3zI/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "4vBZRVlhUk4",
+              "title": "Manyetik Akı | İndüksiyon Akımı | PDF",
+              "url": "https://www.youtube.com/watch?v=4vBZRVlhUk4",
+              "thumbnail": "https://i.ytimg.com/vi/4vBZRVlhUk4/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "-zTSo73gnw4",
+              "title": "Faraday ve Lenz Yasaları | İndüksiyon Akımı | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=-zTSo73gnw4",
+              "thumbnail": "https://i.ytimg.com/vi/-zTSo73gnw4/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "_NjV01v0V28",
+              "title": "Öz İndüksiyon Akımı | PDF",
+              "url": "https://www.youtube.com/watch?v=_NjV01v0V28",
+              "thumbnail": "https://i.ytimg.com/vi/_NjV01v0V28/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "a__iTVHMbg8",
+              "title": "Lorentz Kuvveti - Deneyle Günlük Hayat Örnekleri - Girdap Akımları | Deney | PDF",
+              "url": "https://www.youtube.com/watch?v=a__iTVHMbg8",
+              "thumbnail": "https://i.ytimg.com/vi/a__iTVHMbg8/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "3RRCsDtQ3co",
+              "title": "İndüksiyon Akımı Soru Çözümü - 1 | PDF",
+              "url": "https://www.youtube.com/watch?v=3RRCsDtQ3co",
+              "thumbnail": "https://i.ytimg.com/vi/3RRCsDtQ3co/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "sgLKJoOSNHM",
+              "title": "İndüksiyon Akımı Soru Çözümü - 2 | PDF",
+              "url": "https://www.youtube.com/watch?v=sgLKJoOSNHM",
+              "thumbnail": "https://i.ytimg.com/vi/sgLKJoOSNHM/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "-3n9W03delo",
+              "title": "Alternatif Akım Nasıl Oluşur? | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=-3n9W03delo",
+              "thumbnail": "https://i.ytimg.com/vi/-3n9W03delo/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "3h-q5WIWVJY",
+              "title": "Alternatif Akım - Doğru Akım Kıyaslaması, Etkin Değer | Simülasyon | PDF",
+              "url": "https://www.youtube.com/watch?v=3h-q5WIWVJY",
+              "thumbnail": "https://i.ytimg.com/vi/3h-q5WIWVJY/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "T8vColrO0Hs",
+              "title": "Alternatif Akım Devrelerinde Direncin ve Bobinin Davranışı | Deney | PDF",
+              "url": "https://www.youtube.com/watch?v=T8vColrO0Hs",
+              "thumbnail": "https://i.ytimg.com/vi/T8vColrO0Hs/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "5mwI7MF8k4k",
+              "title": "Alternatif Akım Devrelerinde Sığacın Davranışı | Deney | PDF",
+              "url": "https://www.youtube.com/watch?v=5mwI7MF8k4k",
+              "thumbnail": "https://i.ytimg.com/vi/5mwI7MF8k4k/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "gAUFN4jEHNQ",
+              "title": "Empedans ve Rezonans Kavramları | Alternatif Akım | PDF",
+              "url": "https://www.youtube.com/watch?v=gAUFN4jEHNQ",
+              "thumbnail": "https://i.ytimg.com/vi/gAUFN4jEHNQ/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "r5h-9D-ehkg",
+              "title": "Transformatörler Nasıl Çalışır? | Deney | PDF",
+              "url": "https://www.youtube.com/watch?v=r5h-9D-ehkg",
+              "thumbnail": "https://i.ytimg.com/vi/r5h-9D-ehkg/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            },
+            {
+              "id": "Ip6905c8nA0",
+              "title": "Soru Çözümü | Alternatif Akım - Transformatör | PDF",
+              "url": "https://www.youtube.com/watch?v=Ip6905c8nA0",
+              "thumbnail": "https://i.ytimg.com/vi/Ip6905c8nA0/hqdefault.jpg",
+              "channel": "Özcan Aykın"
+            }
+          ],
+          "contentComplete": true
         }
       ],
       "videos": [
@@ -9055,7 +9672,7 @@
           "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-05T11:12:57.366Z"
+      "refreshedAt": "2026-12-06T10:56:26.786Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9069,7 +9686,7 @@
       ],
       "archiveIndex": "media/my-teachers/kadir-gumus/index.json",
       "videoCount": 262,
-      "playlistCount": 27,
+      "playlistCount": 28,
       "archiveComplete": true,
       "playlists": [
         {
@@ -9924,7 +10541,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-05T11:13:05.267Z"
+      "refreshedAt": "2026-12-06T10:56:34.471Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10753,7 +11370,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-05T11:13:07.261Z"
+      "refreshedAt": "2026-12-06T10:56:36.838Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10766,8 +11383,8 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2326,
-      "playlistCount": 53,
+      "videoCount": 2337,
+      "playlistCount": 77,
       "archiveComplete": true,
       "playlists": [
         {
@@ -11498,13 +12115,6 @@
               "channel": "Deniz Hoca"
             },
             {
-              "id": "BWoa6Eg9hFM",
-              "title": "MEŞAKKAT PARAGRAF ÇÖZÜM KAMPI",
-              "url": "https://www.youtube.com/watch?v=BWoa6Eg9hFM",
-              "thumbnail": "https://i.ytimg.com/vi/BWoa6Eg9hFM/hqdefault.jpg",
-              "channel": "Deniz Hoca"
-            },
-            {
               "id": "H8QnFRY7p7o",
               "title": "Sözcükte Anlam Soru Çözümü / MEŞAKKAT PARAGRAF KAMPI",
               "url": "https://www.youtube.com/watch?v=H8QnFRY7p7o",
@@ -11523,6 +12133,13 @@
               "title": "ANA DÜŞÜNCE SORU ÇÖZÜMÜ / MEŞAKKAT PARAGRAF KAMPI",
               "url": "https://www.youtube.com/watch?v=QYgpGmywKRQ",
               "thumbnail": "https://i.ytimg.com/vi/QYgpGmywKRQ/hqdefault.jpg",
+              "channel": "Deniz Hoca"
+            },
+            {
+              "id": "YWpjUMwgTxo",
+              "title": "ÖSYM'LİK ANA DÜŞÜNCE SORULARI VE ÇÖZÜMLERİ / Meşakkat Paragraf Kampı",
+              "url": "https://www.youtube.com/watch?v=YWpjUMwgTxo",
+              "thumbnail": "https://i.ytimg.com/vi/YWpjUMwgTxo/hqdefault.jpg",
               "channel": "Deniz Hoca"
             },
             {
@@ -11587,6 +12204,27 @@
       ],
       "videos": [
         {
+          "id": "DWQ7eQwC0-Y",
+          "title": "FİİLDE ÇATI / 11.Sınıf Edebiyat 2.TEMA: Kültür Yolculuğu 2027",
+          "url": "https://www.youtube.com/watch?v=DWQ7eQwC0-Y",
+          "thumbnail": "https://i.ytimg.com/vi/DWQ7eQwC0-Y/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
+          "id": "G9jL2mvS2yQ",
+          "title": "Fiiller ve Çekimli Fiil / 11.Sınıf Edebiyat 2.TEMA: Kültür Yolculuğu 2027",
+          "url": "https://www.youtube.com/watch?v=G9jL2mvS2yQ",
+          "thumbnail": "https://i.ytimg.com/vi/G9jL2mvS2yQ/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
+          "id": "YWpjUMwgTxo",
+          "title": "ÖSYM'LİK ANA DÜŞÜNCE SORULARI VE ÇÖZÜMLERİ / Meşakkat Paragraf Kampı",
+          "url": "https://www.youtube.com/watch?v=YWpjUMwgTxo",
+          "thumbnail": "https://i.ytimg.com/vi/YWpjUMwgTxo/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
           "id": "Nl7DyEB8H6Y",
           "title": "Seni yok sayacaklar, sen daha çok var olacaksın!!!",
           "url": "https://www.youtube.com/watch?v=Nl7DyEB8H6Y",
@@ -11648,30 +12286,9 @@
           "url": "https://www.youtube.com/watch?v=ggO2gwIjVcA",
           "thumbnail": "https://i.ytimg.com/vi/ggO2gwIjVcA/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "SZ2dL9hRu8I",
-          "title": "SES BİLGİSİ SORU ÇÖZÜMÜ 🔥 62 SORU | Meşakkat Dil Bilgisi",
-          "url": "https://www.youtube.com/watch?v=SZ2dL9hRu8I",
-          "thumbnail": "https://i.ytimg.com/vi/SZ2dL9hRu8I/hqdefault.jpg",
-          "channel": "Deniz Hoca"
-        },
-        {
-          "id": "C8968NKpbDE",
-          "title": "NOKTALAMA İŞARETLERİ SORU ÇÖZÜMÜ 🔥 90 SORU | Meşakkat Dil Bilgisi",
-          "url": "https://www.youtube.com/watch?v=C8968NKpbDE",
-          "thumbnail": "https://i.ytimg.com/vi/C8968NKpbDE/hqdefault.jpg",
-          "channel": "Deniz Hoca"
-        },
-        {
-          "id": "Ji9qtxf-qc8",
-          "title": "YAZIM KURALLARI SORU ÇÖZÜMÜ 🔥 90 SORU | Meşakkat Dil Bilgisi",
-          "url": "https://www.youtube.com/watch?v=Ji9qtxf-qc8",
-          "thumbnail": "https://i.ytimg.com/vi/Ji9qtxf-qc8/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-05T11:13:36.994Z"
+      "refreshedAt": "2026-12-06T10:57:11.407Z"
     }
   }
 }
