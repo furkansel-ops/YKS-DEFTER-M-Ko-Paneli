@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-06T10:57:11.411Z",
+  "generatedAt": "2026-12-07T12:10:16.959Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -16,7 +16,7 @@
         "Geometri"
       ],
       "archiveIndex": "media/my-teachers/eyup-b/index.json",
-      "videoCount": 4899,
+      "videoCount": 4900,
       "playlistCount": 71,
       "archiveComplete": true,
       "playlists": [
@@ -625,7 +625,7 @@
           "id": "PLXH23KK5BEgk",
           "title": "2027 YKS REHBERLİK",
           "url": "https://www.youtube.com/playlist?list=PLXH23KK5BEgk",
-          "videoCount": 19,
+          "videoCount": 20,
           "videos": [
             {
               "id": "6-FykvTaYQo",
@@ -758,6 +758,13 @@
               "title": "Deneme Nasıl Çözülür Nasıl Çözülmez? Sonuna Kadar Dinle",
               "url": "https://www.youtube.com/watch?v=77wjmkEeeOs",
               "thumbnail": "https://i.ytimg.com/vi/77wjmkEeeOs/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "bdhWDsIHNZs",
+              "title": "İlerleme Niyeti Olanlar İçin | Sorularınızın Düşündürdükleri",
+              "url": "https://www.youtube.com/watch?v=bdhWDsIHNZs",
+              "thumbnail": "https://i.ytimg.com/vi/bdhWDsIHNZs/hqdefault.jpg",
               "channel": "Eyüp B. Matematik Geometri"
             }
           ],
@@ -2041,6 +2048,13 @@
       ],
       "videos": [
         {
+          "id": "bdhWDsIHNZs",
+          "title": "İlerleme Niyeti Olanlar İçin | Sorularınızın Düşündürdükleri",
+          "url": "https://www.youtube.com/watch?v=bdhWDsIHNZs",
+          "thumbnail": "https://i.ytimg.com/vi/bdhWDsIHNZs/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
           "id": "CLJk0TTmXSI",
           "title": "Uğraşmayı Sevenler İçin Güzel ve Zor Bir Soru",
           "url": "https://www.youtube.com/watch?v=CLJk0TTmXSI",
@@ -2116,16 +2130,9 @@
           "url": "https://www.youtube.com/watch?v=vUwPrd4qfBQ",
           "thumbnail": "https://i.ytimg.com/vi/vUwPrd4qfBQ/hqdefault.jpg",
           "channel": "Eyüp B."
-        },
-        {
-          "id": "rLkcybPLX20",
-          "title": "EBOB-EKOK 8.Test 10.sınıf fav matematik",
-          "url": "https://www.youtube.com/watch?v=rLkcybPLX20",
-          "thumbnail": "https://i.ytimg.com/vi/rLkcybPLX20/hqdefault.jpg",
-          "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-06T10:50:26.040Z"
+      "refreshedAt": "2026-12-07T12:02:54.012Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -3085,7 +3092,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-06T10:55:34.444Z"
+      "refreshedAt": "2026-12-07T12:08:23.745Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -3097,7 +3104,7 @@
         "Kimya"
       ],
       "archiveIndex": "media/my-teachers/ferrum/index.json",
-      "videoCount": 1196,
+      "videoCount": 1197,
       "playlistCount": 114,
       "archiveComplete": true,
       "playlists": [
@@ -3261,8 +3268,15 @@
           "id": "PLTIdGhhzPaVQ",
           "title": "2028 MAARİF 1. Aşama(TYT) Kampı | Yeni Müfredat",
           "url": "https://www.youtube.com/playlist?list=PLTIdGhhzPaVQ",
-          "videoCount": 11,
+          "videoCount": 12,
           "videos": [
+            {
+              "id": "xvuPHNdnwZo",
+              "title": "9. Sınıf Kimya 12. Ders | Periyodik Tabloda Yer Bulma: Grup ve Periyot | MAARİF",
+              "url": "https://www.youtube.com/watch?v=xvuPHNdnwZo",
+              "thumbnail": "https://i.ytimg.com/vi/xvuPHNdnwZo/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
             {
               "id": "YE5z728gskk",
               "title": "9. Sınıf Kimya 11. Ders | Değerlik Elektronu ve Küresel Simetri | Atomdan Periyodik Tabloya | MAARİF",
@@ -3347,7 +3361,7 @@
           "id": "PLbNLh4XXuKso",
           "title": "9. Sınıf Maarif Kimya | Yeni Müfredat",
           "url": "https://www.youtube.com/playlist?list=PLbNLh4XXuKso",
-          "videoCount": 13,
+          "videoCount": 14,
           "videos": [
             {
               "id": "GPEn7YBf3Mw",
@@ -3438,6 +3452,13 @@
               "title": "9. Sınıf Kimya 12. Ders | Periyodik Tabloda Yer Bulma: Grup ve Periyot | MAARİF",
               "url": "https://www.youtube.com/watch?v=xvuPHNdnwZo",
               "thumbnail": "https://i.ytimg.com/vi/xvuPHNdnwZo/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "99ncx3vGLFI",
+              "title": "9. Sınıf Kimya 13. Ders | Periyodik Tabloda Bazı Gruplar ve Özellikleri | MAARİF",
+              "url": "https://www.youtube.com/watch?v=99ncx3vGLFI",
+              "thumbnail": "https://i.ytimg.com/vi/99ncx3vGLFI/hqdefault.jpg",
               "channel": "Ferrum"
             }
           ],
@@ -4415,6 +4436,13 @@
       ],
       "videos": [
         {
+          "id": "99ncx3vGLFI",
+          "title": "9. Sınıf Kimya 13. Ders | Periyodik Tabloda Bazı Gruplar ve Özellikleri | MAARİF",
+          "url": "https://www.youtube.com/watch?v=99ncx3vGLFI",
+          "thumbnail": "https://i.ytimg.com/vi/99ncx3vGLFI/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
           "id": "xvuPHNdnwZo",
           "title": "9. Sınıf Kimya 12. Ders | Periyodik Tabloda Yer Bulma: Grup ve Periyot | MAARİF",
           "url": "https://www.youtube.com/watch?v=xvuPHNdnwZo",
@@ -4490,16 +4518,9 @@
           "url": "https://www.youtube.com/watch?v=OSUNbEpHTUQ",
           "thumbnail": "https://i.ytimg.com/vi/OSUNbEpHTUQ/hqdefault.jpg",
           "channel": "Ferrum"
-        },
-        {
-          "id": "WmPfO5pgFfU",
-          "title": "TYT Kimya Kasım Ara Tatil Kampı | 5 Gün Tekrar + 2 Gün Deneme | 2027 Tayfa",
-          "url": "https://www.youtube.com/watch?v=WmPfO5pgFfU",
-          "thumbnail": "https://i.ytimg.com/vi/WmPfO5pgFfU/hqdefault.jpg",
-          "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-06T10:56:07.653Z"
+      "refreshedAt": "2026-12-07T12:09:03.298Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -5738,7 +5759,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-06T10:56:16.510Z"
+      "refreshedAt": "2026-12-07T12:09:13.706Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -5750,8 +5771,8 @@
         "Fizik"
       ],
       "archiveIndex": "media/my-teachers/ozcan-aykin/index.json",
-      "videoCount": 648,
-      "playlistCount": 14,
+      "videoCount": 649,
+      "playlistCount": 15,
       "archiveComplete": true,
       "playlists": [
         {
@@ -7845,6 +7866,22 @@
           "contentComplete": true
         },
         {
+          "id": "PLPE6-HUVww5A",
+          "title": "2028 TYT Fizik Kampı - Maarif Model 1. Aşama",
+          "url": "https://www.youtube.com/playlist?list=PLPE6-HUVww5A",
+          "videoCount": 1,
+          "videos": [
+            {
+              "id": "oFL9jS2XNKA",
+              "title": "2028 Maarif Model Fizik Kampı | Başlıyoruz! | 1. Aşama (9. ve 10. Sınıf) Kitap Tanıtımı",
+              "url": "https://www.youtube.com/watch?v=oFL9jS2XNKA",
+              "thumbnail": "https://i.ytimg.com/vi/oFL9jS2XNKA/hqdefault.jpg",
+              "channel": "Özcan Aykın FİZİK"
+            }
+          ],
+          "contentComplete": true
+        },
+        {
           "id": "PLhhV4F6NB0-swr6NtU1xIUp6V4XYU61xG",
           "title": "AYT Fizik 14 Deneme Çözümleri",
           "url": "https://www.youtube.com/playlist?list=PLhhV4F6NB0-swr6NtU1xIUp6V4XYU61xG",
@@ -8868,725 +8905,16 @@
             }
           ],
           "contentComplete": true
-        },
-        {
-          "id": "PLhhV4F6NB0-sbHA-xDZS_oXr4ByM4iVmZ",
-          "title": "11. Sınıf",
-          "url": "https://www.youtube.com/playlist?list=PLhhV4F6NB0-sbHA-xDZS_oXr4ByM4iVmZ",
-          "videoCount": 101,
-          "videos": [
-            {
-              "id": "dJcUXGHhr2Q",
-              "title": "Vektörler - 1 | Vektörlerin Genel Özellikleri | Pdf Destekli",
-              "url": "https://www.youtube.com/watch?v=dJcUXGHhr2Q",
-              "thumbnail": "https://i.ytimg.com/vi/dJcUXGHhr2Q/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "mnEVG_9CwPs",
-              "title": "Vektörler - 2 | Vektörlerin Bileşkesi | Pdf Destekli",
-              "url": "https://www.youtube.com/watch?v=mnEVG_9CwPs",
-              "thumbnail": "https://i.ytimg.com/vi/mnEVG_9CwPs/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "WUlRyCqoSrc",
-              "title": "Vektörler - 3 | Vektörlerin Bileşenlerine Ayrılması | Pdf Destekli",
-              "url": "https://www.youtube.com/watch?v=WUlRyCqoSrc",
-              "thumbnail": "https://i.ytimg.com/vi/WUlRyCqoSrc/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "JhIn9_HbMmE",
-              "title": "Vektörler Soru Çözümü | Pdf Destekli",
-              "url": "https://www.youtube.com/watch?v=JhIn9_HbMmE",
-              "thumbnail": "https://i.ytimg.com/vi/JhIn9_HbMmE/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "j2bLRcAby4k",
-              "title": "Bağıl Hareket | Deney + Pdf Destekli",
-              "url": "https://www.youtube.com/watch?v=j2bLRcAby4k",
-              "thumbnail": "https://i.ytimg.com/vi/j2bLRcAby4k/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "u2e9kVURBMM",
-              "title": "Bağıl Hareket - 2 | Nehirde Hareket | PDF",
-              "url": "https://www.youtube.com/watch?v=u2e9kVURBMM",
-              "thumbnail": "https://i.ytimg.com/vi/u2e9kVURBMM/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "V7anr_m1zFw",
-              "title": "Bağıl Hareket - 3 | İki Boyutta Nehirde Hareket | Simülasyon + PDF",
-              "url": "https://www.youtube.com/watch?v=V7anr_m1zFw",
-              "thumbnail": "https://i.ytimg.com/vi/V7anr_m1zFw/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "EgQkj4xgFlA",
-              "title": "Bağıl Hareket | Soru Çözümü | Seviye Soruları + PDF",
-              "url": "https://www.youtube.com/watch?v=EgQkj4xgFlA",
-              "thumbnail": "https://i.ytimg.com/vi/EgQkj4xgFlA/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "CNJ_Of5Ecsk",
-              "title": "Serbest Cisim Diyagramı | Newton Hareket Yasaları | PDF",
-              "url": "https://www.youtube.com/watch?v=CNJ_Of5Ecsk",
-              "thumbnail": "https://i.ytimg.com/vi/CNJ_Of5Ecsk/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "Zij_X42Hjn4",
-              "title": "Sürtünme Kuvvetinin Hesaplanması | Newton Hareket Yasaları | PDF",
-              "url": "https://www.youtube.com/watch?v=Zij_X42Hjn4",
-              "thumbnail": "https://i.ytimg.com/vi/Zij_X42Hjn4/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "poREuISndUQ",
-              "title": "Net Kuvvetin Etkisinde Cisimler | Newton Hareket Yasaları | PDF",
-              "url": "https://www.youtube.com/watch?v=poREuISndUQ",
-              "thumbnail": "https://i.ytimg.com/vi/poREuISndUQ/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "ZAWEnwWmLew",
-              "title": "Üst Üste Cisimler ve Makaralı Sorular | Newton Hareket Yasaları | PDF",
-              "url": "https://www.youtube.com/watch?v=ZAWEnwWmLew",
-              "thumbnail": "https://i.ytimg.com/vi/ZAWEnwWmLew/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "6hqc-pmt6Ao",
-              "title": "Eğik Düzlemde İvmeli Hareket | Newton Hareket Yasaları | PDF",
-              "url": "https://www.youtube.com/watch?v=6hqc-pmt6Ao",
-              "thumbnail": "https://i.ytimg.com/vi/6hqc-pmt6Ao/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "YxVn8h6cbJ8",
-              "title": "Eylemsizlik ve Asansör soruları | Newton Hareket Yasaları | PDF",
-              "url": "https://www.youtube.com/watch?v=YxVn8h6cbJ8",
-              "thumbnail": "https://i.ytimg.com/vi/YxVn8h6cbJ8/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "EJ4_NP9MAVc",
-              "title": "Soru Çözümü - 1 | Newton'ın Hareket Yasaları | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=EJ4_NP9MAVc",
-              "thumbnail": "https://i.ytimg.com/vi/EJ4_NP9MAVc/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "z0KiF6ZYzM4",
-              "title": "N, G'den Büyük Olabilir Mi? | Soru Çözümü - 2 | Newton'ın Hareket Yasaları | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=z0KiF6ZYzM4",
-              "thumbnail": "https://i.ytimg.com/vi/z0KiF6ZYzM4/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "ev5ymZlNZf8",
-              "title": "Hızlanan Makarada Net Kuvvet 0 Olmaz... Mı? | Soru Çözümü-3 | Newton'ın Hareket Yasaları | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=ev5ymZlNZf8",
-              "thumbnail": "https://i.ytimg.com/vi/ev5ymZlNZf8/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "a4HZKNjRArw",
-              "title": "Eylemsizlik Kuvveti Neden Yoktur? | Soru Çözümü - 4 | Newton'ın Hareket Yasaları | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=a4HZKNjRArw",
-              "thumbnail": "https://i.ytimg.com/vi/a4HZKNjRArw/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "A9ILXjZpFR8",
-              "title": "Hareket Denklemleri ve Grafiklerin Çizimi | Bir Boyutta Sabit İvmeli Hareket | PDF",
-              "url": "https://www.youtube.com/watch?v=A9ILXjZpFR8",
-              "thumbnail": "https://i.ytimg.com/vi/A9ILXjZpFR8/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "1JK69L2T8N4",
-              "title": "Grafik Yorumlama | Bir Boyutta Sabit İvmeli Hareket | PDF",
-              "url": "https://www.youtube.com/watch?v=1JK69L2T8N4",
-              "thumbnail": "https://i.ytimg.com/vi/1JK69L2T8N4/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "Nhu1G5Uj1sc",
-              "title": "Anlayarak Çöz! - 1. Bölüm | Sabit İvmeli Hareket | PDF",
-              "url": "https://www.youtube.com/watch?v=Nhu1G5Uj1sc",
-              "thumbnail": "https://i.ytimg.com/vi/Nhu1G5Uj1sc/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "eCZOyRCPY9Q",
-              "title": "Anlayarak Çöz! - 2. Bölüm | Sabit İvmeli Hareket | PDF",
-              "url": "https://www.youtube.com/watch?v=eCZOyRCPY9Q",
-              "thumbnail": "https://i.ytimg.com/vi/eCZOyRCPY9Q/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "tIC7AmIo9VU",
-              "title": "Serbest Düşme | Atışlar | Deney + PDF",
-              "url": "https://www.youtube.com/watch?v=tIC7AmIo9VU",
-              "thumbnail": "https://i.ytimg.com/vi/tIC7AmIo9VU/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "ABXezb5pevg",
-              "title": "Limit Hız | Atışlar | PDF",
-              "url": "https://www.youtube.com/watch?v=ABXezb5pevg",
-              "thumbnail": "https://i.ytimg.com/vi/ABXezb5pevg/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "5U6mxWauD2I",
-              "title": "Yukarıdan Aşağıya Atış Hareketi | Atışlar | PDF",
-              "url": "https://www.youtube.com/watch?v=5U6mxWauD2I",
-              "thumbnail": "https://i.ytimg.com/vi/5U6mxWauD2I/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "JkBCpz-i9Ps",
-              "title": "Aşağıdan Yukarıya Atış Hareketi | Atışlar | PDF",
-              "url": "https://www.youtube.com/watch?v=JkBCpz-i9Ps",
-              "thumbnail": "https://i.ytimg.com/vi/JkBCpz-i9Ps/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "OKrBhfNPPXQ",
-              "title": "Soru Çözümü - 1 | Bir Boyutta Atış Hareketi | Atışlar | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=OKrBhfNPPXQ",
-              "thumbnail": "https://i.ytimg.com/vi/OKrBhfNPPXQ/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "wxDL-5eKaqk",
-              "title": "Yavaşlayarak Limit Hıza Ulaşılır Mı? | Soru Çözümü - 2 | Bir Boyutta Atış Hareketi | Atışlar | PDF",
-              "url": "https://www.youtube.com/watch?v=wxDL-5eKaqk",
-              "thumbnail": "https://i.ytimg.com/vi/wxDL-5eKaqk/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "xA2uD12rSlI",
-              "title": "Yatay Atış | Atışlar | Simülasyon + PDF",
-              "url": "https://www.youtube.com/watch?v=xA2uD12rSlI",
-              "thumbnail": "https://i.ytimg.com/vi/xA2uD12rSlI/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "PPP_fJtD1cM",
-              "title": "Eğik Atış - 1 | Atışlar | Simülasyon + PDF",
-              "url": "https://www.youtube.com/watch?v=PPP_fJtD1cM",
-              "thumbnail": "https://i.ytimg.com/vi/PPP_fJtD1cM/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "YVNvyTq2t9Q",
-              "title": "Eğik Atış-2 \"Özel Durumlar\" | Atışlar | Deney + Simülasyon + PDF",
-              "url": "https://www.youtube.com/watch?v=YVNvyTq2t9Q",
-              "thumbnail": "https://i.ytimg.com/vi/YVNvyTq2t9Q/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "yhvHgJM3WX4",
-              "title": "İki Boyutta Atış Soru Çözümü | Atışlar | PDF",
-              "url": "https://www.youtube.com/watch?v=yhvHgJM3WX4",
-              "thumbnail": "https://i.ytimg.com/vi/yhvHgJM3WX4/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "JBXi3CIA6YQ",
-              "title": "Soru Çözümü - 2 | İki Boyutta Atış Hareketi | Simülasyon | Atışlar | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=JBXi3CIA6YQ",
-              "thumbnail": "https://i.ytimg.com/vi/JBXi3CIA6YQ/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "NwT9MO2XypI",
-              "title": "Soru Çözümü - 3 | İki Boyutta Atış Hareketi | Deney | Atışlar | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=NwT9MO2XypI",
-              "thumbnail": "https://i.ytimg.com/vi/NwT9MO2XypI/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "wPULAe13biI",
-              "title": "İş ve Enerji | Harekete Dik Kuvvet Neden İş Yapmaz? | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=wPULAe13biI",
-              "thumbnail": "https://i.ytimg.com/vi/wPULAe13biI/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "4_ZRtPJr8nQ",
-              "title": "İş ve Enerji - 2 | Hooke Yasası ve Yay Potansiyel Enerjisi | AYT | Simülasyon + PDF",
-              "url": "https://www.youtube.com/watch?v=4_ZRtPJr8nQ",
-              "thumbnail": "https://i.ytimg.com/vi/4_ZRtPJr8nQ/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "bHqH1l0tero",
-              "title": "İş ve Enerji - 3 | Kinetik Enerji ve Yer Çekimi Potansiyel Enerjisi | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=bHqH1l0tero",
-              "thumbnail": "https://i.ytimg.com/vi/bHqH1l0tero/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "PrX9jkX2VMA",
-              "title": "Mekanik Enerjinin Korunumu | Korunumlu Kuvvetin Yaptığı İş | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=PrX9jkX2VMA",
-              "thumbnail": "https://i.ytimg.com/vi/PrX9jkX2VMA/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "SFSLS2XO18w",
-              "title": "Sürtünme Kuvvetinin Yaptığı İş | Korunumsuz Kuvvetin Yaptığı İş | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=SFSLS2XO18w",
-              "thumbnail": "https://i.ytimg.com/vi/SFSLS2XO18w/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "44SVyi1wWqQ",
-              "title": "Ağırlık Kuvveti Mekanik Enerjiyi Neden Değiştiremez? | Soru Çözümü - 1| İş ve Enerji | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=44SVyi1wWqQ",
-              "thumbnail": "https://i.ytimg.com/vi/44SVyi1wWqQ/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "67hFLehj3lM",
-              "title": "Sürtünme Kuvveti Pozitif İş Yapabilir Mi? | Soru Çözümü - 2 | Enerji ve Hareket | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=67hFLehj3lM",
-              "thumbnail": "https://i.ytimg.com/vi/67hFLehj3lM/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "VcuK2kQNtwU",
-              "title": "Soru Çözümü - 3 | Enerji ve Hareket | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=VcuK2kQNtwU",
-              "thumbnail": "https://i.ytimg.com/vi/VcuK2kQNtwU/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "mQlOgHXKkfA",
-              "title": "Soru Çözümü - 4 | Enerji ve Hareket | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=mQlOgHXKkfA",
-              "thumbnail": "https://i.ytimg.com/vi/mQlOgHXKkfA/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "EhNyNFuLYSs",
-              "title": "İtme ve Çizgisel Momentum | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=EhNyNFuLYSs",
-              "thumbnail": "https://i.ytimg.com/vi/EhNyNFuLYSs/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "Ry0irloqWCA",
-              "title": "Grafikler ve Çizgisel Momentumun Korunumu | Momentum Neden Korunur? | Deney + PDF",
-              "url": "https://www.youtube.com/watch?v=Ry0irloqWCA",
-              "thumbnail": "https://i.ytimg.com/vi/Ry0irloqWCA/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "VWeFYCngm-c",
-              "title": "Bir Boyutta Esnek Çarpışma | Esnek Olmayan Ne Demek? | Simülasyon + PDF",
-              "url": "https://www.youtube.com/watch?v=VWeFYCngm-c",
-              "thumbnail": "https://i.ytimg.com/vi/VWeFYCngm-c/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "r0GkNMPwfnQ",
-              "title": "İki Boyutta Esnek Çarpışma | Özel Durumun İspatı | PDF",
-              "url": "https://www.youtube.com/watch?v=r0GkNMPwfnQ",
-              "thumbnail": "https://i.ytimg.com/vi/r0GkNMPwfnQ/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "Nvi3HrJ39qI",
-              "title": "Bir Boyutta Esnek Olmayan Çarpışma | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=Nvi3HrJ39qI",
-              "thumbnail": "https://i.ytimg.com/vi/Nvi3HrJ39qI/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "76IegLjeTh0",
-              "title": "İki Boyutta Esnek Olmayan Çarpışma | Çarpışma-Patlama-Fırlatma Soruları | PDF",
-              "url": "https://www.youtube.com/watch?v=76IegLjeTh0",
-              "thumbnail": "https://i.ytimg.com/vi/76IegLjeTh0/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "g4FqZ3zQbho",
-              "title": "Momentumun Korunumu | Çarpışma-Patlama-Fırlatma Soruları - 2 | Simülasyon + PDF",
-              "url": "https://www.youtube.com/watch?v=g4FqZ3zQbho",
-              "thumbnail": "https://i.ytimg.com/vi/g4FqZ3zQbho/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "sDBYBZoSz0I",
-              "title": "Sorularla Tekrar | İtme ve Momentum | PDF",
-              "url": "https://www.youtube.com/watch?v=sDBYBZoSz0I",
-              "thumbnail": "https://i.ytimg.com/vi/sDBYBZoSz0I/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "ylqco0wl4xo",
-              "title": "Sorularla Tekrar - 2 | İtme ve Momentum | PDF",
-              "url": "https://www.youtube.com/watch?v=ylqco0wl4xo",
-              "thumbnail": "https://i.ytimg.com/vi/ylqco0wl4xo/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "XfeILys1usY",
-              "title": "Tork | Animasyon + PDF | AYT",
-              "url": "https://www.youtube.com/watch?v=XfeILys1usY",
-              "thumbnail": "https://i.ytimg.com/vi/XfeILys1usY/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "ojyHxdwVDqI",
-              "title": "Tork Soru Çözümü | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=ojyHxdwVDqI",
-              "thumbnail": "https://i.ytimg.com/vi/ojyHxdwVDqI/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "8Rr3kdgz-sk",
-              "title": "Denge - 1 | Paralel Kuvvetlerin Dengesi | Deney + PDF",
-              "url": "https://www.youtube.com/watch?v=8Rr3kdgz-sk",
-              "thumbnail": "https://i.ytimg.com/vi/8Rr3kdgz-sk/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "O4sn_3crjN8",
-              "title": "Paralel Kuvvetlerin Dengesi Soru Çözümü | Çubuk Soruları | PDF",
-              "url": "https://www.youtube.com/watch?v=O4sn_3crjN8",
-              "thumbnail": "https://i.ytimg.com/vi/O4sn_3crjN8/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "466hfTWY82U",
-              "title": "Denge - 2 | Kesişen Kuvvetlerin Dengesi + Lami Teoreminin İspatı | PDF",
-              "url": "https://www.youtube.com/watch?v=466hfTWY82U",
-              "thumbnail": "https://i.ytimg.com/vi/466hfTWY82U/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "uuvbnD5JZ18",
-              "title": "Hacıyatmaz Neden Yatmaz? | Ağırlık Merkezi - 1 | Deney + PDF",
-              "url": "https://www.youtube.com/watch?v=uuvbnD5JZ18",
-              "thumbnail": "https://i.ytimg.com/vi/uuvbnD5JZ18/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "WBXlL71D-O4",
-              "title": "Ağırlık Merkezi - 2 | Parça Ekleme - Çıkarma | PDF",
-              "url": "https://www.youtube.com/watch?v=WBXlL71D-O4",
-              "thumbnail": "https://i.ytimg.com/vi/WBXlL71D-O4/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "LCM_qrLgQkU",
-              "title": "Ağırlık Merkezi Soru Çözümü | PDF",
-              "url": "https://www.youtube.com/watch?v=LCM_qrLgQkU",
-              "thumbnail": "https://i.ytimg.com/vi/LCM_qrLgQkU/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "luqivY6nWT8",
-              "title": "Kuvvet Kazancı ve Verim | Basit Makineler | PDF",
-              "url": "https://www.youtube.com/watch?v=luqivY6nWT8",
-              "thumbnail": "https://i.ytimg.com/vi/luqivY6nWT8/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "YVVFs3E_zQE",
-              "title": "Kaldıraçlar | Basit Makineler | Deney | PDF",
-              "url": "https://www.youtube.com/watch?v=YVVFs3E_zQE",
-              "thumbnail": "https://i.ytimg.com/vi/YVVFs3E_zQE/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "BGocSxp1L04",
-              "title": "Sabit ve Hareketli Makaralar | Yükselme Miktarı Nelere Bağlıdır? | Deney | Basit Makineler | PDF",
-              "url": "https://www.youtube.com/watch?v=BGocSxp1L04",
-              "thumbnail": "https://i.ytimg.com/vi/BGocSxp1L04/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "pb_eWNB7cwI",
-              "title": "Palangalar | Deney | Basit Makineler | PDF",
-              "url": "https://www.youtube.com/watch?v=pb_eWNB7cwI",
-              "thumbnail": "https://i.ytimg.com/vi/pb_eWNB7cwI/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "JIJnasypoH0",
-              "title": "Eğik Düzlem ve Çıkrık | Deney | Basit Makineler | PDF",
-              "url": "https://www.youtube.com/watch?v=JIJnasypoH0",
-              "thumbnail": "https://i.ytimg.com/vi/JIJnasypoH0/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "hZu2gNiUx54",
-              "title": "Dişli Çarklar ve Kasnaklar | Vites Nasıl Çalışır? | Deney | PDF",
-              "url": "https://www.youtube.com/watch?v=hZu2gNiUx54",
-              "thumbnail": "https://i.ytimg.com/vi/hZu2gNiUx54/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "n3PrNDEU03w",
-              "title": "Dönerek İlerleyen Kasnaklar ve Vida | Deney | Basit Makineler | PDF",
-              "url": "https://www.youtube.com/watch?v=n3PrNDEU03w",
-              "thumbnail": "https://i.ytimg.com/vi/n3PrNDEU03w/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "e4kdJ0aOdGg",
-              "title": "Soru Çözümü | Basit Makineler | PDF",
-              "url": "https://www.youtube.com/watch?v=e4kdJ0aOdGg",
-              "thumbnail": "https://i.ytimg.com/vi/e4kdJ0aOdGg/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "Dj-X76g2gcE",
-              "title": "Elektriksel Kuvvet (Coulomb Kuvveti) | Deney | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=Dj-X76g2gcE",
-              "thumbnail": "https://i.ytimg.com/vi/Dj-X76g2gcE/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "00KhaA82Yg8",
-              "title": "Elektrik Alan - 1 | Simülasyon | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=00KhaA82Yg8",
-              "thumbnail": "https://i.ytimg.com/vi/00KhaA82Yg8/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "3XNoxpxJfa0",
-              "title": "Elektrik Alan - 2 | Çizgiler Neden Birbirini Kesmez? | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=3XNoxpxJfa0",
-              "thumbnail": "https://i.ytimg.com/vi/3XNoxpxJfa0/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "2tyLnooOocQ",
-              "title": "Soru Çözümü | Elektriksel Kuvvet - Alan | Orta - Zor Seviye | PDF",
-              "url": "https://www.youtube.com/watch?v=2tyLnooOocQ",
-              "thumbnail": "https://i.ytimg.com/vi/2tyLnooOocQ/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "VjtfwAUkKSM",
-              "title": "Elektriksel Potansiyel Enerji | Elektriksel Kuvvetlere Karşı Yapılan İş | PDF",
-              "url": "https://www.youtube.com/watch?v=VjtfwAUkKSM",
-              "thumbnail": "https://i.ytimg.com/vi/VjtfwAUkKSM/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "lpawTn-INXM",
-              "title": "Elektriksel Potansiyel | Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=lpawTn-INXM",
-              "thumbnail": "https://i.ytimg.com/vi/lpawTn-INXM/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "5dUJpA6e5hw",
-              "title": "Elektriksel Potansiyel Fark ve İş | Yükler Neden Hareket Eder? | Deney | PDF",
-              "url": "https://www.youtube.com/watch?v=5dUJpA6e5hw",
-              "thumbnail": "https://i.ytimg.com/vi/5dUJpA6e5hw/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "Kj2FCkP39OI",
-              "title": "Soru Çözümü | Elektriksel Potansiyel ve İş | Orta - Zor Seviye | PDF",
-              "url": "https://www.youtube.com/watch?v=Kj2FCkP39OI",
-              "thumbnail": "https://i.ytimg.com/vi/Kj2FCkP39OI/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "zl14cSDceAk",
-              "title": "Düzgün Elektrik Alan - 1 | Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=zl14cSDceAk",
-              "thumbnail": "https://i.ytimg.com/vi/zl14cSDceAk/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "st6zX4w73Rs",
-              "title": "Yüklü Parçacıkların Düzgün Elektrik Alandaki Hareketi | Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=st6zX4w73Rs",
-              "thumbnail": "https://i.ytimg.com/vi/st6zX4w73Rs/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "lgxdhprvqy0",
-              "title": "Sığa Kavramı ve Sığaçlar | Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=lgxdhprvqy0",
-              "thumbnail": "https://i.ytimg.com/vi/lgxdhprvqy0/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "fVhKaRaj-n8",
-              "title": "Soru Çözümü | Sığaçlar | Orta - Zor Seviye | PDF",
-              "url": "https://www.youtube.com/watch?v=fVhKaRaj-n8",
-              "thumbnail": "https://i.ytimg.com/vi/fVhKaRaj-n8/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "cVNRnMDSLZw",
-              "title": "Üzerinden Akım Geçen Düz Telin Manyetik Alanı | Deney | PDF",
-              "url": "https://www.youtube.com/watch?v=cVNRnMDSLZw",
-              "thumbnail": "https://i.ytimg.com/vi/cVNRnMDSLZw/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "t0w38DRDl5M",
-              "title": "Akım Geçen Halkanın Manyetik Alanı | Deney | PDF",
-              "url": "https://www.youtube.com/watch?v=t0w38DRDl5M",
-              "thumbnail": "https://i.ytimg.com/vi/t0w38DRDl5M/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "N_1HcV9f4kI",
-              "title": "Akım Makarasının (Bobin) Manyetik Alanı | Deney | PDF",
-              "url": "https://www.youtube.com/watch?v=N_1HcV9f4kI",
-              "thumbnail": "https://i.ytimg.com/vi/N_1HcV9f4kI/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "jjciQ8di_qs",
-              "title": "Akım Geçen Tele Etki Eden Manyetik Kuvvet | Deney | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=jjciQ8di_qs",
-              "thumbnail": "https://i.ytimg.com/vi/jjciQ8di_qs/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "xCuhaSpfQJw",
-              "title": "Basit Elektrik Motoru | Akım Geçen Dikdörtgen Çerçevede Tork | Deney + Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=xCuhaSpfQJw",
-              "thumbnail": "https://i.ytimg.com/vi/xCuhaSpfQJw/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "uFHS9DBSwkM",
-              "title": "Yüklü Parçacıkların Manyetik Alandaki Hareketi | Deney | PDF",
-              "url": "https://www.youtube.com/watch?v=uFHS9DBSwkM",
-              "thumbnail": "https://i.ytimg.com/vi/uFHS9DBSwkM/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "XWpIvpHiC0I",
-              "title": "Manyetik Alan ve Manyetik Kuvvet Soru Çözümü | Orta - Zor Seviye | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=XWpIvpHiC0I",
-              "thumbnail": "https://i.ytimg.com/vi/XWpIvpHiC0I/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "HBqr5LTb3zI",
-              "title": "Hareket Eden Telde Oluşan İndüksiyon EMK | Deney | PDF",
-              "url": "https://www.youtube.com/watch?v=HBqr5LTb3zI",
-              "thumbnail": "https://i.ytimg.com/vi/HBqr5LTb3zI/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "4vBZRVlhUk4",
-              "title": "Manyetik Akı | İndüksiyon Akımı | PDF",
-              "url": "https://www.youtube.com/watch?v=4vBZRVlhUk4",
-              "thumbnail": "https://i.ytimg.com/vi/4vBZRVlhUk4/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "-zTSo73gnw4",
-              "title": "Faraday ve Lenz Yasaları | İndüksiyon Akımı | Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=-zTSo73gnw4",
-              "thumbnail": "https://i.ytimg.com/vi/-zTSo73gnw4/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "_NjV01v0V28",
-              "title": "Öz İndüksiyon Akımı | PDF",
-              "url": "https://www.youtube.com/watch?v=_NjV01v0V28",
-              "thumbnail": "https://i.ytimg.com/vi/_NjV01v0V28/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "a__iTVHMbg8",
-              "title": "Lorentz Kuvveti - Deneyle Günlük Hayat Örnekleri - Girdap Akımları | Deney | PDF",
-              "url": "https://www.youtube.com/watch?v=a__iTVHMbg8",
-              "thumbnail": "https://i.ytimg.com/vi/a__iTVHMbg8/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "3RRCsDtQ3co",
-              "title": "İndüksiyon Akımı Soru Çözümü - 1 | PDF",
-              "url": "https://www.youtube.com/watch?v=3RRCsDtQ3co",
-              "thumbnail": "https://i.ytimg.com/vi/3RRCsDtQ3co/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "sgLKJoOSNHM",
-              "title": "İndüksiyon Akımı Soru Çözümü - 2 | PDF",
-              "url": "https://www.youtube.com/watch?v=sgLKJoOSNHM",
-              "thumbnail": "https://i.ytimg.com/vi/sgLKJoOSNHM/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "-3n9W03delo",
-              "title": "Alternatif Akım Nasıl Oluşur? | Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=-3n9W03delo",
-              "thumbnail": "https://i.ytimg.com/vi/-3n9W03delo/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "3h-q5WIWVJY",
-              "title": "Alternatif Akım - Doğru Akım Kıyaslaması, Etkin Değer | Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=3h-q5WIWVJY",
-              "thumbnail": "https://i.ytimg.com/vi/3h-q5WIWVJY/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "T8vColrO0Hs",
-              "title": "Alternatif Akım Devrelerinde Direncin ve Bobinin Davranışı | Deney | PDF",
-              "url": "https://www.youtube.com/watch?v=T8vColrO0Hs",
-              "thumbnail": "https://i.ytimg.com/vi/T8vColrO0Hs/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "5mwI7MF8k4k",
-              "title": "Alternatif Akım Devrelerinde Sığacın Davranışı | Deney | PDF",
-              "url": "https://www.youtube.com/watch?v=5mwI7MF8k4k",
-              "thumbnail": "https://i.ytimg.com/vi/5mwI7MF8k4k/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "gAUFN4jEHNQ",
-              "title": "Empedans ve Rezonans Kavramları | Alternatif Akım | PDF",
-              "url": "https://www.youtube.com/watch?v=gAUFN4jEHNQ",
-              "thumbnail": "https://i.ytimg.com/vi/gAUFN4jEHNQ/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "r5h-9D-ehkg",
-              "title": "Transformatörler Nasıl Çalışır? | Deney | PDF",
-              "url": "https://www.youtube.com/watch?v=r5h-9D-ehkg",
-              "thumbnail": "https://i.ytimg.com/vi/r5h-9D-ehkg/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "Ip6905c8nA0",
-              "title": "Soru Çözümü | Alternatif Akım - Transformatör | PDF",
-              "url": "https://www.youtube.com/watch?v=Ip6905c8nA0",
-              "thumbnail": "https://i.ytimg.com/vi/Ip6905c8nA0/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            }
-          ],
-          "contentComplete": true
         }
       ],
       "videos": [
+        {
+          "id": "oFL9jS2XNKA",
+          "title": "2028 Maarif Model Fizik Kampı | Başlıyoruz! | 1. Aşama (9. ve 10. Sınıf) Kitap Tanıtımı",
+          "url": "https://www.youtube.com/watch?v=oFL9jS2XNKA",
+          "thumbnail": "https://i.ytimg.com/vi/oFL9jS2XNKA/hqdefault.jpg",
+          "channel": "Özcan Aykın"
+        },
         {
           "id": "FQ1lkZ9JQnI",
           "title": "2027 | Başlıyoruz! | ÖSYM Ne İstiyor, Biz Ne Yapacağız?",
@@ -9663,16 +8991,9 @@
           "url": "https://www.youtube.com/watch?v=bHRJluwm8_Y",
           "thumbnail": "https://i.ytimg.com/vi/bHRJluwm8_Y/hqdefault.jpg",
           "channel": "Özcan Aykın"
-        },
-        {
-          "id": "dnKO_MChZ9A",
-          "title": "Deneme - 25 | TYT Fizik 30 Deneme | 2026",
-          "url": "https://www.youtube.com/watch?v=dnKO_MChZ9A",
-          "thumbnail": "https://i.ytimg.com/vi/dnKO_MChZ9A/hqdefault.jpg",
-          "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-06T10:56:26.786Z"
+      "refreshedAt": "2026-12-07T12:09:26.505Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -10541,7 +9862,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-06T10:56:34.471Z"
+      "refreshedAt": "2026-12-07T12:09:35.849Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -11370,7 +10691,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-06T10:56:36.838Z"
+      "refreshedAt": "2026-12-07T12:09:38.162Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -11383,7 +10704,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2337,
+      "videoCount": 2340,
       "playlistCount": 77,
       "archiveComplete": true,
       "playlists": [
@@ -11470,7 +10791,7 @@
           "id": "PLP-Ft3R0zOwc",
           "title": "MEŞAKKAT DİL BİLGİSİ SORU ÇÖZÜMÜ",
           "url": "https://www.youtube.com/playlist?list=PLP-Ft3R0zOwc",
-          "videoCount": 6,
+          "videoCount": 7,
           "videos": [
             {
               "id": "SZ2dL9hRu8I",
@@ -11512,6 +10833,13 @@
               "title": "SIFAT (ÖN AD) SORU ÇÖZÜMÜ | Meşakkat Dil Bilgisi",
               "url": "https://www.youtube.com/watch?v=wwCXgOFToDQ",
               "thumbnail": "https://i.ytimg.com/vi/wwCXgOFToDQ/hqdefault.jpg",
+              "channel": "Deniz Hoca"
+            },
+            {
+              "id": "OVcrXYuWYEU",
+              "title": "ZAMİR (ADIL) SORU ÇÖZÜMÜ | Meşakkat Dil Bilgisi",
+              "url": "https://www.youtube.com/watch?v=OVcrXYuWYEU",
+              "thumbnail": "https://i.ytimg.com/vi/OVcrXYuWYEU/hqdefault.jpg",
               "channel": "Deniz Hoca"
             }
           ],
@@ -12204,6 +11532,20 @@
       ],
       "videos": [
         {
+          "id": "3m5BzMp250I",
+          "title": "Dil Bilgisi Nasıl Çalışılır? 10 Günde 7'de 7 Net Programı | TYT–KPSS",
+          "url": "https://www.youtube.com/watch?v=3m5BzMp250I",
+          "thumbnail": "https://i.ytimg.com/vi/3m5BzMp250I/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
+          "id": "OVcrXYuWYEU",
+          "title": "ZAMİR (ADIL) SORU ÇÖZÜMÜ | Meşakkat Dil Bilgisi",
+          "url": "https://www.youtube.com/watch?v=OVcrXYuWYEU",
+          "thumbnail": "https://i.ytimg.com/vi/OVcrXYuWYEU/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
           "id": "DWQ7eQwC0-Y",
           "title": "FİİLDE ÇATI / 11.Sınıf Edebiyat 2.TEMA: Kültür Yolculuğu 2027",
           "url": "https://www.youtube.com/watch?v=DWQ7eQwC0-Y",
@@ -12272,23 +11614,9 @@
           "url": "https://www.youtube.com/watch?v=PQGqGTNsO_4",
           "thumbnail": "https://i.ytimg.com/vi/PQGqGTNsO_4/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "oYqrGxrQQlo",
-          "title": "SÖZCÜKTE YAPI SORU ÇÖZÜMÜ 🔥 61 SORU | Meşakkat Dil Bilgisi",
-          "url": "https://www.youtube.com/watch?v=oYqrGxrQQlo",
-          "thumbnail": "https://i.ytimg.com/vi/oYqrGxrQQlo/hqdefault.jpg",
-          "channel": "Deniz Hoca"
-        },
-        {
-          "id": "ggO2gwIjVcA",
-          "title": "Çok Değil, Verimli Çalış!",
-          "url": "https://www.youtube.com/watch?v=ggO2gwIjVcA",
-          "thumbnail": "https://i.ytimg.com/vi/ggO2gwIjVcA/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-06T10:57:11.407Z"
+      "refreshedAt": "2026-12-07T12:10:16.953Z"
     }
   }
 }
