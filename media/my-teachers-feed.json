@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-08T13:47:26.571Z",
+  "generatedAt": "2026-12-09T15:35:02.603Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -17,9 +17,25 @@
       ],
       "archiveIndex": "media/my-teachers/eyup-b/index.json",
       "videoCount": 4926,
-      "playlistCount": 72,
+      "playlistCount": 73,
       "archiveComplete": true,
       "playlists": [
+        {
+          "id": "PLR1O59gyO3WY",
+          "title": "Eyüp b tyt ayt geometri deneme çözümleri",
+          "url": "https://www.youtube.com/playlist?list=PLR1O59gyO3WY",
+          "videoCount": 1,
+          "videos": [
+            {
+              "id": "LvLCM4jkt68",
+              "title": "17.deneme çözümleri eyüp b ayt mini deneme çözümleri",
+              "url": "https://www.youtube.com/watch?v=LvLCM4jkt68",
+              "thumbnail": "https://i.ytimg.com/vi/LvLCM4jkt68/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            }
+          ],
+          "contentComplete": true
+        },
         {
           "id": "PLZDXSL5upUuU",
           "title": "Ayt mini deneme",
@@ -1454,512 +1470,6 @@
             }
           ],
           "contentComplete": true
-        },
-        {
-          "id": "PLto0Y-Oz3y1rHk-lS55PnDuorYyUvIO0E",
-          "title": "Eyüp B. Geometri Öğreniyorum Üçgenler Fasikülü",
-          "url": "https://www.youtube.com/playlist?list=PLto0Y-Oz3y1rHk-lS55PnDuorYyUvIO0E",
-          "videoCount": 71,
-          "videos": [
-            {
-              "id": "H9D6utkejZM",
-              "title": "Doğruda Açı Eyüp B. ÜÇGENLER Öğreniyorum Fasikülü",
-              "url": "https://www.youtube.com/watch?v=H9D6utkejZM",
-              "thumbnail": "https://i.ytimg.com/vi/H9D6utkejZM/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "Qbyf9QTBLqs",
-              "title": "Eyüp B. Geometri Öğreniyorum Üçgenler Kitabı Çıktı | Detaylı Bilgilendirme",
-              "url": "https://www.youtube.com/watch?v=Qbyf9QTBLqs",
-              "thumbnail": "https://i.ytimg.com/vi/Qbyf9QTBLqs/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "5Zl4eedtUdU",
-              "title": "Doğruda Açı Paralel ve Kesişen Doğrular",
-              "url": "https://www.youtube.com/watch?v=5Zl4eedtUdU",
-              "thumbnail": "https://i.ytimg.com/vi/5Zl4eedtUdU/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "ogq8mfF1QUA",
-              "title": "Doğruda Açı Paralel Doğru Çizme",
-              "url": "https://www.youtube.com/watch?v=ogq8mfF1QUA",
-              "thumbnail": "https://i.ytimg.com/vi/ogq8mfF1QUA/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "dVvIRl3etEg",
-              "title": "Test-1 Doğruda Açı Öğreniyorum",
-              "url": "https://www.youtube.com/watch?v=dVvIRl3etEg",
-              "thumbnail": "https://i.ytimg.com/vi/dVvIRl3etEg/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "0th5s0eaRTk",
-              "title": "Test 2 Doğruda Açı Öğreniyorum",
-              "url": "https://www.youtube.com/watch?v=0th5s0eaRTk",
-              "thumbnail": "https://i.ytimg.com/vi/0th5s0eaRTk/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "NIwSeqPHae4",
-              "title": "Test 3 Doğruda Açı Öğreniyorum",
-              "url": "https://www.youtube.com/watch?v=NIwSeqPHae4",
-              "thumbnail": "https://i.ytimg.com/vi/NIwSeqPHae4/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "cR07rCVDnxE",
-              "title": "Test 4 Doğruda Açı Çıkmış Sorular Tarzında Sorular",
-              "url": "https://www.youtube.com/watch?v=cR07rCVDnxE",
-              "thumbnail": "https://i.ytimg.com/vi/cR07rCVDnxE/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "rpJvWVgyxfA",
-              "title": "Test 5 Doğruda Açı Çıkabilecek Tarzda Sorular",
-              "url": "https://www.youtube.com/watch?v=rpJvWVgyxfA",
-              "thumbnail": "https://i.ytimg.com/vi/rpJvWVgyxfA/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "0upOedkQQcU",
-              "title": "Üçgende Açı İç Açılar ve Dış Açılar Toplamı",
-              "url": "https://www.youtube.com/watch?v=0upOedkQQcU",
-              "thumbnail": "https://i.ytimg.com/vi/0upOedkQQcU/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "T667kE0gktc",
-              "title": "Üçgende Açı İkizkenar Üçgende Açı",
-              "url": "https://www.youtube.com/watch?v=T667kE0gktc",
-              "thumbnail": "https://i.ytimg.com/vi/T667kE0gktc/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "z-ipjkziAuU",
-              "title": "Üçgende Açı YAK",
-              "url": "https://www.youtube.com/watch?v=z-ipjkziAuU",
-              "thumbnail": "https://i.ytimg.com/vi/z-ipjkziAuU/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "Ncn5TFFG1tk",
-              "title": "Üçgende Açı Dik Üçgende Açı",
-              "url": "https://www.youtube.com/watch?v=Ncn5TFFG1tk",
-              "thumbnail": "https://i.ytimg.com/vi/Ncn5TFFG1tk/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "xa6XhubkXfw",
-              "title": "Üçgende Açı Eşkenar Üçgende Açı",
-              "url": "https://www.youtube.com/watch?v=xa6XhubkXfw",
-              "thumbnail": "https://i.ytimg.com/vi/xa6XhubkXfw/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "g_jA12UVRCQ",
-              "title": "Üçgende Açı Katlama",
-              "url": "https://www.youtube.com/watch?v=g_jA12UVRCQ",
-              "thumbnail": "https://i.ytimg.com/vi/g_jA12UVRCQ/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "gSeFH8upF2U",
-              "title": "Üçgende Açı Döndürme",
-              "url": "https://www.youtube.com/watch?v=gSeFH8upF2U",
-              "thumbnail": "https://i.ytimg.com/vi/gSeFH8upF2U/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "CZGpD1017y0",
-              "title": "Üçgende Açı Özdeş Şekillerin Önemi",
-              "url": "https://www.youtube.com/watch?v=CZGpD1017y0",
-              "thumbnail": "https://i.ytimg.com/vi/CZGpD1017y0/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "Y-PYVMqIWb8",
-              "title": "Test 1 Üçgende Açı Öğreniyorum",
-              "url": "https://www.youtube.com/watch?v=Y-PYVMqIWb8",
-              "thumbnail": "https://i.ytimg.com/vi/Y-PYVMqIWb8/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "C-AudoTcNrk",
-              "title": "Test 2 Üçgende Açı Öğreniyorum",
-              "url": "https://www.youtube.com/watch?v=C-AudoTcNrk",
-              "thumbnail": "https://i.ytimg.com/vi/C-AudoTcNrk/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "kATaqYeBXsM",
-              "title": "Test 3 Üçgende Açı Öğreniyorum",
-              "url": "https://www.youtube.com/watch?v=kATaqYeBXsM",
-              "thumbnail": "https://i.ytimg.com/vi/kATaqYeBXsM/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "eVHI0ORsGVw",
-              "title": "Test 4 Üçgende Açı Çıkmış Sorular Tarzında Sorular",
-              "url": "https://www.youtube.com/watch?v=eVHI0ORsGVw",
-              "thumbnail": "https://i.ytimg.com/vi/eVHI0ORsGVw/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "-4Ip0q9Dnc4",
-              "title": "Üçgende Açı Çıkabilecek Sorular Tarzda Sorular",
-              "url": "https://www.youtube.com/watch?v=-4Ip0q9Dnc4",
-              "thumbnail": "https://i.ytimg.com/vi/-4Ip0q9Dnc4/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "IeHkXydpozc",
-              "title": "Dik Üçgen Pisagor",
-              "url": "https://www.youtube.com/watch?v=IeHkXydpozc",
-              "thumbnail": "https://i.ytimg.com/vi/IeHkXydpozc/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "iS-yv8azKSk",
-              "title": "Dik Üçgen Kenarlarına Göre Özel Üçgenler",
-              "url": "https://www.youtube.com/watch?v=iS-yv8azKSk",
-              "thumbnail": "https://i.ytimg.com/vi/iS-yv8azKSk/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "XVvs_dS7aec",
-              "title": "Dik Üçgen Açılarına Göre Özel Üçgenler",
-              "url": "https://www.youtube.com/watch?v=XVvs_dS7aec",
-              "thumbnail": "https://i.ytimg.com/vi/XVvs_dS7aec/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "sSM7WZ6Swe8",
-              "title": "Dik Üçgen Dik Üçgene Tamamlama",
-              "url": "https://www.youtube.com/watch?v=sSM7WZ6Swe8",
-              "thumbnail": "https://i.ytimg.com/vi/sSM7WZ6Swe8/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "PIuGIPJzwAM",
-              "title": "Dik Üçgen Öklit Bağıntıları",
-              "url": "https://www.youtube.com/watch?v=PIuGIPJzwAM",
-              "thumbnail": "https://i.ytimg.com/vi/PIuGIPJzwAM/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "3phSol-hvjo",
-              "title": "Dİk Üçgen Eş Şekil ve Dönen Şekillerde Dik Üçgen Yorumu",
-              "url": "https://www.youtube.com/watch?v=3phSol-hvjo",
-              "thumbnail": "https://i.ytimg.com/vi/3phSol-hvjo/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "6vqtvkRsm9s",
-              "title": "Test 1 Dik Üçgen Öğreniyorum",
-              "url": "https://www.youtube.com/watch?v=6vqtvkRsm9s",
-              "thumbnail": "https://i.ytimg.com/vi/6vqtvkRsm9s/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "CQCFy2ilx6o",
-              "title": "Test 2 Dik Üçgen Öğreniyorum",
-              "url": "https://www.youtube.com/watch?v=CQCFy2ilx6o",
-              "thumbnail": "https://i.ytimg.com/vi/CQCFy2ilx6o/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "TkuJTjXoRLA",
-              "title": "Test 3 Dik Üçgen Öğreniyorum",
-              "url": "https://www.youtube.com/watch?v=TkuJTjXoRLA",
-              "thumbnail": "https://i.ytimg.com/vi/TkuJTjXoRLA/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "6STe1afeHPs",
-              "title": "Test 4 Dik Üçgen Çıkmış Sorular Tarzında Sorular",
-              "url": "https://www.youtube.com/watch?v=6STe1afeHPs",
-              "thumbnail": "https://i.ytimg.com/vi/6STe1afeHPs/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "5X7BFcht1Tk",
-              "title": "Test 5 Dik Üçgen Çıkabilecek Tarzda Sorular",
-              "url": "https://www.youtube.com/watch?v=5X7BFcht1Tk",
-              "thumbnail": "https://i.ytimg.com/vi/5X7BFcht1Tk/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "RCtdeaMRY80",
-              "title": "İkizkenar Üçgen",
-              "url": "https://www.youtube.com/watch?v=RCtdeaMRY80",
-              "thumbnail": "https://i.ytimg.com/vi/RCtdeaMRY80/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "jOkz1-vPNec",
-              "title": "Test 1 İkizkenar Üçgen Öğreniyorum",
-              "url": "https://www.youtube.com/watch?v=jOkz1-vPNec",
-              "thumbnail": "https://i.ytimg.com/vi/jOkz1-vPNec/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "Um2PQEbn8Jw",
-              "title": "Test 2 İkizkenar Üçgen Çıkmış Sorular Tarzında Sorular",
-              "url": "https://www.youtube.com/watch?v=Um2PQEbn8Jw",
-              "thumbnail": "https://i.ytimg.com/vi/Um2PQEbn8Jw/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "3Iagko6smqA",
-              "title": "Test3 ikizkenar çıkabilecek sorular tarzında",
-              "url": "https://www.youtube.com/watch?v=3Iagko6smqA",
-              "thumbnail": "https://i.ytimg.com/vi/3Iagko6smqA/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "fksU6Dk34X4",
-              "title": "Eşkenar Üçgen Konu Ve Test 1",
-              "url": "https://www.youtube.com/watch?v=fksU6Dk34X4",
-              "thumbnail": "https://i.ytimg.com/vi/fksU6Dk34X4/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "jmZKDU5j9PU",
-              "title": "Test 2 Eşkenar Üçgen Çıkmış Sorular Tarzında Sorular",
-              "url": "https://www.youtube.com/watch?v=jmZKDU5j9PU",
-              "thumbnail": "https://i.ytimg.com/vi/jmZKDU5j9PU/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "AYNoX3N06Oc",
-              "title": "Test 3 Eşkenar Üçgen Çıkabilecek Sorular Tarzında",
-              "url": "https://www.youtube.com/watch?v=AYNoX3N06Oc",
-              "thumbnail": "https://i.ytimg.com/vi/AYNoX3N06Oc/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "mwYlil499z4",
-              "title": "Üçgende Açıortay Kollara Dikme İndirme",
-              "url": "https://www.youtube.com/watch?v=mwYlil499z4",
-              "thumbnail": "https://i.ytimg.com/vi/mwYlil499z4/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "g24RzthZvg8",
-              "title": "Üçgende Açıortay İç Açıortay Kuralı",
-              "url": "https://www.youtube.com/watch?v=g24RzthZvg8",
-              "thumbnail": "https://i.ytimg.com/vi/g24RzthZvg8/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "syp-VYcRML4",
-              "title": "Üçgende Açıortay Dış Açıortay Kuralı",
-              "url": "https://www.youtube.com/watch?v=syp-VYcRML4",
-              "thumbnail": "https://i.ytimg.com/vi/syp-VYcRML4/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "DuSQ2aPSk4Q",
-              "title": "Test 1 Üçgende Açıortay Öğreniyorum",
-              "url": "https://www.youtube.com/watch?v=DuSQ2aPSk4Q",
-              "thumbnail": "https://i.ytimg.com/vi/DuSQ2aPSk4Q/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "8Oz7FNCjvdo",
-              "title": "Test 2 Üçgende Açıortay Öğreniyorum",
-              "url": "https://www.youtube.com/watch?v=8Oz7FNCjvdo",
-              "thumbnail": "https://i.ytimg.com/vi/8Oz7FNCjvdo/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "FzbZQA2RFTY",
-              "title": "Test 3 Üçgende Açıortay Çıkabilecek Sorular Tarzında Sorular",
-              "url": "https://www.youtube.com/watch?v=FzbZQA2RFTY",
-              "thumbnail": "https://i.ytimg.com/vi/FzbZQA2RFTY/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "NpoHoAUeNRs",
-              "title": "Üçgende Kenarortay",
-              "url": "https://www.youtube.com/watch?v=NpoHoAUeNRs",
-              "thumbnail": "https://i.ytimg.com/vi/NpoHoAUeNRs/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "bO-O6lKsxJ0",
-              "title": "Test 1 Üçgende Kenarortay Öğreniyorum",
-              "url": "https://www.youtube.com/watch?v=bO-O6lKsxJ0",
-              "thumbnail": "https://i.ytimg.com/vi/bO-O6lKsxJ0/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "HPqYs03ec_s",
-              "title": "Test 2 Üçgende Kenarortay Çıkabilecek Sorular Tarzında Sorular",
-              "url": "https://www.youtube.com/watch?v=HPqYs03ec_s",
-              "thumbnail": "https://i.ytimg.com/vi/HPqYs03ec_s/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "fcCqaD1vB1s",
-              "title": "Üçgende Benzerlik 1",
-              "url": "https://www.youtube.com/watch?v=fcCqaD1vB1s",
-              "thumbnail": "https://i.ytimg.com/vi/fcCqaD1vB1s/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "NrkRThTQXTo",
-              "title": "Üçgende Benzerlik 2",
-              "url": "https://www.youtube.com/watch?v=NrkRThTQXTo",
-              "thumbnail": "https://i.ytimg.com/vi/NrkRThTQXTo/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "1y1GbTrlCsA",
-              "title": "Üçgende Benzerlik Thales",
-              "url": "https://www.youtube.com/watch?v=1y1GbTrlCsA",
-              "thumbnail": "https://i.ytimg.com/vi/1y1GbTrlCsA/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "nmfGAKTtpGs",
-              "title": "Üçgende Benzerlik 3 Eşlik",
-              "url": "https://www.youtube.com/watch?v=nmfGAKTtpGs",
-              "thumbnail": "https://i.ytimg.com/vi/nmfGAKTtpGs/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "MM9tDyUnQ5w",
-              "title": "Test 1 Üçgende Benzerlik Öğreniyorum",
-              "url": "https://www.youtube.com/watch?v=MM9tDyUnQ5w",
-              "thumbnail": "https://i.ytimg.com/vi/MM9tDyUnQ5w/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "pVwY1zdvjSY",
-              "title": "Test 2 Üçgende Benzerlik Öğreniyorum",
-              "url": "https://www.youtube.com/watch?v=pVwY1zdvjSY",
-              "thumbnail": "https://i.ytimg.com/vi/pVwY1zdvjSY/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "p3UNmQyMTZ4",
-              "title": "Test 3 Üçgende Benzerlik Çıkmış Sorular Tarzında Sorular",
-              "url": "https://www.youtube.com/watch?v=p3UNmQyMTZ4",
-              "thumbnail": "https://i.ytimg.com/vi/p3UNmQyMTZ4/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "ikOWO67E8cc",
-              "title": "Test-4 Üçgende benzerlik çıkabilecek tarzda sorular",
-              "url": "https://www.youtube.com/watch?v=ikOWO67E8cc",
-              "thumbnail": "https://i.ytimg.com/vi/ikOWO67E8cc/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "TbApQejbll4",
-              "title": "Üçgende Alan 1",
-              "url": "https://www.youtube.com/watch?v=TbApQejbll4",
-              "thumbnail": "https://i.ytimg.com/vi/TbApQejbll4/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "4BqOzOGAhcg",
-              "title": "Üçgende Alan 2 Yükseklikleri Aynı Üçgenlerin Alanları",
-              "url": "https://www.youtube.com/watch?v=4BqOzOGAhcg",
-              "thumbnail": "https://i.ytimg.com/vi/4BqOzOGAhcg/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "z4sc1Mv07vc",
-              "title": "Üçgende Alan 3 Açıortay Kenarortay Alan ilişkisi",
-              "url": "https://www.youtube.com/watch?v=z4sc1Mv07vc",
-              "thumbnail": "https://i.ytimg.com/vi/z4sc1Mv07vc/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "Hsi2soQ91k0",
-              "title": "Üçgende Alan 4 Benzerlik Alan İlişkisi",
-              "url": "https://www.youtube.com/watch?v=Hsi2soQ91k0",
-              "thumbnail": "https://i.ytimg.com/vi/Hsi2soQ91k0/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "yx1vwF05xSM",
-              "title": "Test 1 Üçgende Alan Öğreniyorum",
-              "url": "https://www.youtube.com/watch?v=yx1vwF05xSM",
-              "thumbnail": "https://i.ytimg.com/vi/yx1vwF05xSM/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "slW5SHYr2sY",
-              "title": "Test 2 Üçgende Alan Öğreniyorum",
-              "url": "https://www.youtube.com/watch?v=slW5SHYr2sY",
-              "thumbnail": "https://i.ytimg.com/vi/slW5SHYr2sY/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "4CNxn_9UzpE",
-              "title": "Test 3 Üçgende Alan Öğreniyorum",
-              "url": "https://www.youtube.com/watch?v=4CNxn_9UzpE",
-              "thumbnail": "https://i.ytimg.com/vi/4CNxn_9UzpE/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "PbQyBU7tTR8",
-              "title": "Test 4 Üçgende Alan Öğreniyorum",
-              "url": "https://www.youtube.com/watch?v=PbQyBU7tTR8",
-              "thumbnail": "https://i.ytimg.com/vi/PbQyBU7tTR8/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "1rTg9Sxldfk",
-              "title": "Test 5 Üçgende Alan Çıkmış Sorular Tarzında Sorular",
-              "url": "https://www.youtube.com/watch?v=1rTg9Sxldfk",
-              "thumbnail": "https://i.ytimg.com/vi/1rTg9Sxldfk/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "373y3Zkwd84",
-              "title": "Test 6 Üçgende Alan Çıkabilecek Tarzda sorular",
-              "url": "https://www.youtube.com/watch?v=373y3Zkwd84",
-              "thumbnail": "https://i.ytimg.com/vi/373y3Zkwd84/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "oZdW_VonIQw",
-              "title": "Üçgende Açı Kenar Bağıntıları",
-              "url": "https://www.youtube.com/watch?v=oZdW_VonIQw",
-              "thumbnail": "https://i.ytimg.com/vi/oZdW_VonIQw/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "vQlMAAaiPtc",
-              "title": "Test 1 Üçgende Açı Kenar Bağıntıları Öğreniyorum",
-              "url": "https://www.youtube.com/watch?v=vQlMAAaiPtc",
-              "thumbnail": "https://i.ytimg.com/vi/vQlMAAaiPtc/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "15t3Fc0nJjY",
-              "title": "Test 2 Üçgende Açı Kenar Bağıntıları Çıkmış Sorular Tsrzında",
-              "url": "https://www.youtube.com/watch?v=15t3Fc0nJjY",
-              "thumbnail": "https://i.ytimg.com/vi/15t3Fc0nJjY/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "gCUy-wPNk_8",
-              "title": "Geometri Nasıl Çalışılır?| 2027 YKS",
-              "url": "https://www.youtube.com/watch?v=gCUy-wPNk_8",
-              "thumbnail": "https://i.ytimg.com/vi/gCUy-wPNk_8/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            }
-          ],
-          "contentComplete": true
         }
       ],
       "videos": [
@@ -2048,7 +1558,7 @@
           "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-08T13:40:31.477Z"
+      "refreshedAt": "2026-12-09T15:27:25.057Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -3008,7 +2518,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-08T13:45:42.227Z"
+      "refreshedAt": "2026-12-09T15:33:01.812Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -3020,7 +2530,7 @@
         "Kimya"
       ],
       "archiveIndex": "media/my-teachers/ferrum/index.json",
-      "videoCount": 1198,
+      "videoCount": 1201,
       "playlistCount": 114,
       "archiveComplete": true,
       "playlists": [
@@ -3184,8 +2694,29 @@
           "id": "PLTIdGhhzPaVQ",
           "title": "2028 MAARİF 1. Aşama(TYT) Kampı | Yeni Müfredat",
           "url": "https://www.youtube.com/playlist?list=PLTIdGhhzPaVQ",
-          "videoCount": 13,
+          "videoCount": 16,
           "videos": [
+            {
+              "id": "v-btvqRqi_k",
+              "title": "9. Sınıf Kimya 17. Ders | Elektronegatiflik ve Kısmi Yükler | Periyodik Özellikler | MAARİF",
+              "url": "https://www.youtube.com/watch?v=v-btvqRqi_k",
+              "thumbnail": "https://i.ytimg.com/vi/v-btvqRqi_k/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "sthRH8vkaMo",
+              "title": "9. Sınıf Kimya 16. Ders | İyonlaşma Enerjisi | Periyodik Özellikler | MAARİF",
+              "url": "https://www.youtube.com/watch?v=sthRH8vkaMo",
+              "thumbnail": "https://i.ytimg.com/vi/sthRH8vkaMo/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "4W7wE38_WtQ",
+              "title": "9. Sınıf Kimya 15. Ders | Atom ve İyon Yarıçapı | Periyodik Özellikler | MAARİF",
+              "url": "https://www.youtube.com/watch?v=4W7wE38_WtQ",
+              "thumbnail": "https://i.ytimg.com/vi/4W7wE38_WtQ/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
             {
               "id": "LdOD522Hp8Q",
               "title": "9. Sınıf Kimya 14. Ders | Atomdan İyona: İyonların Elektron Dizilimi ve İzoelektronik | MAARİF",
@@ -3284,7 +2815,7 @@
           "id": "PLbNLh4XXuKso",
           "title": "9. Sınıf Maarif Kimya | Yeni Müfredat",
           "url": "https://www.youtube.com/playlist?list=PLbNLh4XXuKso",
-          "videoCount": 15,
+          "videoCount": 18,
           "videos": [
             {
               "id": "GPEn7YBf3Mw",
@@ -3389,6 +2920,27 @@
               "title": "9. Sınıf Kimya 14. Ders | Atomdan İyona: İyonların Elektron Dizilimi ve İzoelektronik | MAARİF",
               "url": "https://www.youtube.com/watch?v=LdOD522Hp8Q",
               "thumbnail": "https://i.ytimg.com/vi/LdOD522Hp8Q/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "4W7wE38_WtQ",
+              "title": "9. Sınıf Kimya 15. Ders | Atom ve İyon Yarıçapı | Periyodik Özellikler | MAARİF",
+              "url": "https://www.youtube.com/watch?v=4W7wE38_WtQ",
+              "thumbnail": "https://i.ytimg.com/vi/4W7wE38_WtQ/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "sthRH8vkaMo",
+              "title": "9. Sınıf Kimya 16. Ders | İyonlaşma Enerjisi | Periyodik Özellikler | MAARİF",
+              "url": "https://www.youtube.com/watch?v=sthRH8vkaMo",
+              "thumbnail": "https://i.ytimg.com/vi/sthRH8vkaMo/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "v-btvqRqi_k",
+              "title": "9. Sınıf Kimya 17. Ders | Elektronegatiflik ve Kısmi Yükler | Periyodik Özellikler | MAARİF",
+              "url": "https://www.youtube.com/watch?v=v-btvqRqi_k",
+              "thumbnail": "https://i.ytimg.com/vi/v-btvqRqi_k/hqdefault.jpg",
               "channel": "Ferrum"
             }
           ],
@@ -4366,6 +3918,27 @@
       ],
       "videos": [
         {
+          "id": "v-btvqRqi_k",
+          "title": "9. Sınıf Kimya 17. Ders | Elektronegatiflik ve Kısmi Yükler | Periyodik Özellikler | MAARİF",
+          "url": "https://www.youtube.com/watch?v=v-btvqRqi_k",
+          "thumbnail": "https://i.ytimg.com/vi/v-btvqRqi_k/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
+          "id": "sthRH8vkaMo",
+          "title": "9. Sınıf Kimya 16. Ders | İyonlaşma Enerjisi | Periyodik Özellikler | MAARİF",
+          "url": "https://www.youtube.com/watch?v=sthRH8vkaMo",
+          "thumbnail": "https://i.ytimg.com/vi/sthRH8vkaMo/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
+          "id": "4W7wE38_WtQ",
+          "title": "9. Sınıf Kimya 15. Ders | Atom ve İyon Yarıçapı | Periyodik Özellikler | MAARİF",
+          "url": "https://www.youtube.com/watch?v=4W7wE38_WtQ",
+          "thumbnail": "https://i.ytimg.com/vi/4W7wE38_WtQ/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
           "id": "LdOD522Hp8Q",
           "title": "9. Sınıf Kimya 14. Ders | Atomdan İyona: İyonların Elektron Dizilimi ve İzoelektronik | MAARİF",
           "url": "https://www.youtube.com/watch?v=LdOD522Hp8Q",
@@ -4427,30 +4000,9 @@
           "url": "https://www.youtube.com/watch?v=5dBKlT8fwuY",
           "thumbnail": "https://i.ytimg.com/vi/5dBKlT8fwuY/hqdefault.jpg",
           "channel": "Ferrum"
-        },
-        {
-          "id": "oeGPgncMgMk",
-          "title": "11. Sınıf Kimya 14. Ders | Çok Basamaklı Tepkimelerde Hız Denklemi ve Soru Çözümü | MAARİF",
-          "url": "https://www.youtube.com/watch?v=oeGPgncMgMk",
-          "thumbnail": "https://i.ytimg.com/vi/oeGPgncMgMk/hqdefault.jpg",
-          "channel": "Ferrum"
-        },
-        {
-          "id": "MHNy8WDcvq8",
-          "title": "11. Sınıf Kimya 13. Ders | Tek Basamaklı Tepkimelerde Hız Denklemi ve Soru Çözümü | MAARİF",
-          "url": "https://www.youtube.com/watch?v=MHNy8WDcvq8",
-          "thumbnail": "https://i.ytimg.com/vi/MHNy8WDcvq8/hqdefault.jpg",
-          "channel": "Ferrum"
-        },
-        {
-          "id": "2b3Z0vRl8Ro",
-          "title": "11. Sınıf Kimya 12. Ders | Tepkime Hızı: Sıcaklık, Katalizör ve Temas Yüzeyi | MAARİF",
-          "url": "https://www.youtube.com/watch?v=2b3Z0vRl8Ro",
-          "thumbnail": "https://i.ytimg.com/vi/2b3Z0vRl8Ro/hqdefault.jpg",
-          "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-08T13:46:17.002Z"
+      "refreshedAt": "2026-12-09T15:33:42.894Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -5689,7 +5241,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-08T13:46:27.090Z"
+      "refreshedAt": "2026-12-09T15:33:54.139Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -8923,7 +8475,7 @@
           "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-08T13:46:39.288Z"
+      "refreshedAt": "2026-12-09T15:34:08.167Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9792,7 +9344,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-08T13:46:47.472Z"
+      "refreshedAt": "2026-12-09T15:34:17.412Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10621,7 +10173,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-08T13:46:49.639Z"
+      "refreshedAt": "2026-12-09T15:34:19.788Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10634,7 +10186,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2341,
+      "videoCount": 2342,
       "playlistCount": 77,
       "archiveComplete": true,
       "playlists": [
@@ -11363,7 +10915,7 @@
           "id": "PL8_9wYRykg9IPCC8VAksTwdjMphv27Veg",
           "title": "MEŞAKKAT PARAGRAF SORU ÇÖZÜMÜ",
           "url": "https://www.youtube.com/playlist?list=PL8_9wYRykg9IPCC8VAksTwdjMphv27Veg",
-          "videoCount": 13,
+          "videoCount": 14,
           "videos": [
             {
               "id": "cPx8WvUaweE",
@@ -11455,6 +11007,13 @@
               "url": "https://www.youtube.com/watch?v=ZykHyxgQJek",
               "thumbnail": "https://i.ytimg.com/vi/ZykHyxgQJek/hqdefault.jpg",
               "channel": "Deniz Hoca"
+            },
+            {
+              "id": "fjdtNPsdH1Y",
+              "title": "ÖSYM'LİK YARDIMCI DÜŞÜNCE SORULARI VE ÇÖZÜMLERİ / Meşakkat Paragraf Kampı",
+              "url": "https://www.youtube.com/watch?v=fjdtNPsdH1Y",
+              "thumbnail": "https://i.ytimg.com/vi/fjdtNPsdH1Y/hqdefault.jpg",
+              "channel": "Deniz Hoca"
             }
           ],
           "contentComplete": true
@@ -11462,10 +11021,10 @@
       ],
       "videos": [
         {
-          "id": "3m5BzMp250I",
-          "title": "Dil Bilgisi Nasıl Çalışılır? 10 Günde 7'de 7 Net Programı | TYT–KPSS",
-          "url": "https://www.youtube.com/watch?v=3m5BzMp250I",
-          "thumbnail": "https://i.ytimg.com/vi/3m5BzMp250I/hqdefault.jpg",
+          "id": "fjdtNPsdH1Y",
+          "title": "ÖSYM'LİK YARDIMCI DÜŞÜNCE SORULARI VE ÇÖZÜMLERİ / Meşakkat Paragraf Kampı",
+          "url": "https://www.youtube.com/watch?v=fjdtNPsdH1Y",
+          "thumbnail": "https://i.ytimg.com/vi/fjdtNPsdH1Y/hqdefault.jpg",
           "channel": "Deniz Hoca"
         },
         {
@@ -11473,6 +11032,13 @@
           "title": "9.SINIF EDEBİYAT 2.TEMA FULL TEKRAR / Anlam Arayışı Teması",
           "url": "https://www.youtube.com/watch?v=9MZC1S98KEI",
           "thumbnail": "https://i.ytimg.com/vi/9MZC1S98KEI/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
+          "id": "3m5BzMp250I",
+          "title": "Dil Bilgisi Nasıl Çalışılır? 10 Günde 7'de 7 Net Programı | TYT–KPSS",
+          "url": "https://www.youtube.com/watch?v=3m5BzMp250I",
+          "thumbnail": "https://i.ytimg.com/vi/3m5BzMp250I/hqdefault.jpg",
           "channel": "Deniz Hoca"
         },
         {
@@ -11537,16 +11103,9 @@
           "url": "https://www.youtube.com/watch?v=RaDZn4cfK70",
           "thumbnail": "https://i.ytimg.com/vi/RaDZn4cfK70/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "wwCXgOFToDQ",
-          "title": "SIFAT (ÖN AD) SORU ÇÖZÜMÜ | Meşakkat Dil Bilgisi",
-          "url": "https://www.youtube.com/watch?v=wwCXgOFToDQ",
-          "thumbnail": "https://i.ytimg.com/vi/wwCXgOFToDQ/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-08T13:47:26.567Z"
+      "refreshedAt": "2026-12-09T15:35:02.586Z"
     }
   }
 }
