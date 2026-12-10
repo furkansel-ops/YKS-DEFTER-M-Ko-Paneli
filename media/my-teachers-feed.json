@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-09T15:35:02.603Z",
+  "generatedAt": "2026-12-10T17:26:27.127Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -16,7 +16,7 @@
         "Geometri"
       ],
       "archiveIndex": "media/my-teachers/eyup-b/index.json",
-      "videoCount": 4926,
+      "videoCount": 4927,
       "playlistCount": 73,
       "archiveComplete": true,
       "playlists": [
@@ -1474,6 +1474,13 @@
       ],
       "videos": [
         {
+          "id": "caoscMsIy5Q",
+          "title": "Uğraşmayı Sevenler İçin Yine Güzel Bir Soru",
+          "url": "https://www.youtube.com/watch?v=caoscMsIy5Q",
+          "thumbnail": "https://i.ytimg.com/vi/caoscMsIy5Q/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
           "id": "GmhYrZd97JE",
           "title": "Eyüp B AYT Mini Deneme Çıktı | Seviyesi,Yeni Sorular,İnceleme Videosu",
           "url": "https://www.youtube.com/watch?v=GmhYrZd97JE",
@@ -1549,16 +1556,9 @@
           "url": "https://www.youtube.com/watch?v=V2cARZ4LvxA",
           "thumbnail": "https://i.ytimg.com/vi/V2cARZ4LvxA/hqdefault.jpg",
           "channel": "Eyüp B."
-        },
-        {
-          "id": "xkmtgDAINgc",
-          "title": "Asal Çarpanlar 4.Test 10.Sınıf fav matematik",
-          "url": "https://www.youtube.com/watch?v=xkmtgDAINgc",
-          "thumbnail": "https://i.ytimg.com/vi/xkmtgDAINgc/hqdefault.jpg",
-          "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-09T15:27:25.057Z"
+      "refreshedAt": "2026-12-10T17:19:20.696Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -2518,7 +2518,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-09T15:33:01.812Z"
+      "refreshedAt": "2026-12-10T17:24:38.531Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -2530,7 +2530,7 @@
         "Kimya"
       ],
       "archiveIndex": "media/my-teachers/ferrum/index.json",
-      "videoCount": 1201,
+      "videoCount": 1203,
       "playlistCount": 114,
       "archiveComplete": true,
       "playlists": [
@@ -3064,7 +3064,7 @@
           "id": "PLUN9R7CN_oYY",
           "title": "11. Sınıf Maarif Kimya | Yeni Müfredat",
           "url": "https://www.youtube.com/playlist?list=PLUN9R7CN_oYY",
-          "videoCount": 17,
+          "videoCount": 19,
           "videos": [
             {
               "id": "bBSB7Mr14YQ",
@@ -3183,6 +3183,20 @@
               "title": "11. Sınıf Kimya 15. Ders | Deneysel Verilerden Hız Denklemi ve Soru Çözümü | MAARİF",
               "url": "https://www.youtube.com/watch?v=5dBKlT8fwuY",
               "thumbnail": "https://i.ytimg.com/vi/5dBKlT8fwuY/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "rZ4ndSMCwdU",
+              "title": "11. Sınıf Kimya 16. Ders | Tersinir ve Tersinmez Tepkimeler | Kimyasal Dengeye Giriş | MAARİF",
+              "url": "https://www.youtube.com/watch?v=rZ4ndSMCwdU",
+              "thumbnail": "https://i.ytimg.com/vi/rZ4ndSMCwdU/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "Iy1nAU9UPgg",
+              "title": "11. Sınıf Kimya 17. Ders | Fiziksel ve Kimyasal Denge | Homojen ve Heterojen Denge | MAARİF",
+              "url": "https://www.youtube.com/watch?v=Iy1nAU9UPgg",
+              "thumbnail": "https://i.ytimg.com/vi/Iy1nAU9UPgg/hqdefault.jpg",
               "channel": "Ferrum"
             }
           ],
@@ -3918,6 +3932,20 @@
       ],
       "videos": [
         {
+          "id": "Iy1nAU9UPgg",
+          "title": "11. Sınıf Kimya 17. Ders | Fiziksel ve Kimyasal Denge | Homojen ve Heterojen Denge | MAARİF",
+          "url": "https://www.youtube.com/watch?v=Iy1nAU9UPgg",
+          "thumbnail": "https://i.ytimg.com/vi/Iy1nAU9UPgg/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
+          "id": "rZ4ndSMCwdU",
+          "title": "11. Sınıf Kimya 16. Ders | Tersinir ve Tersinmez Tepkimeler | Kimyasal Dengeye Giriş | MAARİF",
+          "url": "https://www.youtube.com/watch?v=rZ4ndSMCwdU",
+          "thumbnail": "https://i.ytimg.com/vi/rZ4ndSMCwdU/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
           "id": "v-btvqRqi_k",
           "title": "9. Sınıf Kimya 17. Ders | Elektronegatiflik ve Kısmi Yükler | Periyodik Özellikler | MAARİF",
           "url": "https://www.youtube.com/watch?v=v-btvqRqi_k",
@@ -3986,23 +4014,9 @@
           "url": "https://www.youtube.com/watch?v=ACIWyAj0C8s",
           "thumbnail": "https://i.ytimg.com/vi/ACIWyAj0C8s/hqdefault.jpg",
           "channel": "Ferrum"
-        },
-        {
-          "id": "UsnuSJ9rrrM",
-          "title": "10. Sınıf Kimya 10. Ders | Tepkime Denkleştirme | Kimyasal Tepkimeler ve Hesaplamalar | MAARİF",
-          "url": "https://www.youtube.com/watch?v=UsnuSJ9rrrM",
-          "thumbnail": "https://i.ytimg.com/vi/UsnuSJ9rrrM/hqdefault.jpg",
-          "channel": "Ferrum"
-        },
-        {
-          "id": "5dBKlT8fwuY",
-          "title": "11. Sınıf Kimya 15. Ders | Deneysel Verilerden Hız Denklemi ve Soru Çözümü | MAARİF",
-          "url": "https://www.youtube.com/watch?v=5dBKlT8fwuY",
-          "thumbnail": "https://i.ytimg.com/vi/5dBKlT8fwuY/hqdefault.jpg",
-          "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-09T15:33:42.894Z"
+      "refreshedAt": "2026-12-10T17:25:15.599Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -5241,7 +5255,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-09T15:33:54.139Z"
+      "refreshedAt": "2026-12-10T17:25:25.631Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -8475,7 +8489,7 @@
           "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-09T15:34:08.167Z"
+      "refreshedAt": "2026-12-10T17:25:37.852Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9344,7 +9358,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-09T15:34:17.412Z"
+      "refreshedAt": "2026-12-10T17:25:46.928Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10173,7 +10187,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-09T15:34:19.788Z"
+      "refreshedAt": "2026-12-10T17:25:49.411Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -11105,7 +11119,7 @@
           "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-09T15:35:02.586Z"
+      "refreshedAt": "2026-12-10T17:26:27.122Z"
     }
   }
 }
