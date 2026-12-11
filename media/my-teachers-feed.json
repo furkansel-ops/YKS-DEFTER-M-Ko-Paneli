@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-10T17:26:27.127Z",
+  "generatedAt": "2026-12-11T18:46:49.314Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -1558,7 +1558,7 @@
           "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-10T17:19:20.696Z"
+      "refreshedAt": "2026-12-11T18:39:24.590Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -2518,7 +2518,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-10T17:24:38.531Z"
+      "refreshedAt": "2026-12-11T18:44:54.212Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -4016,7 +4016,7 @@
           "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-10T17:25:15.599Z"
+      "refreshedAt": "2026-12-11T18:45:33.776Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -5255,7 +5255,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-10T17:25:25.631Z"
+      "refreshedAt": "2026-12-11T18:45:44.743Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -5267,7 +5267,7 @@
         "Fizik"
       ],
       "archiveIndex": "media/my-teachers/ozcan-aykin/index.json",
-      "videoCount": 649,
+      "videoCount": 650,
       "playlistCount": 15,
       "archiveComplete": true,
       "playlists": [
@@ -7365,8 +7365,15 @@
           "id": "PLPE6-HUVww5A",
           "title": "2028 TYT Fizik Kampı - Maarif Model 1. Aşama",
           "url": "https://www.youtube.com/playlist?list=PLPE6-HUVww5A",
-          "videoCount": 1,
+          "videoCount": 2,
           "videos": [
+            {
+              "id": "NBEnTN3zkII",
+              "title": "Fizik Bilimi ve Alt Dalları | Fizik Bilimi ve Kariyer Keşfi | 2028 1. Oturum Maarif Fizik Kampı",
+              "url": "https://www.youtube.com/watch?v=NBEnTN3zkII",
+              "thumbnail": "https://i.ytimg.com/vi/NBEnTN3zkII/hqdefault.jpg",
+              "channel": "Özcan Aykın FİZİK"
+            },
             {
               "id": "oFL9jS2XNKA",
               "title": "2028 Maarif Model Fizik Kampı | Başlıyoruz! | 1. Aşama (9. ve 10. Sınıf) Kitap Tanıtımı",
@@ -8405,6 +8412,13 @@
       ],
       "videos": [
         {
+          "id": "NBEnTN3zkII",
+          "title": "Fizik Bilimi ve Alt Dalları | Fizik Bilimi ve Kariyer Keşfi | 2028 1. Oturum Maarif Fizik Kampı",
+          "url": "https://www.youtube.com/watch?v=NBEnTN3zkII",
+          "thumbnail": "https://i.ytimg.com/vi/NBEnTN3zkII/hqdefault.jpg",
+          "channel": "Özcan Aykın"
+        },
+        {
           "id": "oFL9jS2XNKA",
           "title": "2028 Maarif Model Fizik Kampı | Başlıyoruz! | 1. Aşama (9. ve 10. Sınıf) Kitap Tanıtımı",
           "url": "https://www.youtube.com/watch?v=oFL9jS2XNKA",
@@ -8480,16 +8494,9 @@
           "url": "https://www.youtube.com/watch?v=xDo7cIyEbPI",
           "thumbnail": "https://i.ytimg.com/vi/xDo7cIyEbPI/hqdefault.jpg",
           "channel": "Özcan Aykın"
-        },
-        {
-          "id": "bHRJluwm8_Y",
-          "title": "Deneme - 26 | TYT Fizik 30 Deneme | 2026",
-          "url": "https://www.youtube.com/watch?v=bHRJluwm8_Y",
-          "thumbnail": "https://i.ytimg.com/vi/bHRJluwm8_Y/hqdefault.jpg",
-          "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-10T17:25:37.852Z"
+      "refreshedAt": "2026-12-11T18:45:57.375Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9358,7 +9365,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-10T17:25:46.928Z"
+      "refreshedAt": "2026-12-11T18:46:06.528Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10187,7 +10194,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-10T17:25:49.411Z"
+      "refreshedAt": "2026-12-11T18:46:08.741Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10200,7 +10207,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2342,
+      "videoCount": 2343,
       "playlistCount": 77,
       "archiveComplete": true,
       "playlists": [
@@ -11035,6 +11042,13 @@
       ],
       "videos": [
         {
+          "id": "mM60fqERq7s",
+          "title": "GÖKTÜRK KİTABELERİ / ORHUN ABİDELERİ / 11.Sınıf Edebiyat 2.TEMA: Kültür Yolculuğu 2027",
+          "url": "https://www.youtube.com/watch?v=mM60fqERq7s",
+          "thumbnail": "https://i.ytimg.com/vi/mM60fqERq7s/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
           "id": "fjdtNPsdH1Y",
           "title": "ÖSYM'LİK YARDIMCI DÜŞÜNCE SORULARI VE ÇÖZÜMLERİ / Meşakkat Paragraf Kampı",
           "url": "https://www.youtube.com/watch?v=fjdtNPsdH1Y",
@@ -11110,16 +11124,9 @@
           "url": "https://www.youtube.com/watch?v=oub-30wg-Hc",
           "thumbnail": "https://i.ytimg.com/vi/oub-30wg-Hc/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "RaDZn4cfK70",
-          "title": "Paragrafa Nasıl Çalışılır? 14 Günlük Başlangıç Programı",
-          "url": "https://www.youtube.com/watch?v=RaDZn4cfK70",
-          "thumbnail": "https://i.ytimg.com/vi/RaDZn4cfK70/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-10T17:26:27.122Z"
+      "refreshedAt": "2026-12-11T18:46:49.309Z"
     }
   }
 }
