@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-11T18:46:49.314Z",
+  "generatedAt": "2026-12-12T17:26:15.460Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -1558,7 +1558,7 @@
           "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-11T18:39:24.590Z"
+      "refreshedAt": "2026-12-12T17:18:32.066Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -2518,7 +2518,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-11T18:44:54.212Z"
+      "refreshedAt": "2026-12-12T17:24:12.767Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -2530,7 +2530,7 @@
         "Kimya"
       ],
       "archiveIndex": "media/my-teachers/ferrum/index.json",
-      "videoCount": 1203,
+      "videoCount": 1204,
       "playlistCount": 114,
       "archiveComplete": true,
       "playlists": [
@@ -3064,7 +3064,7 @@
           "id": "PLUN9R7CN_oYY",
           "title": "11. Sınıf Maarif Kimya | Yeni Müfredat",
           "url": "https://www.youtube.com/playlist?list=PLUN9R7CN_oYY",
-          "videoCount": 19,
+          "videoCount": 20,
           "videos": [
             {
               "id": "bBSB7Mr14YQ",
@@ -3197,6 +3197,13 @@
               "title": "11. Sınıf Kimya 17. Ders | Fiziksel ve Kimyasal Denge | Homojen ve Heterojen Denge | MAARİF",
               "url": "https://www.youtube.com/watch?v=Iy1nAU9UPgg",
               "thumbnail": "https://i.ytimg.com/vi/Iy1nAU9UPgg/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "RPPXpFS3Px8",
+              "title": "11. Sınıf Kimya 18. Ders | Denge Sabiti (Kc) Yazma ve Hesaplama | Soru Çözümü | MAARİF",
+              "url": "https://www.youtube.com/watch?v=RPPXpFS3Px8",
+              "thumbnail": "https://i.ytimg.com/vi/RPPXpFS3Px8/hqdefault.jpg",
               "channel": "Ferrum"
             }
           ],
@@ -3932,6 +3939,13 @@
       ],
       "videos": [
         {
+          "id": "RPPXpFS3Px8",
+          "title": "11. Sınıf Kimya 18. Ders | Denge Sabiti (Kc) Yazma ve Hesaplama | Soru Çözümü | MAARİF",
+          "url": "https://www.youtube.com/watch?v=RPPXpFS3Px8",
+          "thumbnail": "https://i.ytimg.com/vi/RPPXpFS3Px8/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
           "id": "Iy1nAU9UPgg",
           "title": "11. Sınıf Kimya 17. Ders | Fiziksel ve Kimyasal Denge | Homojen ve Heterojen Denge | MAARİF",
           "url": "https://www.youtube.com/watch?v=Iy1nAU9UPgg",
@@ -4007,16 +4021,9 @@
           "url": "https://www.youtube.com/watch?v=W5LYKGyAXPI",
           "thumbnail": "https://i.ytimg.com/vi/W5LYKGyAXPI/hqdefault.jpg",
           "channel": "Ferrum"
-        },
-        {
-          "id": "ACIWyAj0C8s",
-          "title": "10. Sınıf Kimya 11. Ders | Stokiyometrik Hesaplamalar | Kimyasal Tepkimeler ve Hesaplamalar | MAARİF",
-          "url": "https://www.youtube.com/watch?v=ACIWyAj0C8s",
-          "thumbnail": "https://i.ytimg.com/vi/ACIWyAj0C8s/hqdefault.jpg",
-          "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-11T18:45:33.776Z"
+      "refreshedAt": "2026-12-12T17:24:54.751Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -5255,7 +5262,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-11T18:45:44.743Z"
+      "refreshedAt": "2026-12-12T17:25:06.364Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -5267,7 +5274,7 @@
         "Fizik"
       ],
       "archiveIndex": "media/my-teachers/ozcan-aykin/index.json",
-      "videoCount": 650,
+      "videoCount": 651,
       "playlistCount": 15,
       "archiveComplete": true,
       "playlists": [
@@ -7365,7 +7372,7 @@
           "id": "PLPE6-HUVww5A",
           "title": "2028 TYT Fizik Kampı - Maarif Model 1. Aşama",
           "url": "https://www.youtube.com/playlist?list=PLPE6-HUVww5A",
-          "videoCount": 2,
+          "videoCount": 3,
           "videos": [
             {
               "id": "NBEnTN3zkII",
@@ -7380,6 +7387,13 @@
               "url": "https://www.youtube.com/watch?v=oFL9jS2XNKA",
               "thumbnail": "https://i.ytimg.com/vi/oFL9jS2XNKA/hqdefault.jpg",
               "channel": "Özcan Aykın FİZİK"
+            },
+            {
+              "id": "VpBMLrZu7ag",
+              "title": "YouTube videosu",
+              "url": "https://www.youtube.com/watch?v=VpBMLrZu7ag",
+              "thumbnail": "https://i.ytimg.com/vi/VpBMLrZu7ag/hqdefault.jpg",
+              "channel": "Özcan Aykın"
             }
           ],
           "contentComplete": true
@@ -8496,7 +8510,7 @@
           "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-11T18:45:57.375Z"
+      "refreshedAt": "2026-12-12T17:25:19.786Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9365,7 +9379,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-11T18:46:06.528Z"
+      "refreshedAt": "2026-12-12T17:25:29.294Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10194,7 +10208,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-11T18:46:08.741Z"
+      "refreshedAt": "2026-12-12T17:25:31.711Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10207,7 +10221,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2343,
+      "videoCount": 2345,
       "playlistCount": 77,
       "archiveComplete": true,
       "playlists": [
@@ -11042,6 +11056,13 @@
       ],
       "videos": [
         {
+          "id": "9Q_ZWMgz-Pg",
+          "title": "TÜRK DÜNYASI ORTAK ESERLERİ (Divanü Lügati't-Türk, Kutadgu Bilig, Dede Korkut) / 11.Sınıf",
+          "url": "https://www.youtube.com/watch?v=9Q_ZWMgz-Pg",
+          "thumbnail": "https://i.ytimg.com/vi/9Q_ZWMgz-Pg/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
           "id": "mM60fqERq7s",
           "title": "GÖKTÜRK KİTABELERİ / ORHUN ABİDELERİ / 11.Sınıf Edebiyat 2.TEMA: Kültür Yolculuğu 2027",
           "url": "https://www.youtube.com/watch?v=mM60fqERq7s",
@@ -11117,16 +11138,9 @@
           "url": "https://www.youtube.com/watch?v=higBhNveATU",
           "thumbnail": "https://i.ytimg.com/vi/higBhNveATU/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "oub-30wg-Hc",
-          "title": "ÖSYM Böyle Soruyor | 10. Sınıf 1. Tema Türkçe Bağlam Temelli Soru Çözümü",
-          "url": "https://www.youtube.com/watch?v=oub-30wg-Hc",
-          "thumbnail": "https://i.ytimg.com/vi/oub-30wg-Hc/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-11T18:46:49.309Z"
+      "refreshedAt": "2026-12-12T17:26:15.455Z"
     }
   }
 }
