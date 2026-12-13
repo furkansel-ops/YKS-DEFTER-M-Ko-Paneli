@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-12T17:26:15.460Z",
+  "generatedAt": "2026-12-13T16:46:17.776Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -16,7 +16,7 @@
         "Geometri"
       ],
       "archiveIndex": "media/my-teachers/eyup-b/index.json",
-      "videoCount": 4927,
+      "videoCount": 4928,
       "playlistCount": 73,
       "archiveComplete": true,
       "playlists": [
@@ -832,7 +832,7 @@
           "id": "PLXH23KK5BEgk",
           "title": "2027 YKS REHBERLİK",
           "url": "https://www.youtube.com/playlist?list=PLXH23KK5BEgk",
-          "videoCount": 20,
+          "videoCount": 21,
           "videos": [
             {
               "id": "6-FykvTaYQo",
@@ -972,6 +972,13 @@
               "title": "İlerleme Niyeti Olanlar İçin | Sorularınızın Düşündürdükleri",
               "url": "https://www.youtube.com/watch?v=bdhWDsIHNZs",
               "thumbnail": "https://i.ytimg.com/vi/bdhWDsIHNZs/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "LxF9oEz95cE",
+              "title": "Korku ve Ümit | Çalışmalar Boşa Gitmiyor Ancak…",
+              "url": "https://www.youtube.com/watch?v=LxF9oEz95cE",
+              "thumbnail": "https://i.ytimg.com/vi/LxF9oEz95cE/hqdefault.jpg",
               "channel": "Eyüp B. Matematik Geometri"
             }
           ],
@@ -1474,6 +1481,27 @@
       ],
       "videos": [
         {
+          "id": "LxF9oEz95cE",
+          "title": "Korku ve Ümit | Çalışmalar Boşa Gitmiyor Ancak…",
+          "url": "https://www.youtube.com/watch?v=LxF9oEz95cE",
+          "thumbnail": "https://i.ytimg.com/vi/LxF9oEz95cE/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
+          "id": "1ZoMXGMwkwQ",
+          "title": "1.deneme çözümleri eyüp b ayt mini deneme çözümleri",
+          "url": "https://www.youtube.com/watch?v=1ZoMXGMwkwQ",
+          "thumbnail": "https://i.ytimg.com/vi/1ZoMXGMwkwQ/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
+          "id": "K0ZSNKMD6S0",
+          "title": "Eyüp B. TYT İlk 12 Konu Denemesi Çözümleri 7.Deneme",
+          "url": "https://www.youtube.com/watch?v=K0ZSNKMD6S0",
+          "thumbnail": "https://i.ytimg.com/vi/K0ZSNKMD6S0/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
           "id": "caoscMsIy5Q",
           "title": "Uğraşmayı Sevenler İçin Yine Güzel Bir Soru",
           "url": "https://www.youtube.com/watch?v=caoscMsIy5Q",
@@ -1535,30 +1563,9 @@
           "url": "https://www.youtube.com/watch?v=NTG41r2vHnA",
           "thumbnail": "https://i.ytimg.com/vi/NTG41r2vHnA/hqdefault.jpg",
           "channel": "Eyüp B."
-        },
-        {
-          "id": "Ol3xCctljoM",
-          "title": "EBOB-EKOK Beceri Temelli Test-2 10.sınıf fav matematik",
-          "url": "https://www.youtube.com/watch?v=Ol3xCctljoM",
-          "thumbnail": "https://i.ytimg.com/vi/Ol3xCctljoM/hqdefault.jpg",
-          "channel": "Eyüp B."
-        },
-        {
-          "id": "22fDrjl5U2E",
-          "title": "EBOB-EKOK 5.Test 10.sınıf fav matematik",
-          "url": "https://www.youtube.com/watch?v=22fDrjl5U2E",
-          "thumbnail": "https://i.ytimg.com/vi/22fDrjl5U2E/hqdefault.jpg",
-          "channel": "Eyüp B."
-        },
-        {
-          "id": "V2cARZ4LvxA",
-          "title": "EBOB-EKOK 6.Test 10.sınıf fav matematik",
-          "url": "https://www.youtube.com/watch?v=V2cARZ4LvxA",
-          "thumbnail": "https://i.ytimg.com/vi/V2cARZ4LvxA/hqdefault.jpg",
-          "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-12T17:18:32.066Z"
+      "refreshedAt": "2026-12-13T16:38:32.603Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -2518,7 +2525,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-12T17:24:12.767Z"
+      "refreshedAt": "2026-12-13T16:44:10.397Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -4023,7 +4030,7 @@
           "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-12T17:24:54.751Z"
+      "refreshedAt": "2026-12-13T16:44:53.287Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -5262,7 +5269,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-12T17:25:06.364Z"
+      "refreshedAt": "2026-12-13T16:45:05.293Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -7375,6 +7382,13 @@
           "videoCount": 3,
           "videos": [
             {
+              "id": "VpBMLrZu7ag",
+              "title": "Fizik Bilimine Yön Verenler | Fizik Bilimi ve Kariyer Keşfi | 2028 1. Oturum Maarif Fizik Kampı",
+              "url": "https://www.youtube.com/watch?v=VpBMLrZu7ag",
+              "thumbnail": "https://i.ytimg.com/vi/VpBMLrZu7ag/hqdefault.jpg",
+              "channel": "Özcan Aykın FİZİK"
+            },
+            {
               "id": "NBEnTN3zkII",
               "title": "Fizik Bilimi ve Alt Dalları | Fizik Bilimi ve Kariyer Keşfi | 2028 1. Oturum Maarif Fizik Kampı",
               "url": "https://www.youtube.com/watch?v=NBEnTN3zkII",
@@ -7387,13 +7401,6 @@
               "url": "https://www.youtube.com/watch?v=oFL9jS2XNKA",
               "thumbnail": "https://i.ytimg.com/vi/oFL9jS2XNKA/hqdefault.jpg",
               "channel": "Özcan Aykın FİZİK"
-            },
-            {
-              "id": "VpBMLrZu7ag",
-              "title": "YouTube videosu",
-              "url": "https://www.youtube.com/watch?v=VpBMLrZu7ag",
-              "thumbnail": "https://i.ytimg.com/vi/VpBMLrZu7ag/hqdefault.jpg",
-              "channel": "Özcan Aykın"
             }
           ],
           "contentComplete": true
@@ -8426,6 +8433,13 @@
       ],
       "videos": [
         {
+          "id": "VpBMLrZu7ag",
+          "title": "Fizik Bilimine Yön Verenler | Fizik Bilimi ve Kariyer Keşfi | 2028 1. Oturum Maarif Fizik Kampı",
+          "url": "https://www.youtube.com/watch?v=VpBMLrZu7ag",
+          "thumbnail": "https://i.ytimg.com/vi/VpBMLrZu7ag/hqdefault.jpg",
+          "channel": "Özcan Aykın"
+        },
+        {
           "id": "NBEnTN3zkII",
           "title": "Fizik Bilimi ve Alt Dalları | Fizik Bilimi ve Kariyer Keşfi | 2028 1. Oturum Maarif Fizik Kampı",
           "url": "https://www.youtube.com/watch?v=NBEnTN3zkII",
@@ -8501,16 +8515,9 @@
           "url": "https://www.youtube.com/watch?v=UpHsyVZGlLg",
           "thumbnail": "https://i.ytimg.com/vi/UpHsyVZGlLg/hqdefault.jpg",
           "channel": "Özcan Aykın"
-        },
-        {
-          "id": "xDo7cIyEbPI",
-          "title": "Deneme - 27 | TYT Fizik 30 Deneme | 2026",
-          "url": "https://www.youtube.com/watch?v=xDo7cIyEbPI",
-          "thumbnail": "https://i.ytimg.com/vi/xDo7cIyEbPI/hqdefault.jpg",
-          "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-12T17:25:19.786Z"
+      "refreshedAt": "2026-12-13T16:45:19.915Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9379,7 +9386,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-12T17:25:29.294Z"
+      "refreshedAt": "2026-12-13T16:45:30.226Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10208,7 +10215,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-12T17:25:31.711Z"
+      "refreshedAt": "2026-12-13T16:45:32.729Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10221,7 +10228,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2345,
+      "videoCount": 2346,
       "playlistCount": 77,
       "archiveComplete": true,
       "playlists": [
@@ -11056,6 +11063,13 @@
       ],
       "videos": [
         {
+          "id": "c7ai5_5pLns",
+          "title": "Âşıklık Geleneği ve Âşık Atışması / 11.Sınıf Edebiyat 2.TEMA: Kültür Yolculuğu 2027",
+          "url": "https://www.youtube.com/watch?v=c7ai5_5pLns",
+          "thumbnail": "https://i.ytimg.com/vi/c7ai5_5pLns/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
           "id": "9Q_ZWMgz-Pg",
           "title": "TÜRK DÜNYASI ORTAK ESERLERİ (Divanü Lügati't-Türk, Kutadgu Bilig, Dede Korkut) / 11.Sınıf",
           "url": "https://www.youtube.com/watch?v=9Q_ZWMgz-Pg",
@@ -11131,16 +11145,9 @@
           "url": "https://www.youtube.com/watch?v=rFXTvgvdtwU",
           "thumbnail": "https://i.ytimg.com/vi/rFXTvgvdtwU/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "higBhNveATU",
-          "title": "Türk Dünyası ve Ortak Kültür / 11.Sınıf Edebiyat 2.TEMA: Kültür Yolculuğu 2027",
-          "url": "https://www.youtube.com/watch?v=higBhNveATU",
-          "thumbnail": "https://i.ytimg.com/vi/higBhNveATU/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-12T17:26:15.455Z"
+      "refreshedAt": "2026-12-13T16:46:17.769Z"
     }
   }
 }
