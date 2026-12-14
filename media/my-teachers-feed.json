@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-13T16:46:17.776Z",
+  "generatedAt": "2026-12-14T18:05:46.704Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -1565,7 +1565,7 @@
           "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-13T16:38:32.603Z"
+      "refreshedAt": "2026-12-14T17:58:46.639Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -1578,8 +1578,8 @@
         "Geometri"
       ],
       "archiveIndex": "media/my-teachers/3d-yayinlari/index.json",
-      "videoCount": 28468,
-      "playlistCount": 414,
+      "videoCount": 26706,
+      "playlistCount": 397,
       "archiveComplete": false,
       "playlists": [
         {
@@ -2525,7 +2525,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-13T16:44:10.397Z"
+      "refreshedAt": "2026-12-14T18:03:59.293Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -2537,7 +2537,7 @@
         "Kimya"
       ],
       "archiveIndex": "media/my-teachers/ferrum/index.json",
-      "videoCount": 1204,
+      "videoCount": 1205,
       "playlistCount": 114,
       "archiveComplete": true,
       "playlists": [
@@ -3071,7 +3071,7 @@
           "id": "PLUN9R7CN_oYY",
           "title": "11. Sınıf Maarif Kimya | Yeni Müfredat",
           "url": "https://www.youtube.com/playlist?list=PLUN9R7CN_oYY",
-          "videoCount": 20,
+          "videoCount": 21,
           "videos": [
             {
               "id": "bBSB7Mr14YQ",
@@ -3211,6 +3211,13 @@
               "title": "11. Sınıf Kimya 18. Ders | Denge Sabiti (Kc) Yazma ve Hesaplama | Soru Çözümü | MAARİF",
               "url": "https://www.youtube.com/watch?v=RPPXpFS3Px8",
               "thumbnail": "https://i.ytimg.com/vi/RPPXpFS3Px8/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "fPlWjHbOzb8",
+              "title": "11. Sınıf Kimya 19. Ders | Tepkime Oranı (Qc) ve Kc Karşılaştırması | Soru Çözümü | MAARİF",
+              "url": "https://www.youtube.com/watch?v=fPlWjHbOzb8",
+              "thumbnail": "https://i.ytimg.com/vi/fPlWjHbOzb8/hqdefault.jpg",
               "channel": "Ferrum"
             }
           ],
@@ -3946,6 +3953,13 @@
       ],
       "videos": [
         {
+          "id": "fPlWjHbOzb8",
+          "title": "11. Sınıf Kimya 19. Ders | Tepkime Oranı (Qc) ve Kc Karşılaştırması | Soru Çözümü | MAARİF",
+          "url": "https://www.youtube.com/watch?v=fPlWjHbOzb8",
+          "thumbnail": "https://i.ytimg.com/vi/fPlWjHbOzb8/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
           "id": "RPPXpFS3Px8",
           "title": "11. Sınıf Kimya 18. Ders | Denge Sabiti (Kc) Yazma ve Hesaplama | Soru Çözümü | MAARİF",
           "url": "https://www.youtube.com/watch?v=RPPXpFS3Px8",
@@ -4021,16 +4035,9 @@
           "url": "https://www.youtube.com/watch?v=Y4VQcbfZnoE",
           "thumbnail": "https://i.ytimg.com/vi/Y4VQcbfZnoE/hqdefault.jpg",
           "channel": "Ferrum"
-        },
-        {
-          "id": "W5LYKGyAXPI",
-          "title": "10. Sınıf Kimya 12. Ders | Sınırlayıcı Bileşen ve Artan Madde | Kimyasal Hesaplamalar | MAARİF",
-          "url": "https://www.youtube.com/watch?v=W5LYKGyAXPI",
-          "thumbnail": "https://i.ytimg.com/vi/W5LYKGyAXPI/hqdefault.jpg",
-          "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-13T16:44:53.287Z"
+      "refreshedAt": "2026-12-14T18:04:34.059Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -5269,7 +5276,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-13T16:45:05.293Z"
+      "refreshedAt": "2026-12-14T18:04:43.919Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -5281,7 +5288,7 @@
         "Fizik"
       ],
       "archiveIndex": "media/my-teachers/ozcan-aykin/index.json",
-      "videoCount": 651,
+      "videoCount": 652,
       "playlistCount": 15,
       "archiveComplete": true,
       "playlists": [
@@ -7379,8 +7386,15 @@
           "id": "PLPE6-HUVww5A",
           "title": "2028 TYT Fizik Kampı - Maarif Model 1. Aşama",
           "url": "https://www.youtube.com/playlist?list=PLPE6-HUVww5A",
-          "videoCount": 3,
+          "videoCount": 4,
           "videos": [
+            {
+              "id": "D4KGie69St4",
+              "title": "Bağlam Temelli Soru Çözümü | Fizik Bilimi ve Kariyer Keşfi | 2028 1. Oturum Maarif Fizik Kampı",
+              "url": "https://www.youtube.com/watch?v=D4KGie69St4",
+              "thumbnail": "https://i.ytimg.com/vi/D4KGie69St4/hqdefault.jpg",
+              "channel": "Özcan Aykın FİZİK"
+            },
             {
               "id": "VpBMLrZu7ag",
               "title": "Fizik Bilimine Yön Verenler | Fizik Bilimi ve Kariyer Keşfi | 2028 1. Oturum Maarif Fizik Kampı",
@@ -8433,6 +8447,13 @@
       ],
       "videos": [
         {
+          "id": "D4KGie69St4",
+          "title": "Bağlam Temelli Soru Çözümü | Fizik Bilimi ve Kariyer Keşfi | 2028 1. Oturum Maarif Fizik Kampı",
+          "url": "https://www.youtube.com/watch?v=D4KGie69St4",
+          "thumbnail": "https://i.ytimg.com/vi/D4KGie69St4/hqdefault.jpg",
+          "channel": "Özcan Aykın"
+        },
+        {
           "id": "VpBMLrZu7ag",
           "title": "Fizik Bilimine Yön Verenler | Fizik Bilimi ve Kariyer Keşfi | 2028 1. Oturum Maarif Fizik Kampı",
           "url": "https://www.youtube.com/watch?v=VpBMLrZu7ag",
@@ -8508,16 +8529,9 @@
           "url": "https://www.youtube.com/watch?v=IdtZ_3h6XOA",
           "thumbnail": "https://i.ytimg.com/vi/IdtZ_3h6XOA/hqdefault.jpg",
           "channel": "Özcan Aykın"
-        },
-        {
-          "id": "UpHsyVZGlLg",
-          "title": "Deneme - 28 | TYT Fizik 30 Deneme | 2026",
-          "url": "https://www.youtube.com/watch?v=UpHsyVZGlLg",
-          "thumbnail": "https://i.ytimg.com/vi/UpHsyVZGlLg/hqdefault.jpg",
-          "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-13T16:45:19.915Z"
+      "refreshedAt": "2026-12-14T18:05:00.530Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -8530,7 +8544,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/kadir-gumus/index.json",
-      "videoCount": 262,
+      "videoCount": 263,
       "playlistCount": 28,
       "archiveComplete": true,
       "playlists": [
@@ -9302,6 +9316,13 @@
       ],
       "videos": [
         {
+          "id": "cyHiPSm2AKA",
+          "title": "11 yıllık yolculuğa VEDA… Benim Hocam’a VEDA!.. ARTIK BU KANALDAYIZ.",
+          "url": "https://www.youtube.com/watch?v=cyHiPSm2AKA",
+          "thumbnail": "https://i.ytimg.com/vi/cyHiPSm2AKA/hqdefault.jpg",
+          "channel": "Kadir Gümüş"
+        },
+        {
           "id": "OETLoSZsW5Q",
           "title": "10. SINIF - TÜRK DİLİ VE EDEBİYATI - 1. DÖNEM 1. YAZILI - FULL TEKRAR (1. Tema) (Kadir GÜMÜŞ)",
           "url": "https://www.youtube.com/watch?v=OETLoSZsW5Q",
@@ -9377,16 +9398,9 @@
           "url": "https://www.youtube.com/watch?v=x29RpYlr2QY",
           "thumbnail": "https://i.ytimg.com/vi/x29RpYlr2QY/hqdefault.jpg",
           "channel": "Kadir Gümüş"
-        },
-        {
-          "id": "ujBwrSc8hzQ",
-          "title": "9. Kafiye - Redif (9. Sınıf 1. Tema) KADİR GÜMÜŞ",
-          "url": "https://www.youtube.com/watch?v=ujBwrSc8hzQ",
-          "thumbnail": "https://i.ytimg.com/vi/ujBwrSc8hzQ/hqdefault.jpg",
-          "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-13T16:45:30.226Z"
+      "refreshedAt": "2026-12-14T18:05:08.536Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10215,7 +10229,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-13T16:45:32.729Z"
+      "refreshedAt": "2026-12-14T18:05:10.762Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10228,7 +10242,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2346,
+      "videoCount": 2347,
       "playlistCount": 77,
       "archiveComplete": true,
       "playlists": [
@@ -10487,7 +10501,7 @@
           "id": "PLAW_dhEhikpo",
           "title": "TYT TÜRKÇE KAMPI 2027",
           "url": "https://www.youtube.com/playlist?list=PLAW_dhEhikpo",
-          "videoCount": 36,
+          "videoCount": 35,
           "videos": [
             {
               "id": "0qj6-mT9HVY",
@@ -10557,13 +10571,6 @@
               "title": "İSİM TAMLAMASI SORU ÇÖZÜMÜ / 2027 TYT TÜRKÇE KAMPI",
               "url": "https://www.youtube.com/watch?v=bE6gtMF8Kmc",
               "thumbnail": "https://i.ytimg.com/vi/bE6gtMF8Kmc/hqdefault.jpg",
-              "channel": "Deniz Hoca"
-            },
-            {
-              "id": "5tsnHQM2Bmo",
-              "title": "SIFAT (ÖN AD) Konu Anlatımı / 2027 TYT TÜRKÇE KAMPI",
-              "url": "https://www.youtube.com/watch?v=5tsnHQM2Bmo",
-              "thumbnail": "https://i.ytimg.com/vi/5tsnHQM2Bmo/hqdefault.jpg",
               "channel": "Deniz Hoca"
             },
             {
@@ -10638,7 +10645,7 @@
             },
             {
               "id": "u6gEpHkiO54",
-              "title": "FİİLDE ÇATI / 2027 TYT TÜRKÇE KAMPI",
+              "title": "FİİLDE ÇATI SORU ÇÖZÜMÜ / 2027 TYT TÜRKÇE KAMPI",
               "url": "https://www.youtube.com/watch?v=u6gEpHkiO54",
               "thumbnail": "https://i.ytimg.com/vi/u6gEpHkiO54/hqdefault.jpg",
               "channel": "Deniz Hoca"
@@ -10957,7 +10964,7 @@
           "id": "PL8_9wYRykg9IPCC8VAksTwdjMphv27Veg",
           "title": "MEŞAKKAT PARAGRAF SORU ÇÖZÜMÜ",
           "url": "https://www.youtube.com/playlist?list=PL8_9wYRykg9IPCC8VAksTwdjMphv27Veg",
-          "videoCount": 14,
+          "videoCount": 15,
           "videos": [
             {
               "id": "cPx8WvUaweE",
@@ -11056,12 +11063,26 @@
               "url": "https://www.youtube.com/watch?v=fjdtNPsdH1Y",
               "thumbnail": "https://i.ytimg.com/vi/fjdtNPsdH1Y/hqdefault.jpg",
               "channel": "Deniz Hoca"
+            },
+            {
+              "id": "2BxE-2bna2w",
+              "title": "PARAGRAF DENEMESİ (Ana Düşünce) / Meşakkat Paragraf Kampı",
+              "url": "https://www.youtube.com/watch?v=2BxE-2bna2w",
+              "thumbnail": "https://i.ytimg.com/vi/2BxE-2bna2w/hqdefault.jpg",
+              "channel": "Deniz Hoca"
             }
           ],
           "contentComplete": true
         }
       ],
       "videos": [
+        {
+          "id": "2BxE-2bna2w",
+          "title": "PARAGRAF DENEMESİ (Ana Düşünce) / Meşakkat Paragraf Kampı",
+          "url": "https://www.youtube.com/watch?v=2BxE-2bna2w",
+          "thumbnail": "https://i.ytimg.com/vi/2BxE-2bna2w/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
         {
           "id": "c7ai5_5pLns",
           "title": "Âşıklık Geleneği ve Âşık Atışması / 11.Sınıf Edebiyat 2.TEMA: Kültür Yolculuğu 2027",
@@ -11138,16 +11159,9 @@
           "url": "https://www.youtube.com/watch?v=Nl7DyEB8H6Y",
           "thumbnail": "https://i.ytimg.com/vi/Nl7DyEB8H6Y/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "rFXTvgvdtwU",
-          "title": "10.Sınıf Edebiyat 2. Tema Full Tekrar / Kelimelerin Ritmi",
-          "url": "https://www.youtube.com/watch?v=rFXTvgvdtwU",
-          "thumbnail": "https://i.ytimg.com/vi/rFXTvgvdtwU/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-13T16:46:17.769Z"
+      "refreshedAt": "2026-12-14T18:05:46.700Z"
     }
   }
 }
