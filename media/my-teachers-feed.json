@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-14T18:05:46.704Z",
+  "generatedAt": "2026-12-15T22:12:05.591Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -1565,7 +1565,7 @@
           "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-14T17:58:46.639Z"
+      "refreshedAt": "2026-12-15T22:05:15.369Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -1578,8 +1578,8 @@
         "Geometri"
       ],
       "archiveIndex": "media/my-teachers/3d-yayinlari/index.json",
-      "videoCount": 26706,
-      "playlistCount": 397,
+      "videoCount": 28468,
+      "playlistCount": 414,
       "archiveComplete": false,
       "playlists": [
         {
@@ -2525,7 +2525,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-14T18:03:59.293Z"
+      "refreshedAt": "2026-12-15T22:10:23.905Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -2537,7 +2537,7 @@
         "Kimya"
       ],
       "archiveIndex": "media/my-teachers/ferrum/index.json",
-      "videoCount": 1205,
+      "videoCount": 1208,
       "playlistCount": 114,
       "archiveComplete": true,
       "playlists": [
@@ -3071,7 +3071,7 @@
           "id": "PLUN9R7CN_oYY",
           "title": "11. Sınıf Maarif Kimya | Yeni Müfredat",
           "url": "https://www.youtube.com/playlist?list=PLUN9R7CN_oYY",
-          "videoCount": 21,
+          "videoCount": 24,
           "videos": [
             {
               "id": "bBSB7Mr14YQ",
@@ -3218,6 +3218,27 @@
               "title": "11. Sınıf Kimya 19. Ders | Tepkime Oranı (Qc) ve Kc Karşılaştırması | Soru Çözümü | MAARİF",
               "url": "https://www.youtube.com/watch?v=fPlWjHbOzb8",
               "thumbnail": "https://i.ytimg.com/vi/fPlWjHbOzb8/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "R3TbScQ0Oro",
+              "title": "11. Sınıf Kimya 20. Ders | Dengeye Etki Eden Faktörler 1 | Derişimin Dengeye Etkisi | MAARİF",
+              "url": "https://www.youtube.com/watch?v=R3TbScQ0Oro",
+              "thumbnail": "https://i.ytimg.com/vi/R3TbScQ0Oro/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "goyHiM8SzXc",
+              "title": "11. Sınıf Kimya 21. Ders | Dengeye Etki Eden Faktörler 2 | Hacmin Dengeye Etkisi | MAARİF",
+              "url": "https://www.youtube.com/watch?v=goyHiM8SzXc",
+              "thumbnail": "https://i.ytimg.com/vi/goyHiM8SzXc/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "3wvl5gAn4dc",
+              "title": "11. Sınıf Kimya 22. Ders | Dengeye Etki Eden Faktörler 3 | Sıcaklığın Dengeye Etkisi | MAARİF",
+              "url": "https://www.youtube.com/watch?v=3wvl5gAn4dc",
+              "thumbnail": "https://i.ytimg.com/vi/3wvl5gAn4dc/hqdefault.jpg",
               "channel": "Ferrum"
             }
           ],
@@ -3953,6 +3974,27 @@
       ],
       "videos": [
         {
+          "id": "3wvl5gAn4dc",
+          "title": "11. Sınıf Kimya 22. Ders | Dengeye Etki Eden Faktörler 3 | Sıcaklığın Dengeye Etkisi | MAARİF",
+          "url": "https://www.youtube.com/watch?v=3wvl5gAn4dc",
+          "thumbnail": "https://i.ytimg.com/vi/3wvl5gAn4dc/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
+          "id": "goyHiM8SzXc",
+          "title": "11. Sınıf Kimya 21. Ders | Dengeye Etki Eden Faktörler 2 | Hacmin Dengeye Etkisi | MAARİF",
+          "url": "https://www.youtube.com/watch?v=goyHiM8SzXc",
+          "thumbnail": "https://i.ytimg.com/vi/goyHiM8SzXc/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
+          "id": "R3TbScQ0Oro",
+          "title": "11. Sınıf Kimya 20. Ders | Dengeye Etki Eden Faktörler 1 | Derişimin Dengeye Etkisi | MAARİF",
+          "url": "https://www.youtube.com/watch?v=R3TbScQ0Oro",
+          "thumbnail": "https://i.ytimg.com/vi/R3TbScQ0Oro/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
           "id": "fPlWjHbOzb8",
           "title": "11. Sınıf Kimya 19. Ders | Tepkime Oranı (Qc) ve Kc Karşılaştırması | Soru Çözümü | MAARİF",
           "url": "https://www.youtube.com/watch?v=fPlWjHbOzb8",
@@ -4014,30 +4056,9 @@
           "url": "https://www.youtube.com/watch?v=99ncx3vGLFI",
           "thumbnail": "https://i.ytimg.com/vi/99ncx3vGLFI/hqdefault.jpg",
           "channel": "Ferrum"
-        },
-        {
-          "id": "xvuPHNdnwZo",
-          "title": "9. Sınıf Kimya 12. Ders | Periyodik Tabloda Yer Bulma: Grup ve Periyot | MAARİF",
-          "url": "https://www.youtube.com/watch?v=xvuPHNdnwZo",
-          "thumbnail": "https://i.ytimg.com/vi/xvuPHNdnwZo/hqdefault.jpg",
-          "channel": "Ferrum"
-        },
-        {
-          "id": "0_aw8zGka8M",
-          "title": "10. Sınıf Kimya 14. Ders | Saflık ve Karışım Problemleri | Kimyasal Hesaplamalar | MAARİF",
-          "url": "https://www.youtube.com/watch?v=0_aw8zGka8M",
-          "thumbnail": "https://i.ytimg.com/vi/0_aw8zGka8M/hqdefault.jpg",
-          "channel": "Ferrum"
-        },
-        {
-          "id": "Y4VQcbfZnoE",
-          "title": "10. Sınıf Kimya 13. Ders | Verim ve Yüzde Hesaplamaları | Kimyasal Hesaplamalar | MAARİF",
-          "url": "https://www.youtube.com/watch?v=Y4VQcbfZnoE",
-          "thumbnail": "https://i.ytimg.com/vi/Y4VQcbfZnoE/hqdefault.jpg",
-          "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-14T18:04:34.059Z"
+      "refreshedAt": "2026-12-15T22:10:58.464Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -5276,7 +5297,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-14T18:04:43.919Z"
+      "refreshedAt": "2026-12-15T22:11:08.036Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -8531,7 +8552,7 @@
           "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-14T18:05:00.530Z"
+      "refreshedAt": "2026-12-15T22:11:19.476Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9400,7 +9421,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-14T18:05:08.536Z"
+      "refreshedAt": "2026-12-15T22:11:27.781Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10229,7 +10250,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-14T18:05:10.762Z"
+      "refreshedAt": "2026-12-15T22:11:29.966Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10501,7 +10522,7 @@
           "id": "PLAW_dhEhikpo",
           "title": "TYT TÜRKÇE KAMPI 2027",
           "url": "https://www.youtube.com/playlist?list=PLAW_dhEhikpo",
-          "videoCount": 35,
+          "videoCount": 36,
           "videos": [
             {
               "id": "0qj6-mT9HVY",
@@ -10571,6 +10592,13 @@
               "title": "İSİM TAMLAMASI SORU ÇÖZÜMÜ / 2027 TYT TÜRKÇE KAMPI",
               "url": "https://www.youtube.com/watch?v=bE6gtMF8Kmc",
               "thumbnail": "https://i.ytimg.com/vi/bE6gtMF8Kmc/hqdefault.jpg",
+              "channel": "Deniz Hoca"
+            },
+            {
+              "id": "5tsnHQM2Bmo",
+              "title": "SIFAT (ÖN AD) Konu Anlatımı / 2027 TYT TÜRKÇE KAMPI",
+              "url": "https://www.youtube.com/watch?v=5tsnHQM2Bmo",
+              "thumbnail": "https://i.ytimg.com/vi/5tsnHQM2Bmo/hqdefault.jpg",
               "channel": "Deniz Hoca"
             },
             {
@@ -11161,7 +11189,7 @@
           "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-14T18:05:46.700Z"
+      "refreshedAt": "2026-12-15T22:12:05.587Z"
     }
   }
 }
