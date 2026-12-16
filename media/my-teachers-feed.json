@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-15T22:12:05.591Z",
+  "generatedAt": "2026-12-16T13:51:28.694Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -1565,7 +1565,7 @@
           "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-15T22:05:15.369Z"
+      "refreshedAt": "2026-12-16T13:44:00.929Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -2525,7 +2525,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-15T22:10:23.905Z"
+      "refreshedAt": "2026-12-16T13:49:31.573Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -4058,7 +4058,7 @@
           "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-15T22:10:58.464Z"
+      "refreshedAt": "2026-12-16T13:50:11.942Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -5297,7 +5297,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-15T22:11:08.036Z"
+      "refreshedAt": "2026-12-16T13:50:23.246Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -8552,7 +8552,7 @@
           "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-15T22:11:19.476Z"
+      "refreshedAt": "2026-12-16T13:50:36.603Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9421,7 +9421,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-15T22:11:27.781Z"
+      "refreshedAt": "2026-12-16T13:50:45.825Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10250,7 +10250,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-15T22:11:29.966Z"
+      "refreshedAt": "2026-12-16T13:50:48.231Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10263,10 +10263,26 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2347,
-      "playlistCount": 77,
+      "videoCount": 2348,
+      "playlistCount": 78,
       "archiveComplete": true,
       "playlists": [
+        {
+          "id": "PLNxZnq9nsLRM",
+          "title": "15 GÜNDE AYT EDEBİYAT KAMPI 2027",
+          "url": "https://www.youtube.com/playlist?list=PLNxZnq9nsLRM",
+          "videoCount": 1,
+          "videos": [
+            {
+              "id": "AQHPBdcuoVA",
+              "title": "Sürprizli Video: 15 Günde AYT EDEBİYAT Bitirme Kampı 2027",
+              "url": "https://www.youtube.com/watch?v=AQHPBdcuoVA",
+              "thumbnail": "https://i.ytimg.com/vi/AQHPBdcuoVA/hqdefault.jpg",
+              "channel": "Deniz Hoca"
+            }
+          ],
+          "contentComplete": true
+        },
         {
           "id": "PLbZRZWAqqShs",
           "title": "2026 KPSS GENEL TEKRAR",
@@ -10987,123 +11003,16 @@
             }
           ],
           "contentComplete": true
-        },
-        {
-          "id": "PL8_9wYRykg9IPCC8VAksTwdjMphv27Veg",
-          "title": "MEŞAKKAT PARAGRAF SORU ÇÖZÜMÜ",
-          "url": "https://www.youtube.com/playlist?list=PL8_9wYRykg9IPCC8VAksTwdjMphv27Veg",
-          "videoCount": 15,
-          "videos": [
-            {
-              "id": "cPx8WvUaweE",
-              "title": "MEŞAKKAT PARAGRAF BANKASI VE 2027 ÖZEL KAMPLAR",
-              "url": "https://www.youtube.com/watch?v=cPx8WvUaweE",
-              "thumbnail": "https://i.ytimg.com/vi/cPx8WvUaweE/hqdefault.jpg",
-              "channel": "Deniz Hoca"
-            },
-            {
-              "id": "H8QnFRY7p7o",
-              "title": "Sözcükte Anlam Soru Çözümü / MEŞAKKAT PARAGRAF KAMPI",
-              "url": "https://www.youtube.com/watch?v=H8QnFRY7p7o",
-              "thumbnail": "https://i.ytimg.com/vi/H8QnFRY7p7o/hqdefault.jpg",
-              "channel": "Deniz Hoca"
-            },
-            {
-              "id": "VS2YxSWNDP8",
-              "title": "Cümlede Anlam Soru Çözümü / MEŞAKKAT PARAGRAF KAMPI",
-              "url": "https://www.youtube.com/watch?v=VS2YxSWNDP8",
-              "thumbnail": "https://i.ytimg.com/vi/VS2YxSWNDP8/hqdefault.jpg",
-              "channel": "Deniz Hoca"
-            },
-            {
-              "id": "QYgpGmywKRQ",
-              "title": "ANA DÜŞÜNCE SORU ÇÖZÜMÜ / MEŞAKKAT PARAGRAF KAMPI",
-              "url": "https://www.youtube.com/watch?v=QYgpGmywKRQ",
-              "thumbnail": "https://i.ytimg.com/vi/QYgpGmywKRQ/hqdefault.jpg",
-              "channel": "Deniz Hoca"
-            },
-            {
-              "id": "YWpjUMwgTxo",
-              "title": "ÖSYM'LİK ANA DÜŞÜNCE SORULARI VE ÇÖZÜMLERİ / Meşakkat Paragraf Kampı",
-              "url": "https://www.youtube.com/watch?v=YWpjUMwgTxo",
-              "thumbnail": "https://i.ytimg.com/vi/YWpjUMwgTxo/hqdefault.jpg",
-              "channel": "Deniz Hoca"
-            },
-            {
-              "id": "rNW8O8LIB7s",
-              "title": "YARDIMCI DÜŞÜNCE Soru Çözümü / MEŞAKKAT PARAGRAF KAMPI",
-              "url": "https://www.youtube.com/watch?v=rNW8O8LIB7s",
-              "thumbnail": "https://i.ytimg.com/vi/rNW8O8LIB7s/hqdefault.jpg",
-              "channel": "Deniz Hoca"
-            },
-            {
-              "id": "_KPX_dXxRps",
-              "title": "PARAGRAFI İKİYE BÖLME Soru Çözümü / MEŞAKKAT PARAGRAF KAMPI",
-              "url": "https://www.youtube.com/watch?v=_KPX_dXxRps",
-              "thumbnail": "https://i.ytimg.com/vi/_KPX_dXxRps/hqdefault.jpg",
-              "channel": "Deniz Hoca"
-            },
-            {
-              "id": "16iaxG9kch0",
-              "title": "PARAGRAFTA AKIŞ BOZAN CÜMLE Soru Çözümü / MEŞAKKAT PARAGRAF KAMPI",
-              "url": "https://www.youtube.com/watch?v=16iaxG9kch0",
-              "thumbnail": "https://i.ytimg.com/vi/16iaxG9kch0/hqdefault.jpg",
-              "channel": "Deniz Hoca"
-            },
-            {
-              "id": "ttsTN2IfreU",
-              "title": "PARAGRAFTA SIRALAMA Soru Çözümü / MEŞAKKAT PARAGRAF KAMPI",
-              "url": "https://www.youtube.com/watch?v=ttsTN2IfreU",
-              "thumbnail": "https://i.ytimg.com/vi/ttsTN2IfreU/hqdefault.jpg",
-              "channel": "Deniz Hoca"
-            },
-            {
-              "id": "49qeUWYp_yk",
-              "title": "PARAGRAFTA CÜMLE EKLEME Soru Çözümü / MEŞAKKAT PARAGRAF KAMPI",
-              "url": "https://www.youtube.com/watch?v=49qeUWYp_yk",
-              "thumbnail": "https://i.ytimg.com/vi/49qeUWYp_yk/hqdefault.jpg",
-              "channel": "Deniz Hoca"
-            },
-            {
-              "id": "BHyXwvUOmnk",
-              "title": "PARAGRAFTA BOŞLUK DOLDURMA Soru Çözümü / MEŞAKKAT PARAGRAF KAMPI",
-              "url": "https://www.youtube.com/watch?v=BHyXwvUOmnk",
-              "thumbnail": "https://i.ytimg.com/vi/BHyXwvUOmnk/hqdefault.jpg",
-              "channel": "Deniz Hoca"
-            },
-            {
-              "id": "JOhK1vsltUc",
-              "title": "PARAGRAFTA ANLATIM BİÇİMLERİ Soru Çözümü / MEŞAKKAT PARAGRAF KAMPI",
-              "url": "https://www.youtube.com/watch?v=JOhK1vsltUc",
-              "thumbnail": "https://i.ytimg.com/vi/JOhK1vsltUc/hqdefault.jpg",
-              "channel": "Deniz Hoca"
-            },
-            {
-              "id": "ZykHyxgQJek",
-              "title": "PARAGRAFTA SORU-CEVAP Soru Çözümü / MEŞAKKAT PARAGRAF KAMPI",
-              "url": "https://www.youtube.com/watch?v=ZykHyxgQJek",
-              "thumbnail": "https://i.ytimg.com/vi/ZykHyxgQJek/hqdefault.jpg",
-              "channel": "Deniz Hoca"
-            },
-            {
-              "id": "fjdtNPsdH1Y",
-              "title": "ÖSYM'LİK YARDIMCI DÜŞÜNCE SORULARI VE ÇÖZÜMLERİ / Meşakkat Paragraf Kampı",
-              "url": "https://www.youtube.com/watch?v=fjdtNPsdH1Y",
-              "thumbnail": "https://i.ytimg.com/vi/fjdtNPsdH1Y/hqdefault.jpg",
-              "channel": "Deniz Hoca"
-            },
-            {
-              "id": "2BxE-2bna2w",
-              "title": "PARAGRAF DENEMESİ (Ana Düşünce) / Meşakkat Paragraf Kampı",
-              "url": "https://www.youtube.com/watch?v=2BxE-2bna2w",
-              "thumbnail": "https://i.ytimg.com/vi/2BxE-2bna2w/hqdefault.jpg",
-              "channel": "Deniz Hoca"
-            }
-          ],
-          "contentComplete": true
         }
       ],
       "videos": [
+        {
+          "id": "AQHPBdcuoVA",
+          "title": "Sürprizli Video: 15 Günde AYT EDEBİYAT Bitirme Kampı 2027",
+          "url": "https://www.youtube.com/watch?v=AQHPBdcuoVA",
+          "thumbnail": "https://i.ytimg.com/vi/AQHPBdcuoVA/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
         {
           "id": "2BxE-2bna2w",
           "title": "PARAGRAF DENEMESİ (Ana Düşünce) / Meşakkat Paragraf Kampı",
@@ -11180,16 +11089,9 @@
           "url": "https://www.youtube.com/watch?v=YWpjUMwgTxo",
           "thumbnail": "https://i.ytimg.com/vi/YWpjUMwgTxo/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "Nl7DyEB8H6Y",
-          "title": "Seni yok sayacaklar, sen daha çok var olacaksın!!!",
-          "url": "https://www.youtube.com/watch?v=Nl7DyEB8H6Y",
-          "thumbnail": "https://i.ytimg.com/vi/Nl7DyEB8H6Y/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-15T22:12:05.587Z"
+      "refreshedAt": "2026-12-16T13:51:28.689Z"
     }
   }
 }
