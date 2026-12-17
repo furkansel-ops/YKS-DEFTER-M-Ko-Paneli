@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-16T13:51:28.694Z",
+  "generatedAt": "2026-12-17T08:57:18.084Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -16,7 +16,7 @@
         "Geometri"
       ],
       "archiveIndex": "media/my-teachers/eyup-b/index.json",
-      "videoCount": 4928,
+      "videoCount": 4931,
       "playlistCount": 73,
       "archiveComplete": true,
       "playlists": [
@@ -317,7 +317,7 @@
           "id": "PLe8hYti248NU",
           "title": "10.sınıf fav",
           "url": "https://www.youtube.com/playlist?list=PLe8hYti248NU",
-          "videoCount": 35,
+          "videoCount": 36,
           "videos": [
             {
               "id": "NSmUNs1SBr4",
@@ -563,6 +563,13 @@
               "url": "https://www.youtube.com/watch?v=6nTsaRGJjKA",
               "thumbnail": "https://i.ytimg.com/vi/6nTsaRGJjKA/hqdefault.jpg",
               "channel": "Eyüp B."
+            },
+            {
+              "id": "qArFIRs9vwc",
+              "title": "10.Sınıf Fav Yayınları Matematik Soru Bankası| seviyesi,özellikleri,farkı",
+              "url": "https://www.youtube.com/watch?v=qArFIRs9vwc",
+              "thumbnail": "https://i.ytimg.com/vi/qArFIRs9vwc/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
             }
           ],
           "contentComplete": true
@@ -571,7 +578,7 @@
           "id": "PLR7iuCy64ZVQ",
           "title": "9.sınıf fav",
           "url": "https://www.youtube.com/playlist?list=PLR7iuCy64ZVQ",
-          "videoCount": 36,
+          "videoCount": 37,
           "videos": [
             {
               "id": "bVk58ZBSg-E",
@@ -823,6 +830,13 @@
               "title": "36nicelikler ve değişimler fonksiyon problemleri bağlam temelli 1 test",
               "url": "https://www.youtube.com/watch?v=JpMKUBFmN5U",
               "thumbnail": "https://i.ytimg.com/vi/JpMKUBFmN5U/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "VY_omrvxn-4",
+              "title": "9.Sınıf Fav Yayınları Matematik Soru Bankası| seviyesi,özellikleri,farkı",
+              "url": "https://www.youtube.com/watch?v=VY_omrvxn-4",
+              "thumbnail": "https://i.ytimg.com/vi/VY_omrvxn-4/hqdefault.jpg",
               "channel": "Eyüp B. Matematik Geometri"
             }
           ],
@@ -1481,6 +1495,27 @@
       ],
       "videos": [
         {
+          "id": "-Ng2e7mD5DQ",
+          "title": "11.Sınıf Fav Yayınları Matematik Soru Bankası| seviyesi,özellikleri,farkı",
+          "url": "https://www.youtube.com/watch?v=-Ng2e7mD5DQ",
+          "thumbnail": "https://i.ytimg.com/vi/-Ng2e7mD5DQ/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
+          "id": "VY_omrvxn-4",
+          "title": "9.Sınıf Fav Yayınları Matematik Soru Bankası| seviyesi,özellikleri,farkı",
+          "url": "https://www.youtube.com/watch?v=VY_omrvxn-4",
+          "thumbnail": "https://i.ytimg.com/vi/VY_omrvxn-4/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
+          "id": "qArFIRs9vwc",
+          "title": "10.Sınıf Fav Yayınları Matematik Soru Bankası| seviyesi,özellikleri,farkı",
+          "url": "https://www.youtube.com/watch?v=qArFIRs9vwc",
+          "thumbnail": "https://i.ytimg.com/vi/qArFIRs9vwc/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
           "id": "LxF9oEz95cE",
           "title": "Korku ve Ümit | Çalışmalar Boşa Gitmiyor Ancak…",
           "url": "https://www.youtube.com/watch?v=LxF9oEz95cE",
@@ -1542,30 +1577,9 @@
           "url": "https://www.youtube.com/watch?v=hCoAaMpiP4Y",
           "thumbnail": "https://i.ytimg.com/vi/hCoAaMpiP4Y/hqdefault.jpg",
           "channel": "Eyüp B."
-        },
-        {
-          "id": "77wjmkEeeOs",
-          "title": "Deneme Nasıl Çözülür Nasıl Çözülmez? Sonuna Kadar Dinle",
-          "url": "https://www.youtube.com/watch?v=77wjmkEeeOs",
-          "thumbnail": "https://i.ytimg.com/vi/77wjmkEeeOs/hqdefault.jpg",
-          "channel": "Eyüp B."
-        },
-        {
-          "id": "DRmoyZwxBck",
-          "title": "EBOB-EKOK 7.Test 10.sınıf fav matematik",
-          "url": "https://www.youtube.com/watch?v=DRmoyZwxBck",
-          "thumbnail": "https://i.ytimg.com/vi/DRmoyZwxBck/hqdefault.jpg",
-          "channel": "Eyüp B."
-        },
-        {
-          "id": "NTG41r2vHnA",
-          "title": "EBOB EKOK Bağlam Temelli 2.Test 10.sınıf fav matematik",
-          "url": "https://www.youtube.com/watch?v=NTG41r2vHnA",
-          "thumbnail": "https://i.ytimg.com/vi/NTG41r2vHnA/hqdefault.jpg",
-          "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-16T13:44:00.929Z"
+      "refreshedAt": "2026-12-17T08:50:02.532Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -2525,7 +2539,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-16T13:49:31.573Z"
+      "refreshedAt": "2026-12-17T08:55:24.224Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -2537,7 +2551,7 @@
         "Kimya"
       ],
       "archiveIndex": "media/my-teachers/ferrum/index.json",
-      "videoCount": 1208,
+      "videoCount": 1210,
       "playlistCount": 114,
       "archiveComplete": true,
       "playlists": [
@@ -2957,7 +2971,7 @@
           "id": "PLGGLtxp03_Gw",
           "title": "10. Sınıf Maarif Kimya | Yeni Müfredat",
           "url": "https://www.youtube.com/playlist?list=PLGGLtxp03_Gw",
-          "videoCount": 15,
+          "videoCount": 17,
           "videos": [
             {
               "id": "GSVSmTbSC4E",
@@ -3062,6 +3076,20 @@
               "title": "10. Sınıf Kimya 14. Ders | Saflık ve Karışım Problemleri | Kimyasal Hesaplamalar | MAARİF",
               "url": "https://www.youtube.com/watch?v=0_aw8zGka8M",
               "thumbnail": "https://i.ytimg.com/vi/0_aw8zGka8M/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "K7mF4E7Xsqg",
+              "title": "10. Sınıf Kimya 15. Ders | Gazların Genel Özellikleri | Gazlar | MAARİF",
+              "url": "https://www.youtube.com/watch?v=K7mF4E7Xsqg",
+              "thumbnail": "https://i.ytimg.com/vi/K7mF4E7Xsqg/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "Mxbt2ZB8d2Y",
+              "title": "YouTube videosu",
+              "url": "https://www.youtube.com/watch?v=Mxbt2ZB8d2Y",
+              "thumbnail": "https://i.ytimg.com/vi/Mxbt2ZB8d2Y/hqdefault.jpg",
               "channel": "Ferrum"
             }
           ],
@@ -3974,6 +4002,13 @@
       ],
       "videos": [
         {
+          "id": "K7mF4E7Xsqg",
+          "title": "10. Sınıf Kimya 15. Ders | Gazların Genel Özellikleri | Gazlar | MAARİF",
+          "url": "https://www.youtube.com/watch?v=K7mF4E7Xsqg",
+          "thumbnail": "https://i.ytimg.com/vi/K7mF4E7Xsqg/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
           "id": "3wvl5gAn4dc",
           "title": "11. Sınıf Kimya 22. Ders | Dengeye Etki Eden Faktörler 3 | Sıcaklığın Dengeye Etkisi | MAARİF",
           "url": "https://www.youtube.com/watch?v=3wvl5gAn4dc",
@@ -4049,16 +4084,9 @@
           "url": "https://www.youtube.com/watch?v=LdOD522Hp8Q",
           "thumbnail": "https://i.ytimg.com/vi/LdOD522Hp8Q/hqdefault.jpg",
           "channel": "Ferrum"
-        },
-        {
-          "id": "99ncx3vGLFI",
-          "title": "9. Sınıf Kimya 13. Ders | Periyodik Tabloda Bazı Gruplar ve Özellikleri | MAARİF",
-          "url": "https://www.youtube.com/watch?v=99ncx3vGLFI",
-          "thumbnail": "https://i.ytimg.com/vi/99ncx3vGLFI/hqdefault.jpg",
-          "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-16T13:50:11.942Z"
+      "refreshedAt": "2026-12-17T08:56:03.069Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -5297,7 +5325,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-16T13:50:23.246Z"
+      "refreshedAt": "2026-12-17T08:56:13.847Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -5309,7 +5337,7 @@
         "Fizik"
       ],
       "archiveIndex": "media/my-teachers/ozcan-aykin/index.json",
-      "videoCount": 652,
+      "videoCount": 653,
       "playlistCount": 15,
       "archiveComplete": true,
       "playlists": [
@@ -7407,8 +7435,15 @@
           "id": "PLPE6-HUVww5A",
           "title": "2028 TYT Fizik Kampı - Maarif Model 1. Aşama",
           "url": "https://www.youtube.com/playlist?list=PLPE6-HUVww5A",
-          "videoCount": 4,
+          "videoCount": 5,
           "videos": [
+            {
+              "id": "tFBYzObgdMo",
+              "title": "Temel, Türetilmiş ve Skaler, Vektörel Nicelikler | Kuvvet ve Hareket | 2028 1. Oturum Maarif Fizik",
+              "url": "https://www.youtube.com/watch?v=tFBYzObgdMo",
+              "thumbnail": "https://i.ytimg.com/vi/tFBYzObgdMo/hqdefault.jpg",
+              "channel": "Özcan Aykın FİZİK"
+            },
             {
               "id": "D4KGie69St4",
               "title": "Bağlam Temelli Soru Çözümü | Fizik Bilimi ve Kariyer Keşfi | 2028 1. Oturum Maarif Fizik Kampı",
@@ -8468,6 +8503,13 @@
       ],
       "videos": [
         {
+          "id": "tFBYzObgdMo",
+          "title": "Temel, Türetilmiş ve Skaler, Vektörel Nicelikler | Kuvvet ve Hareket | 2028 1. Oturum Maarif Fizik",
+          "url": "https://www.youtube.com/watch?v=tFBYzObgdMo",
+          "thumbnail": "https://i.ytimg.com/vi/tFBYzObgdMo/hqdefault.jpg",
+          "channel": "Özcan Aykın"
+        },
+        {
           "id": "D4KGie69St4",
           "title": "Bağlam Temelli Soru Çözümü | Fizik Bilimi ve Kariyer Keşfi | 2028 1. Oturum Maarif Fizik Kampı",
           "url": "https://www.youtube.com/watch?v=D4KGie69St4",
@@ -8543,16 +8585,9 @@
           "url": "https://www.youtube.com/watch?v=3EY7-fO51KA",
           "thumbnail": "https://i.ytimg.com/vi/3EY7-fO51KA/hqdefault.jpg",
           "channel": "Özcan Aykın"
-        },
-        {
-          "id": "IdtZ_3h6XOA",
-          "title": "Deneme - 29 | TYT Fizik 30 Deneme | 2026",
-          "url": "https://www.youtube.com/watch?v=IdtZ_3h6XOA",
-          "thumbnail": "https://i.ytimg.com/vi/IdtZ_3h6XOA/hqdefault.jpg",
-          "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-16T13:50:36.603Z"
+      "refreshedAt": "2026-12-17T08:56:26.790Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9421,7 +9456,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-16T13:50:45.825Z"
+      "refreshedAt": "2026-12-17T08:56:36.032Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10250,7 +10285,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-16T13:50:48.231Z"
+      "refreshedAt": "2026-12-17T08:56:38.419Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -11091,7 +11126,7 @@
           "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-16T13:51:28.689Z"
+      "refreshedAt": "2026-12-17T08:57:18.078Z"
     }
   }
 }
