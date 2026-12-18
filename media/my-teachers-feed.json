@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-17T08:57:18.084Z",
+  "generatedAt": "2026-12-18T08:50:58.180Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -16,7 +16,7 @@
         "Geometri"
       ],
       "archiveIndex": "media/my-teachers/eyup-b/index.json",
-      "videoCount": 4931,
+      "videoCount": 4932,
       "playlistCount": 73,
       "archiveComplete": true,
       "playlists": [
@@ -24,7 +24,7 @@
           "id": "PLR1O59gyO3WY",
           "title": "Eyüp b tyt ayt geometri deneme çözümleri",
           "url": "https://www.youtube.com/playlist?list=PLR1O59gyO3WY",
-          "videoCount": 1,
+          "videoCount": 2,
           "videos": [
             {
               "id": "LvLCM4jkt68",
@@ -32,6 +32,13 @@
               "url": "https://www.youtube.com/watch?v=LvLCM4jkt68",
               "thumbnail": "https://i.ytimg.com/vi/LvLCM4jkt68/hqdefault.jpg",
               "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "05TBzVcFOLA",
+              "title": "YouTube videosu",
+              "url": "https://www.youtube.com/watch?v=05TBzVcFOLA",
+              "thumbnail": "https://i.ytimg.com/vi/05TBzVcFOLA/hqdefault.jpg",
+              "channel": "Eyüp B."
             }
           ],
           "contentComplete": true
@@ -1579,7 +1586,7 @@
           "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-17T08:50:02.532Z"
+      "refreshedAt": "2026-12-18T08:44:02.759Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -2539,7 +2546,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-17T08:55:24.224Z"
+      "refreshedAt": "2026-12-18T08:49:14.486Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -2551,7 +2558,7 @@
         "Kimya"
       ],
       "archiveIndex": "media/my-teachers/ferrum/index.json",
-      "videoCount": 1210,
+      "videoCount": 1211,
       "playlistCount": 114,
       "archiveComplete": true,
       "playlists": [
@@ -3087,7 +3094,7 @@
             },
             {
               "id": "Mxbt2ZB8d2Y",
-              "title": "YouTube videosu",
+              "title": "10. Sınıf Kimya 16. Ders | Gazların Özelliklerini Etkileyen Nicelikler | Gazlar | MAARİF",
               "url": "https://www.youtube.com/watch?v=Mxbt2ZB8d2Y",
               "thumbnail": "https://i.ytimg.com/vi/Mxbt2ZB8d2Y/hqdefault.jpg",
               "channel": "Ferrum"
@@ -4002,6 +4009,20 @@
       ],
       "videos": [
         {
+          "id": "fZ3EcvE5zEs",
+          "title": "Yoruldun mu? Yeniden Başlamak | YKS 2027 Motivasyon",
+          "url": "https://www.youtube.com/watch?v=fZ3EcvE5zEs",
+          "thumbnail": "https://i.ytimg.com/vi/fZ3EcvE5zEs/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
+          "id": "Mxbt2ZB8d2Y",
+          "title": "10. Sınıf Kimya 16. Ders | Gazların Özelliklerini Etkileyen Nicelikler | Gazlar | MAARİF",
+          "url": "https://www.youtube.com/watch?v=Mxbt2ZB8d2Y",
+          "thumbnail": "https://i.ytimg.com/vi/Mxbt2ZB8d2Y/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
           "id": "K7mF4E7Xsqg",
           "title": "10. Sınıf Kimya 15. Ders | Gazların Genel Özellikleri | Gazlar | MAARİF",
           "url": "https://www.youtube.com/watch?v=K7mF4E7Xsqg",
@@ -4070,23 +4091,9 @@
           "url": "https://www.youtube.com/watch?v=sthRH8vkaMo",
           "thumbnail": "https://i.ytimg.com/vi/sthRH8vkaMo/hqdefault.jpg",
           "channel": "Ferrum"
-        },
-        {
-          "id": "4W7wE38_WtQ",
-          "title": "9. Sınıf Kimya 15. Ders | Atom ve İyon Yarıçapı | Periyodik Özellikler | MAARİF",
-          "url": "https://www.youtube.com/watch?v=4W7wE38_WtQ",
-          "thumbnail": "https://i.ytimg.com/vi/4W7wE38_WtQ/hqdefault.jpg",
-          "channel": "Ferrum"
-        },
-        {
-          "id": "LdOD522Hp8Q",
-          "title": "9. Sınıf Kimya 14. Ders | Atomdan İyona: İyonların Elektron Dizilimi ve İzoelektronik | MAARİF",
-          "url": "https://www.youtube.com/watch?v=LdOD522Hp8Q",
-          "thumbnail": "https://i.ytimg.com/vi/LdOD522Hp8Q/hqdefault.jpg",
-          "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-17T08:56:03.069Z"
+      "refreshedAt": "2026-12-18T08:49:49.994Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -4098,7 +4105,7 @@
         "Biyoloji"
       ],
       "archiveIndex": "media/my-teachers/biosem/index.json",
-      "videoCount": 481,
+      "videoCount": 483,
       "playlistCount": 16,
       "archiveComplete": true,
       "playlists": [
@@ -4812,8 +4819,22 @@
           "id": "PLNgjhYy7HAMY",
           "title": "9. SINIF Maarif Model 2027 | MEB | BİYOLOJİ",
           "url": "https://www.youtube.com/playlist?list=PLNgjhYy7HAMY",
-          "videoCount": 7,
+          "videoCount": 9,
           "videos": [
+            {
+              "id": "-FWdm2VNuzw",
+              "title": "Mineraller ve Özellikleri | 9. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri | Biosem",
+              "url": "https://www.youtube.com/watch?v=-FWdm2VNuzw",
+              "thumbnail": "https://i.ytimg.com/vi/-FWdm2VNuzw/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
+            },
+            {
+              "id": "h_zhZ4Jg9AQ",
+              "title": "Su ve Özellikleri, Dehidrasyon ve Hidroliz | 9. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri",
+              "url": "https://www.youtube.com/watch?v=h_zhZ4Jg9AQ",
+              "thumbnail": "https://i.ytimg.com/vi/h_zhZ4Jg9AQ/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
+            },
             {
               "id": "8YMJB_dAXUc",
               "title": "9. Sınıf 1. Dönem 1. Yazılı Provaları | Tüm Senaryolar",
@@ -5241,6 +5262,20 @@
       ],
       "videos": [
         {
+          "id": "-FWdm2VNuzw",
+          "title": "Mineraller ve Özellikleri | 9. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri | Biosem",
+          "url": "https://www.youtube.com/watch?v=-FWdm2VNuzw",
+          "thumbnail": "https://i.ytimg.com/vi/-FWdm2VNuzw/hqdefault.jpg",
+          "channel": "Biosem"
+        },
+        {
+          "id": "h_zhZ4Jg9AQ",
+          "title": "Su ve Özellikleri, Dehidrasyon ve Hidroliz | 9. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri",
+          "url": "https://www.youtube.com/watch?v=h_zhZ4Jg9AQ",
+          "thumbnail": "https://i.ytimg.com/vi/h_zhZ4Jg9AQ/hqdefault.jpg",
+          "channel": "Biosem"
+        },
+        {
           "id": "UUsD9WLOk0w",
           "title": "10. Sınıf 1. Dönem 1. Yazılı Provaları | Tüm Senaryolar",
           "url": "https://www.youtube.com/watch?v=UUsD9WLOk0w",
@@ -5309,23 +5344,9 @@
           "url": "https://www.youtube.com/watch?v=CR1JbFtBffw",
           "thumbnail": "https://i.ytimg.com/vi/CR1JbFtBffw/hqdefault.jpg",
           "channel": "Biosem"
-        },
-        {
-          "id": "eU6MSTt1No4",
-          "title": "Kemosentez | 10. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri | Biosem",
-          "url": "https://www.youtube.com/watch?v=eU6MSTt1No4",
-          "thumbnail": "https://i.ytimg.com/vi/eU6MSTt1No4/hqdefault.jpg",
-          "channel": "Biosem"
-        },
-        {
-          "id": "YVRxCVqiR3w",
-          "title": "Fotosentez Hızını Etkileyen Faktörler | 10. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri",
-          "url": "https://www.youtube.com/watch?v=YVRxCVqiR3w",
-          "thumbnail": "https://i.ytimg.com/vi/YVRxCVqiR3w/hqdefault.jpg",
-          "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-17T08:56:13.847Z"
+      "refreshedAt": "2026-12-18T08:49:59.832Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -8587,7 +8608,7 @@
           "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-17T08:56:26.790Z"
+      "refreshedAt": "2026-12-18T08:50:11.476Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9456,7 +9477,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-17T08:56:36.032Z"
+      "refreshedAt": "2026-12-18T08:50:19.661Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10285,7 +10306,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-17T08:56:38.419Z"
+      "refreshedAt": "2026-12-18T08:50:21.781Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10298,21 +10319,28 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2348,
+      "videoCount": 2349,
       "playlistCount": 78,
       "archiveComplete": true,
       "playlists": [
         {
           "id": "PLNxZnq9nsLRM",
-          "title": "15 GÜNDE AYT EDEBİYAT KAMPI 2027",
+          "title": "15 GÜNDE AYT EDEBİYAT 2027 | Konu Bitirme Kampı",
           "url": "https://www.youtube.com/playlist?list=PLNxZnq9nsLRM",
-          "videoCount": 1,
+          "videoCount": 2,
           "videos": [
             {
               "id": "AQHPBdcuoVA",
               "title": "Sürprizli Video: 15 Günde AYT EDEBİYAT Bitirme Kampı 2027",
               "url": "https://www.youtube.com/watch?v=AQHPBdcuoVA",
               "thumbnail": "https://i.ytimg.com/vi/AQHPBdcuoVA/hqdefault.jpg",
+              "channel": "Deniz Hoca"
+            },
+            {
+              "id": "cJbaNNYfY7I",
+              "title": "1.Gün: EDEBİYATA GİRİŞ / METİN TÜRLERİ / 15 Günde AYT Edebiyat Kampı 2027",
+              "url": "https://www.youtube.com/watch?v=cJbaNNYfY7I",
+              "thumbnail": "https://i.ytimg.com/vi/cJbaNNYfY7I/hqdefault.jpg",
               "channel": "Deniz Hoca"
             }
           ],
@@ -11042,6 +11070,13 @@
       ],
       "videos": [
         {
+          "id": "cJbaNNYfY7I",
+          "title": "1.Gün: EDEBİYATA GİRİŞ / METİN TÜRLERİ / 15 Günde AYT Edebiyat Kampı 2027",
+          "url": "https://www.youtube.com/watch?v=cJbaNNYfY7I",
+          "thumbnail": "https://i.ytimg.com/vi/cJbaNNYfY7I/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
           "id": "AQHPBdcuoVA",
           "title": "Sürprizli Video: 15 Günde AYT EDEBİYAT Bitirme Kampı 2027",
           "url": "https://www.youtube.com/watch?v=AQHPBdcuoVA",
@@ -11117,16 +11152,9 @@
           "url": "https://www.youtube.com/watch?v=G9jL2mvS2yQ",
           "thumbnail": "https://i.ytimg.com/vi/G9jL2mvS2yQ/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "YWpjUMwgTxo",
-          "title": "ÖSYM'LİK ANA DÜŞÜNCE SORULARI VE ÇÖZÜMLERİ / Meşakkat Paragraf Kampı",
-          "url": "https://www.youtube.com/watch?v=YWpjUMwgTxo",
-          "thumbnail": "https://i.ytimg.com/vi/YWpjUMwgTxo/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-17T08:57:18.078Z"
+      "refreshedAt": "2026-12-18T08:50:58.175Z"
     }
   }
 }
