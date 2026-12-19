@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-18T08:50:58.180Z",
+  "generatedAt": "2026-12-19T08:38:32.760Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -35,10 +35,10 @@
             },
             {
               "id": "05TBzVcFOLA",
-              "title": "YouTube videosu",
+              "title": "Eyüp B TYT AYT geometri denemeleri Çıktı | 10tyt 15 ayt deneme",
               "url": "https://www.youtube.com/watch?v=05TBzVcFOLA",
               "thumbnail": "https://i.ytimg.com/vi/05TBzVcFOLA/hqdefault.jpg",
-              "channel": "Eyüp B."
+              "channel": "Eyüp B. Matematik Geometri"
             }
           ],
           "contentComplete": true
@@ -1502,6 +1502,13 @@
       ],
       "videos": [
         {
+          "id": "05TBzVcFOLA",
+          "title": "Eyüp B TYT AYT geometri denemeleri Çıktı | 10tyt 15 ayt deneme",
+          "url": "https://www.youtube.com/watch?v=05TBzVcFOLA",
+          "thumbnail": "https://i.ytimg.com/vi/05TBzVcFOLA/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
           "id": "-Ng2e7mD5DQ",
           "title": "11.Sınıf Fav Yayınları Matematik Soru Bankası| seviyesi,özellikleri,farkı",
           "url": "https://www.youtube.com/watch?v=-Ng2e7mD5DQ",
@@ -1577,16 +1584,9 @@
           "url": "https://www.youtube.com/watch?v=Ck7AKmS58Wc",
           "thumbnail": "https://i.ytimg.com/vi/Ck7AKmS58Wc/hqdefault.jpg",
           "channel": "Eyüp B."
-        },
-        {
-          "id": "hCoAaMpiP4Y",
-          "title": "Hoşuma Giden TYTde de çıkabilecek yeni model maarif sorusu",
-          "url": "https://www.youtube.com/watch?v=hCoAaMpiP4Y",
-          "thumbnail": "https://i.ytimg.com/vi/hCoAaMpiP4Y/hqdefault.jpg",
-          "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-18T08:44:02.759Z"
+      "refreshedAt": "2026-12-19T08:31:23.577Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -2546,7 +2546,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-18T08:49:14.486Z"
+      "refreshedAt": "2026-12-19T08:36:42.831Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -4093,7 +4093,7 @@
           "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-18T08:49:49.994Z"
+      "refreshedAt": "2026-12-19T08:37:19.733Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -4105,7 +4105,7 @@
         "Biyoloji"
       ],
       "archiveIndex": "media/my-teachers/biosem/index.json",
-      "videoCount": 483,
+      "videoCount": 485,
       "playlistCount": 16,
       "archiveComplete": true,
       "playlists": [
@@ -4819,8 +4819,22 @@
           "id": "PLNgjhYy7HAMY",
           "title": "9. SINIF Maarif Model 2027 | MEB | BİYOLOJİ",
           "url": "https://www.youtube.com/playlist?list=PLNgjhYy7HAMY",
-          "videoCount": 9,
+          "videoCount": 11,
           "videos": [
+            {
+              "id": "vRIYECoAUb0",
+              "title": "Polisakkaritler | 9. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri",
+              "url": "https://www.youtube.com/watch?v=vRIYECoAUb0",
+              "thumbnail": "https://i.ytimg.com/vi/vRIYECoAUb0/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
+            },
+            {
+              "id": "b1zPEJzMmH4",
+              "title": "Monosakkaritler ve Disakkaritler | 9. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri | Biosem",
+              "url": "https://www.youtube.com/watch?v=b1zPEJzMmH4",
+              "thumbnail": "https://i.ytimg.com/vi/b1zPEJzMmH4/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
+            },
             {
               "id": "-FWdm2VNuzw",
               "title": "Mineraller ve Özellikleri | 9. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri | Biosem",
@@ -5262,6 +5276,20 @@
       ],
       "videos": [
         {
+          "id": "vRIYECoAUb0",
+          "title": "Polisakkaritler | 9. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri",
+          "url": "https://www.youtube.com/watch?v=vRIYECoAUb0",
+          "thumbnail": "https://i.ytimg.com/vi/vRIYECoAUb0/hqdefault.jpg",
+          "channel": "Biosem"
+        },
+        {
+          "id": "b1zPEJzMmH4",
+          "title": "Monosakkaritler ve Disakkaritler | 9. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri | Biosem",
+          "url": "https://www.youtube.com/watch?v=b1zPEJzMmH4",
+          "thumbnail": "https://i.ytimg.com/vi/b1zPEJzMmH4/hqdefault.jpg",
+          "channel": "Biosem"
+        },
+        {
           "id": "-FWdm2VNuzw",
           "title": "Mineraller ve Özellikleri | 9. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri | Biosem",
           "url": "https://www.youtube.com/watch?v=-FWdm2VNuzw",
@@ -5330,23 +5358,9 @@
           "url": "https://www.youtube.com/watch?v=Ny4f5dIDat8",
           "thumbnail": "https://i.ytimg.com/vi/Ny4f5dIDat8/hqdefault.jpg",
           "channel": "Biosem"
-        },
-        {
-          "id": "RTWKJqqqhMk",
-          "title": "Bilim Etiği | 9. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri | Biosem",
-          "url": "https://www.youtube.com/watch?v=RTWKJqqqhMk",
-          "thumbnail": "https://i.ytimg.com/vi/RTWKJqqqhMk/hqdefault.jpg",
-          "channel": "Biosem"
-        },
-        {
-          "id": "CR1JbFtBffw",
-          "title": "Bilimsel Yöntem ve Değişkenler | 9. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri | Biosem",
-          "url": "https://www.youtube.com/watch?v=CR1JbFtBffw",
-          "thumbnail": "https://i.ytimg.com/vi/CR1JbFtBffw/hqdefault.jpg",
-          "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-18T08:49:59.832Z"
+      "refreshedAt": "2026-12-19T08:37:30.112Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -5358,7 +5372,7 @@
         "Fizik"
       ],
       "archiveIndex": "media/my-teachers/ozcan-aykin/index.json",
-      "videoCount": 653,
+      "videoCount": 654,
       "playlistCount": 15,
       "archiveComplete": true,
       "playlists": [
@@ -7456,8 +7470,15 @@
           "id": "PLPE6-HUVww5A",
           "title": "2028 TYT Fizik Kampı - Maarif Model 1. Aşama",
           "url": "https://www.youtube.com/playlist?list=PLPE6-HUVww5A",
-          "videoCount": 5,
+          "videoCount": 6,
           "videos": [
+            {
+              "id": "KU6Ju2K1F98",
+              "title": "Vektörler | Kuvvet ve Hareket | 2028 1. Oturum Maarif Fizik Kampı",
+              "url": "https://www.youtube.com/watch?v=KU6Ju2K1F98",
+              "thumbnail": "https://i.ytimg.com/vi/KU6Ju2K1F98/hqdefault.jpg",
+              "channel": "Özcan Aykın FİZİK"
+            },
             {
               "id": "tFBYzObgdMo",
               "title": "Temel, Türetilmiş ve Skaler, Vektörel Nicelikler | Kuvvet ve Hareket | 2028 1. Oturum Maarif Fizik",
@@ -8524,6 +8545,13 @@
       ],
       "videos": [
         {
+          "id": "KU6Ju2K1F98",
+          "title": "Vektörler | Kuvvet ve Hareket | 2028 1. Oturum Maarif Fizik Kampı",
+          "url": "https://www.youtube.com/watch?v=KU6Ju2K1F98",
+          "thumbnail": "https://i.ytimg.com/vi/KU6Ju2K1F98/hqdefault.jpg",
+          "channel": "Özcan Aykın"
+        },
+        {
           "id": "tFBYzObgdMo",
           "title": "Temel, Türetilmiş ve Skaler, Vektörel Nicelikler | Kuvvet ve Hareket | 2028 1. Oturum Maarif Fizik",
           "url": "https://www.youtube.com/watch?v=tFBYzObgdMo",
@@ -8599,16 +8627,9 @@
           "url": "https://www.youtube.com/watch?v=23q1UGRsfd0",
           "thumbnail": "https://i.ytimg.com/vi/23q1UGRsfd0/hqdefault.jpg",
           "channel": "Özcan Aykın"
-        },
-        {
-          "id": "3EY7-fO51KA",
-          "title": "Deneme - 30 | TYT Fizik 30 Deneme | 2026",
-          "url": "https://www.youtube.com/watch?v=3EY7-fO51KA",
-          "thumbnail": "https://i.ytimg.com/vi/3EY7-fO51KA/hqdefault.jpg",
-          "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-18T08:50:11.476Z"
+      "refreshedAt": "2026-12-19T08:37:42.956Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -8621,8 +8642,8 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/kadir-gumus/index.json",
-      "videoCount": 263,
-      "playlistCount": 28,
+      "videoCount": 264,
+      "playlistCount": 29,
       "archiveComplete": true,
       "playlists": [
         {
@@ -9078,6 +9099,22 @@
           "contentComplete": true
         },
         {
+          "id": "PLafaoiA9RwWY",
+          "title": "10 GÜNDE TYT KAMPI - YANKI (Kadir GÜMÜŞ)",
+          "url": "https://www.youtube.com/playlist?list=PLafaoiA9RwWY",
+          "videoCount": 1,
+          "videos": [
+            {
+              "id": "8e__mIp0K3o",
+              "title": "1. GÜN - SES BİLGİSİ - YANKI TYT KAMPI - (Kadir GÜMÜŞ) (Ücretsiz PDF)",
+              "url": "https://www.youtube.com/watch?v=8e__mIp0K3o",
+              "thumbnail": "https://i.ytimg.com/vi/8e__mIp0K3o/hqdefault.jpg",
+              "channel": "Kadir Gümüş"
+            }
+          ],
+          "contentComplete": true
+        },
+        {
           "id": "PLWx1W4sgXiFE",
           "title": "1. DÖNEM 1. YAZILI - FULL TEKRAR (9-10-11)",
           "url": "https://www.youtube.com/playlist?list=PLWx1W4sgXiFE",
@@ -9359,39 +9396,16 @@
             }
           ],
           "contentComplete": true
-        },
-        {
-          "id": "PLFZHFK4ME0HY",
-          "title": "1. DÖNEM 1. YAZILILAR (2027) (9-10-11. SINIFLAR)",
-          "url": "https://www.youtube.com/playlist?list=PLFZHFK4ME0HY",
-          "videoCount": 3,
-          "videos": [
-            {
-              "id": "Zc65IjkVCxg",
-              "title": "10. SINIF - TÜRKÇE- MAARİF 1. DÖNEM 1. YAZILI - OYSS (Kadir GÜMÜŞ) - TÜRKİYE GENELİ",
-              "url": "https://www.youtube.com/watch?v=Zc65IjkVCxg",
-              "thumbnail": "https://i.ytimg.com/vi/Zc65IjkVCxg/hqdefault.jpg",
-              "channel": "Kadir Gümüş"
-            },
-            {
-              "id": "1ZOln3nhcuU",
-              "title": "11. SINIF - TÜRKÇE- MAARİF 1. DÖNEM 1. YAZILI - OYSS (Kadir GÜMÜŞ)",
-              "url": "https://www.youtube.com/watch?v=1ZOln3nhcuU",
-              "thumbnail": "https://i.ytimg.com/vi/1ZOln3nhcuU/hqdefault.jpg",
-              "channel": "Kadir Gümüş"
-            },
-            {
-              "id": "_ZzpAtuH6nk",
-              "title": "9. SINIF - TÜRKÇE- MAARİF 1. DÖNEM 1. YAZILI - OYSS (Kadir GÜMÜŞ)",
-              "url": "https://www.youtube.com/watch?v=_ZzpAtuH6nk",
-              "thumbnail": "https://i.ytimg.com/vi/_ZzpAtuH6nk/hqdefault.jpg",
-              "channel": "Kadir Gümüş"
-            }
-          ],
-          "contentComplete": true
         }
       ],
       "videos": [
+        {
+          "id": "8e__mIp0K3o",
+          "title": "1. GÜN - SES BİLGİSİ - YANKI TYT KAMPI - (Kadir GÜMÜŞ) (Ücretsiz PDF)",
+          "url": "https://www.youtube.com/watch?v=8e__mIp0K3o",
+          "thumbnail": "https://i.ytimg.com/vi/8e__mIp0K3o/hqdefault.jpg",
+          "channel": "Kadir Gümüş"
+        },
         {
           "id": "cyHiPSm2AKA",
           "title": "11 yıllık yolculuğa VEDA… Benim Hocam’a VEDA!.. ARTIK BU KANALDAYIZ.",
@@ -9468,16 +9482,9 @@
           "url": "https://www.youtube.com/watch?v=8nguIMLqQ48",
           "thumbnail": "https://i.ytimg.com/vi/8nguIMLqQ48/hqdefault.jpg",
           "channel": "Kadir Gümüş"
-        },
-        {
-          "id": "x29RpYlr2QY",
-          "title": "10. Söz Sanatları (9. Sınıf 1. Tema) KADİR GÜMÜŞ",
-          "url": "https://www.youtube.com/watch?v=x29RpYlr2QY",
-          "thumbnail": "https://i.ytimg.com/vi/x29RpYlr2QY/hqdefault.jpg",
-          "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-18T08:50:19.661Z"
+      "refreshedAt": "2026-12-19T08:37:51.813Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10306,7 +10313,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-18T08:50:21.781Z"
+      "refreshedAt": "2026-12-19T08:37:54.193Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10330,17 +10337,17 @@
           "videoCount": 2,
           "videos": [
             {
-              "id": "AQHPBdcuoVA",
-              "title": "Sürprizli Video: 15 Günde AYT EDEBİYAT Bitirme Kampı 2027",
-              "url": "https://www.youtube.com/watch?v=AQHPBdcuoVA",
-              "thumbnail": "https://i.ytimg.com/vi/AQHPBdcuoVA/hqdefault.jpg",
-              "channel": "Deniz Hoca"
-            },
-            {
               "id": "cJbaNNYfY7I",
               "title": "1.Gün: EDEBİYATA GİRİŞ / METİN TÜRLERİ / 15 Günde AYT Edebiyat Kampı 2027",
               "url": "https://www.youtube.com/watch?v=cJbaNNYfY7I",
               "thumbnail": "https://i.ytimg.com/vi/cJbaNNYfY7I/hqdefault.jpg",
+              "channel": "Deniz Hoca"
+            },
+            {
+              "id": "AQHPBdcuoVA",
+              "title": "Sürprizli Video: 15 Günde AYT EDEBİYAT Bitirme Kampı 2027",
+              "url": "https://www.youtube.com/watch?v=AQHPBdcuoVA",
+              "thumbnail": "https://i.ytimg.com/vi/AQHPBdcuoVA/hqdefault.jpg",
               "channel": "Deniz Hoca"
             }
           ],
@@ -11154,7 +11161,7 @@
           "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-18T08:50:58.175Z"
+      "refreshedAt": "2026-12-19T08:38:32.755Z"
     }
   }
 }
