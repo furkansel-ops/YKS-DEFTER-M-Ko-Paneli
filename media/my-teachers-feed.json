@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-19T08:38:32.760Z",
+  "generatedAt": "2026-12-20T08:51:26.485Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -1586,7 +1586,7 @@
           "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-19T08:31:23.577Z"
+      "refreshedAt": "2026-12-20T08:43:48.277Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -2546,7 +2546,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-19T08:36:42.831Z"
+      "refreshedAt": "2026-12-20T08:49:21.413Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -4093,7 +4093,7 @@
           "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-19T08:37:19.733Z"
+      "refreshedAt": "2026-12-20T08:50:03.518Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -4105,7 +4105,7 @@
         "Biyoloji"
       ],
       "archiveIndex": "media/my-teachers/biosem/index.json",
-      "videoCount": 485,
+      "videoCount": 488,
       "playlistCount": 16,
       "archiveComplete": true,
       "playlists": [
@@ -4754,8 +4754,29 @@
           "id": "PLMkKvY88diDE",
           "title": "10. SINIF Maarif Model 2027 | MEB | BİYOLOJİ",
           "url": "https://www.youtube.com/playlist?list=PLMkKvY88diDE",
-          "videoCount": 8,
+          "videoCount": 11,
           "videos": [
+            {
+              "id": "4ew6SDqAKfU",
+              "title": "İnsanda Sindirim-1: Ağız, Tükürük Bezleri, Yutak ve Yemek Borusu | 10. Sınıf Biyoloji Konu Anlatımı",
+              "url": "https://www.youtube.com/watch?v=4ew6SDqAKfU",
+              "thumbnail": "https://i.ytimg.com/vi/4ew6SDqAKfU/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
+            },
+            {
+              "id": "OGp6BxLin44",
+              "title": "Canlılarda Sindirim Yapıları | 10. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri | Biosem",
+              "url": "https://www.youtube.com/watch?v=OGp6BxLin44",
+              "thumbnail": "https://i.ytimg.com/vi/OGp6BxLin44/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
+            },
+            {
+              "id": "Z-fAD3xMSJw",
+              "title": "Sindirim Çeşitleri: Mekanik ve Kimyasal | 10. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri",
+              "url": "https://www.youtube.com/watch?v=Z-fAD3xMSJw",
+              "thumbnail": "https://i.ytimg.com/vi/Z-fAD3xMSJw/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
+            },
             {
               "id": "UUsD9WLOk0w",
               "title": "10. Sınıf 1. Dönem 1. Yazılı Provaları | Tüm Senaryolar",
@@ -5276,6 +5297,27 @@
       ],
       "videos": [
         {
+          "id": "4ew6SDqAKfU",
+          "title": "İnsanda Sindirim-1: Ağız, Tükürük Bezleri, Yutak ve Yemek Borusu | 10. Sınıf Biyoloji Konu Anlatımı",
+          "url": "https://www.youtube.com/watch?v=4ew6SDqAKfU",
+          "thumbnail": "https://i.ytimg.com/vi/4ew6SDqAKfU/hqdefault.jpg",
+          "channel": "Biosem"
+        },
+        {
+          "id": "OGp6BxLin44",
+          "title": "Canlılarda Sindirim Yapıları | 10. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri | Biosem",
+          "url": "https://www.youtube.com/watch?v=OGp6BxLin44",
+          "thumbnail": "https://i.ytimg.com/vi/OGp6BxLin44/hqdefault.jpg",
+          "channel": "Biosem"
+        },
+        {
+          "id": "Z-fAD3xMSJw",
+          "title": "Sindirim Çeşitleri: Mekanik ve Kimyasal | 10. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri",
+          "url": "https://www.youtube.com/watch?v=Z-fAD3xMSJw",
+          "thumbnail": "https://i.ytimg.com/vi/Z-fAD3xMSJw/hqdefault.jpg",
+          "channel": "Biosem"
+        },
+        {
           "id": "vRIYECoAUb0",
           "title": "Polisakkaritler | 9. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri",
           "url": "https://www.youtube.com/watch?v=vRIYECoAUb0",
@@ -5337,30 +5379,9 @@
           "url": "https://www.youtube.com/watch?v=Gezsr1bV8uE",
           "thumbnail": "https://i.ytimg.com/vi/Gezsr1bV8uE/hqdefault.jpg",
           "channel": "Biosem"
-        },
-        {
-          "id": "qsES0yYmA3s",
-          "title": "11.sınıf Biyoloji 1.dönem 1.yazılı Full Tekrar | Maarif Model | Dosia Materyalleri | Biosem",
-          "url": "https://www.youtube.com/watch?v=qsES0yYmA3s",
-          "thumbnail": "https://i.ytimg.com/vi/qsES0yYmA3s/hqdefault.jpg",
-          "channel": "Biosem"
-        },
-        {
-          "id": "gqNp3JRVRCE",
-          "title": "Virüsler: Canlı mı Cansız mı? Yapı ve Çoğalma | 9. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri",
-          "url": "https://www.youtube.com/watch?v=gqNp3JRVRCE",
-          "thumbnail": "https://i.ytimg.com/vi/gqNp3JRVRCE/hqdefault.jpg",
-          "channel": "Biosem"
-        },
-        {
-          "id": "Ny4f5dIDat8",
-          "title": "Canlıların Ortak Özellikleri | 9. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri | Biosem",
-          "url": "https://www.youtube.com/watch?v=Ny4f5dIDat8",
-          "thumbnail": "https://i.ytimg.com/vi/Ny4f5dIDat8/hqdefault.jpg",
-          "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-19T08:37:30.112Z"
+      "refreshedAt": "2026-12-20T08:50:15.592Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -8629,7 +8650,7 @@
           "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-19T08:37:42.956Z"
+      "refreshedAt": "2026-12-20T08:50:29.635Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -8642,7 +8663,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/kadir-gumus/index.json",
-      "videoCount": 264,
+      "videoCount": 266,
       "playlistCount": 29,
       "archiveComplete": true,
       "playlists": [
@@ -9102,13 +9123,27 @@
           "id": "PLafaoiA9RwWY",
           "title": "10 GÜNDE TYT KAMPI - YANKI (Kadir GÜMÜŞ)",
           "url": "https://www.youtube.com/playlist?list=PLafaoiA9RwWY",
-          "videoCount": 1,
+          "videoCount": 3,
           "videos": [
+            {
+              "id": "IV51N42N8Y4",
+              "title": "2. GÜN - YAZIM KURALLARI- YANKI TYT KAMPI - (Kadir GÜMÜŞ) (Ücretsiz PDF)",
+              "url": "https://www.youtube.com/watch?v=IV51N42N8Y4",
+              "thumbnail": "https://i.ytimg.com/vi/IV51N42N8Y4/hqdefault.jpg",
+              "channel": "Kadir Gümüş"
+            },
             {
               "id": "8e__mIp0K3o",
               "title": "1. GÜN - SES BİLGİSİ - YANKI TYT KAMPI - (Kadir GÜMÜŞ) (Ücretsiz PDF)",
               "url": "https://www.youtube.com/watch?v=8e__mIp0K3o",
               "thumbnail": "https://i.ytimg.com/vi/8e__mIp0K3o/hqdefault.jpg",
+              "channel": "Kadir Gümüş"
+            },
+            {
+              "id": "INeTSSReTRg",
+              "title": "3. GÜN - NOKTALAMA İŞARETLERİ- YANKI TYT KAMPI - (Kadir GÜMÜŞ) (Ücretsiz PDF)",
+              "url": "https://www.youtube.com/watch?v=INeTSSReTRg",
+              "thumbnail": "https://i.ytimg.com/vi/INeTSSReTRg/hqdefault.jpg",
               "channel": "Kadir Gümüş"
             }
           ],
@@ -9400,6 +9435,20 @@
       ],
       "videos": [
         {
+          "id": "INeTSSReTRg",
+          "title": "3. GÜN - NOKTALAMA İŞARETLERİ- YANKI TYT KAMPI - (Kadir GÜMÜŞ) (Ücretsiz PDF)",
+          "url": "https://www.youtube.com/watch?v=INeTSSReTRg",
+          "thumbnail": "https://i.ytimg.com/vi/INeTSSReTRg/hqdefault.jpg",
+          "channel": "Kadir Gümüş"
+        },
+        {
+          "id": "IV51N42N8Y4",
+          "title": "2. GÜN - YAZIM KURALLARI- YANKI TYT KAMPI - (Kadir GÜMÜŞ) (Ücretsiz PDF)",
+          "url": "https://www.youtube.com/watch?v=IV51N42N8Y4",
+          "thumbnail": "https://i.ytimg.com/vi/IV51N42N8Y4/hqdefault.jpg",
+          "channel": "Kadir Gümüş"
+        },
+        {
           "id": "8e__mIp0K3o",
           "title": "1. GÜN - SES BİLGİSİ - YANKI TYT KAMPI - (Kadir GÜMÜŞ) (Ücretsiz PDF)",
           "url": "https://www.youtube.com/watch?v=8e__mIp0K3o",
@@ -9468,23 +9517,9 @@
           "url": "https://www.youtube.com/watch?v=M0zyiXlmjkE",
           "thumbnail": "https://i.ytimg.com/vi/M0zyiXlmjkE/hqdefault.jpg",
           "channel": "Kadir Gümüş"
-        },
-        {
-          "id": "cg2gWnZugvc",
-          "title": "11. Ses Bilgisi (9. Sınıf 1. Tema) KADİR GÜMÜŞ",
-          "url": "https://www.youtube.com/watch?v=cg2gWnZugvc",
-          "thumbnail": "https://i.ytimg.com/vi/cg2gWnZugvc/hqdefault.jpg",
-          "channel": "Kadir Gümüş"
-        },
-        {
-          "id": "8nguIMLqQ48",
-          "title": "6. Anonim Halk Edebiyatı (Mani, Türkü...) (10. Sınıf 1. Tema) KADİR GÜMÜŞ",
-          "url": "https://www.youtube.com/watch?v=8nguIMLqQ48",
-          "thumbnail": "https://i.ytimg.com/vi/8nguIMLqQ48/hqdefault.jpg",
-          "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-19T08:37:51.813Z"
+      "refreshedAt": "2026-12-20T08:50:39.605Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10313,7 +10348,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-19T08:37:54.193Z"
+      "refreshedAt": "2026-12-20T08:50:42.246Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -11161,7 +11196,7 @@
           "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-19T08:38:32.755Z"
+      "refreshedAt": "2026-12-20T08:51:26.479Z"
     }
   }
 }
