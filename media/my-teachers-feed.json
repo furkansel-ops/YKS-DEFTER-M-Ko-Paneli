@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-21T09:43:26.690Z",
+  "generatedAt": "2026-12-22T09:37:34.112Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -1586,7 +1586,7 @@
           "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-21T09:36:45.576Z"
+      "refreshedAt": "2026-12-22T09:30:55.054Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -2546,7 +2546,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-21T09:41:51.061Z"
+      "refreshedAt": "2026-12-22T09:35:58.831Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -3108,21 +3108,21 @@
             },
             {
               "id": "HZP9Za-2zuM",
-              "title": "YouTube videosu",
+              "title": "10. Sınıf Kimya 18. Ders | Charles, Gay-Lussac ve Avogadro Yasaları | Gazlar | Maarif Modeli",
               "url": "https://www.youtube.com/watch?v=HZP9Za-2zuM",
               "thumbnail": "https://i.ytimg.com/vi/HZP9Za-2zuM/hqdefault.jpg",
               "channel": "Ferrum"
             },
             {
               "id": "mVY_Zq3SDTc",
-              "title": "YouTube videosu",
+              "title": "10. Sınıf Kimya 19. Ders | İdeal Gaz Denklemi ve Gerçek Gazlar | Gazlar | Maarif Modeli",
               "url": "https://www.youtube.com/watch?v=mVY_Zq3SDTc",
               "thumbnail": "https://i.ytimg.com/vi/mVY_Zq3SDTc/hqdefault.jpg",
               "channel": "Ferrum"
             },
             {
               "id": "O-nH19_DCb4",
-              "title": "YouTube videosu",
+              "title": "10. Sınıf Kimya 20. Ders | Difüzyon ve Efüzyon | Graham Yasası | Gazlar | Maarif Modeli",
               "url": "https://www.youtube.com/watch?v=O-nH19_DCb4",
               "thumbnail": "https://i.ytimg.com/vi/O-nH19_DCb4/hqdefault.jpg",
               "channel": "Ferrum"
@@ -4037,6 +4037,27 @@
       ],
       "videos": [
         {
+          "id": "O-nH19_DCb4",
+          "title": "10. Sınıf Kimya 20. Ders | Difüzyon ve Efüzyon | Graham Yasası | Gazlar | Maarif Modeli",
+          "url": "https://www.youtube.com/watch?v=O-nH19_DCb4",
+          "thumbnail": "https://i.ytimg.com/vi/O-nH19_DCb4/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
+          "id": "mVY_Zq3SDTc",
+          "title": "10. Sınıf Kimya 19. Ders | İdeal Gaz Denklemi ve Gerçek Gazlar | Gazlar | Maarif Modeli",
+          "url": "https://www.youtube.com/watch?v=mVY_Zq3SDTc",
+          "thumbnail": "https://i.ytimg.com/vi/mVY_Zq3SDTc/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
+          "id": "HZP9Za-2zuM",
+          "title": "10. Sınıf Kimya 18. Ders | Charles, Gay-Lussac ve Avogadro Yasaları | Gazlar | Maarif Modeli",
+          "url": "https://www.youtube.com/watch?v=HZP9Za-2zuM",
+          "thumbnail": "https://i.ytimg.com/vi/HZP9Za-2zuM/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
           "id": "d9G2SJoFS0w",
           "title": "10. Sınıf Kimya 17. Ders | Boyle Yasası: Basınç–Hacim İlişkisi | Gazlar | MAARİF",
           "url": "https://www.youtube.com/watch?v=d9G2SJoFS0w",
@@ -4098,30 +4119,9 @@
           "url": "https://www.youtube.com/watch?v=RPPXpFS3Px8",
           "thumbnail": "https://i.ytimg.com/vi/RPPXpFS3Px8/hqdefault.jpg",
           "channel": "Ferrum"
-        },
-        {
-          "id": "Iy1nAU9UPgg",
-          "title": "11. Sınıf Kimya 17. Ders | Fiziksel ve Kimyasal Denge | Homojen ve Heterojen Denge | MAARİF",
-          "url": "https://www.youtube.com/watch?v=Iy1nAU9UPgg",
-          "thumbnail": "https://i.ytimg.com/vi/Iy1nAU9UPgg/hqdefault.jpg",
-          "channel": "Ferrum"
-        },
-        {
-          "id": "rZ4ndSMCwdU",
-          "title": "11. Sınıf Kimya 16. Ders | Tersinir ve Tersinmez Tepkimeler | Kimyasal Dengeye Giriş | MAARİF",
-          "url": "https://www.youtube.com/watch?v=rZ4ndSMCwdU",
-          "thumbnail": "https://i.ytimg.com/vi/rZ4ndSMCwdU/hqdefault.jpg",
-          "channel": "Ferrum"
-        },
-        {
-          "id": "v-btvqRqi_k",
-          "title": "9. Sınıf Kimya 17. Ders | Elektronegatiflik ve Kısmi Yükler | Periyodik Özellikler | MAARİF",
-          "url": "https://www.youtube.com/watch?v=v-btvqRqi_k",
-          "thumbnail": "https://i.ytimg.com/vi/v-btvqRqi_k/hqdefault.jpg",
-          "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-21T09:42:22.979Z"
+      "refreshedAt": "2026-12-22T09:36:30.922Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -5430,7 +5430,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-21T09:42:31.829Z"
+      "refreshedAt": "2026-12-22T09:36:39.948Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -5442,7 +5442,7 @@
         "Fizik"
       ],
       "archiveIndex": "media/my-teachers/ozcan-aykin/index.json",
-      "videoCount": 654,
+      "videoCount": 655,
       "playlistCount": 15,
       "archiveComplete": true,
       "playlists": [
@@ -7540,34 +7540,13 @@
           "id": "PLPE6-HUVww5A",
           "title": "2028 TYT Fizik Kampı - Maarif Model 1. Aşama",
           "url": "https://www.youtube.com/playlist?list=PLPE6-HUVww5A",
-          "videoCount": 6,
+          "videoCount": 7,
           "videos": [
             {
-              "id": "KU6Ju2K1F98",
-              "title": "Vektörler | Kuvvet ve Hareket | 2028 1. Oturum Maarif Fizik Kampı",
-              "url": "https://www.youtube.com/watch?v=KU6Ju2K1F98",
-              "thumbnail": "https://i.ytimg.com/vi/KU6Ju2K1F98/hqdefault.jpg",
-              "channel": "Özcan Aykın FİZİK"
-            },
-            {
-              "id": "tFBYzObgdMo",
-              "title": "Temel, Türetilmiş ve Skaler, Vektörel Nicelikler | Kuvvet ve Hareket | 2028 1. Oturum Maarif Fizik",
-              "url": "https://www.youtube.com/watch?v=tFBYzObgdMo",
-              "thumbnail": "https://i.ytimg.com/vi/tFBYzObgdMo/hqdefault.jpg",
-              "channel": "Özcan Aykın FİZİK"
-            },
-            {
-              "id": "D4KGie69St4",
-              "title": "Bağlam Temelli Soru Çözümü | Fizik Bilimi ve Kariyer Keşfi | 2028 1. Oturum Maarif Fizik Kampı",
-              "url": "https://www.youtube.com/watch?v=D4KGie69St4",
-              "thumbnail": "https://i.ytimg.com/vi/D4KGie69St4/hqdefault.jpg",
-              "channel": "Özcan Aykın FİZİK"
-            },
-            {
-              "id": "VpBMLrZu7ag",
-              "title": "Fizik Bilimine Yön Verenler | Fizik Bilimi ve Kariyer Keşfi | 2028 1. Oturum Maarif Fizik Kampı",
-              "url": "https://www.youtube.com/watch?v=VpBMLrZu7ag",
-              "thumbnail": "https://i.ytimg.com/vi/VpBMLrZu7ag/hqdefault.jpg",
+              "id": "oFL9jS2XNKA",
+              "title": "2028 Maarif Model Fizik Kampı | Başlıyoruz! | 1. Aşama (9. ve 10. Sınıf) Kitap Tanıtımı",
+              "url": "https://www.youtube.com/watch?v=oFL9jS2XNKA",
+              "thumbnail": "https://i.ytimg.com/vi/oFL9jS2XNKA/hqdefault.jpg",
               "channel": "Özcan Aykın FİZİK"
             },
             {
@@ -7578,10 +7557,38 @@
               "channel": "Özcan Aykın FİZİK"
             },
             {
-              "id": "oFL9jS2XNKA",
-              "title": "2028 Maarif Model Fizik Kampı | Başlıyoruz! | 1. Aşama (9. ve 10. Sınıf) Kitap Tanıtımı",
-              "url": "https://www.youtube.com/watch?v=oFL9jS2XNKA",
-              "thumbnail": "https://i.ytimg.com/vi/oFL9jS2XNKA/hqdefault.jpg",
+              "id": "VpBMLrZu7ag",
+              "title": "Fizik Bilimine Yön Verenler | Fizik Bilimi ve Kariyer Keşfi | 2028 1. Oturum Maarif Fizik Kampı",
+              "url": "https://www.youtube.com/watch?v=VpBMLrZu7ag",
+              "thumbnail": "https://i.ytimg.com/vi/VpBMLrZu7ag/hqdefault.jpg",
+              "channel": "Özcan Aykın FİZİK"
+            },
+            {
+              "id": "D4KGie69St4",
+              "title": "Bağlam Temelli Soru Çözümü | Fizik Bilimi ve Kariyer Keşfi | 2028 1. Oturum Maarif Fizik Kampı",
+              "url": "https://www.youtube.com/watch?v=D4KGie69St4",
+              "thumbnail": "https://i.ytimg.com/vi/D4KGie69St4/hqdefault.jpg",
+              "channel": "Özcan Aykın FİZİK"
+            },
+            {
+              "id": "tFBYzObgdMo",
+              "title": "Temel, Türetilmiş ve Skaler, Vektörel Nicelikler | Kuvvet ve Hareket | 2028 1. Oturum Maarif Fizik",
+              "url": "https://www.youtube.com/watch?v=tFBYzObgdMo",
+              "thumbnail": "https://i.ytimg.com/vi/tFBYzObgdMo/hqdefault.jpg",
+              "channel": "Özcan Aykın FİZİK"
+            },
+            {
+              "id": "KU6Ju2K1F98",
+              "title": "Vektörler | Kuvvet ve Hareket | 2028 1. Oturum Maarif Fizik Kampı",
+              "url": "https://www.youtube.com/watch?v=KU6Ju2K1F98",
+              "thumbnail": "https://i.ytimg.com/vi/KU6Ju2K1F98/hqdefault.jpg",
+              "channel": "Özcan Aykın FİZİK"
+            },
+            {
+              "id": "8sM5Krs8g6Q",
+              "title": "Vektörler - 2 | Kuvvet ve Hareket | 2028 1. Oturum Maarif Fizik Kampı",
+              "url": "https://www.youtube.com/watch?v=8sM5Krs8g6Q",
+              "thumbnail": "https://i.ytimg.com/vi/8sM5Krs8g6Q/hqdefault.jpg",
               "channel": "Özcan Aykın FİZİK"
             }
           ],
@@ -8615,6 +8622,13 @@
       ],
       "videos": [
         {
+          "id": "8sM5Krs8g6Q",
+          "title": "Vektörler - 2 | Kuvvet ve Hareket | 2028 1. Oturum Maarif Fizik Kampı",
+          "url": "https://www.youtube.com/watch?v=8sM5Krs8g6Q",
+          "thumbnail": "https://i.ytimg.com/vi/8sM5Krs8g6Q/hqdefault.jpg",
+          "channel": "Özcan Aykın"
+        },
+        {
           "id": "KU6Ju2K1F98",
           "title": "Vektörler | Kuvvet ve Hareket | 2028 1. Oturum Maarif Fizik Kampı",
           "url": "https://www.youtube.com/watch?v=KU6Ju2K1F98",
@@ -8690,16 +8704,9 @@
           "url": "https://www.youtube.com/watch?v=nHem_usmE9Q",
           "thumbnail": "https://i.ytimg.com/vi/nHem_usmE9Q/hqdefault.jpg",
           "channel": "Özcan Aykın"
-        },
-        {
-          "id": "23q1UGRsfd0",
-          "title": "Deneme - 10 | AYT Fizik 14 Deneme | 2026",
-          "url": "https://www.youtube.com/watch?v=23q1UGRsfd0",
-          "thumbnail": "https://i.ytimg.com/vi/23q1UGRsfd0/hqdefault.jpg",
-          "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-21T09:42:41.993Z"
+      "refreshedAt": "2026-12-22T09:36:50.422Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9189,17 +9196,17 @@
               "channel": "Kadir Gümüş"
             },
             {
-              "id": "INeTSSReTRg",
-              "title": "3. GÜN - NOKTALAMA İŞARETLERİ- YANKI TYT KAMPI - (Kadir GÜMÜŞ) (Ücretsiz PDF)",
-              "url": "https://www.youtube.com/watch?v=INeTSSReTRg",
-              "thumbnail": "https://i.ytimg.com/vi/INeTSSReTRg/hqdefault.jpg",
-              "channel": "Kadir Gümüş"
-            },
-            {
               "id": "kIppd9MhE9w",
               "title": "TYT Sözcükte Yapı Tek Videoda + PDF | Yankı Kampı 4. Gün | Kadir Gümüş",
               "url": "https://www.youtube.com/watch?v=kIppd9MhE9w",
               "thumbnail": "https://i.ytimg.com/vi/kIppd9MhE9w/hqdefault.jpg",
+              "channel": "Kadir Gümüş"
+            },
+            {
+              "id": "INeTSSReTRg",
+              "title": "3. GÜN - NOKTALAMA İŞARETLERİ- YANKI TYT KAMPI - (Kadir GÜMÜŞ) (Ücretsiz PDF)",
+              "url": "https://www.youtube.com/watch?v=INeTSSReTRg",
+              "thumbnail": "https://i.ytimg.com/vi/INeTSSReTRg/hqdefault.jpg",
               "channel": "Kadir Gümüş"
             },
             {
@@ -9582,7 +9589,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-21T09:42:52.149Z"
+      "refreshedAt": "2026-12-22T09:36:58.083Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10411,7 +10418,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-21T09:42:54.279Z"
+      "refreshedAt": "2026-12-22T09:37:00.078Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10424,7 +10431,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2352,
+      "videoCount": 2354,
       "playlistCount": 78,
       "archiveComplete": true,
       "playlists": [
@@ -10435,8 +10442,15 @@
           "videoCount": 4,
           "videos": [
             {
+              "id": "_0pV5XGsPyM",
+              "title": "SÖZ SANATLARI - EDEBİ AKIMLAR +2 NET / 15 Günde AYT Edebiyat Kampı 2027 / 3.Gün",
+              "url": "https://www.youtube.com/watch?v=_0pV5XGsPyM",
+              "thumbnail": "https://i.ytimg.com/vi/_0pV5XGsPyM/hqdefault.jpg",
+              "channel": "Deniz Hoca"
+            },
+            {
               "id": "LdArbCSXGH8",
-              "title": "ŞİİR BİLGİSİ / 15 Günde AYT Edebiyat Kampı 2027 / 2.Gün",
+              "title": "ŞİİR BİLGİSİ KONU ANLATIMI / 15 Günde AYT Edebiyat Kampı 2027 / 2.Gün",
               "url": "https://www.youtube.com/watch?v=LdArbCSXGH8",
               "thumbnail": "https://i.ytimg.com/vi/LdArbCSXGH8/hqdefault.jpg",
               "channel": "Deniz Hoca"
@@ -10453,13 +10467,6 @@
               "title": "Sürprizli Video: 15 Günde AYT EDEBİYAT Bitirme Kampı 2027",
               "url": "https://www.youtube.com/watch?v=AQHPBdcuoVA",
               "thumbnail": "https://i.ytimg.com/vi/AQHPBdcuoVA/hqdefault.jpg",
-              "channel": "Deniz Hoca"
-            },
-            {
-              "id": "_0pV5XGsPyM",
-              "title": "SÖZ SANATLARI - EDEBİ AKIMLAR +2 NET / 15 Günde AYT Edebiyat Kampı 2027 / 3.Gün",
-              "url": "https://www.youtube.com/watch?v=_0pV5XGsPyM",
-              "thumbnail": "https://i.ytimg.com/vi/_0pV5XGsPyM/hqdefault.jpg",
               "channel": "Deniz Hoca"
             }
           ],
@@ -11189,6 +11196,13 @@
       ],
       "videos": [
         {
+          "id": "Plb7qOs17TI",
+          "title": "11.Sınıf Sandığın Kadar Uzun Değil!!!",
+          "url": "https://www.youtube.com/watch?v=Plb7qOs17TI",
+          "thumbnail": "https://i.ytimg.com/vi/Plb7qOs17TI/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
           "id": "_0pV5XGsPyM",
           "title": "SÖZ SANATLARI - EDEBİ AKIMLAR +2 NET / 15 Günde AYT Edebiyat Kampı 2027 / 3.Gün",
           "url": "https://www.youtube.com/watch?v=_0pV5XGsPyM",
@@ -11204,7 +11218,7 @@
         },
         {
           "id": "LdArbCSXGH8",
-          "title": "ŞİİR BİLGİSİ / 15 Günde AYT Edebiyat Kampı 2027 / 2.Gün",
+          "title": "ŞİİR BİLGİSİ KONU ANLATIMI / 15 Günde AYT Edebiyat Kampı 2027 / 2.Gün",
           "url": "https://www.youtube.com/watch?v=LdArbCSXGH8",
           "thumbnail": "https://i.ytimg.com/vi/LdArbCSXGH8/hqdefault.jpg",
           "channel": "Deniz Hoca"
@@ -11264,16 +11278,9 @@
           "url": "https://www.youtube.com/watch?v=9MZC1S98KEI",
           "thumbnail": "https://i.ytimg.com/vi/9MZC1S98KEI/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "3m5BzMp250I",
-          "title": "Dil Bilgisi Nasıl Çalışılır? 10 Günde 7'de 7 Net Programı | TYT–KPSS",
-          "url": "https://www.youtube.com/watch?v=3m5BzMp250I",
-          "thumbnail": "https://i.ytimg.com/vi/3m5BzMp250I/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-21T09:43:26.680Z"
+      "refreshedAt": "2026-12-22T09:37:34.107Z"
     }
   }
 }
