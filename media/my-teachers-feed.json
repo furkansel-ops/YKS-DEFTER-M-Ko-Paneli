@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-22T09:37:34.112Z",
+  "generatedAt": "2026-12-23T09:10:55.380Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -1586,7 +1586,7 @@
           "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-22T09:30:55.054Z"
+      "refreshedAt": "2026-12-23T09:03:59.908Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -2546,7 +2546,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-22T09:35:58.831Z"
+      "refreshedAt": "2026-12-23T09:09:11.607Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -2558,7 +2558,7 @@
         "Kimya"
       ],
       "archiveIndex": "media/my-teachers/ferrum/index.json",
-      "videoCount": 1215,
+      "videoCount": 1216,
       "playlistCount": 114,
       "archiveComplete": true,
       "playlists": [
@@ -2722,8 +2722,15 @@
           "id": "PLTIdGhhzPaVQ",
           "title": "2028 MAARİF 1. Aşama(TYT) Kampı | Yeni Müfredat",
           "url": "https://www.youtube.com/playlist?list=PLTIdGhhzPaVQ",
-          "videoCount": 16,
+          "videoCount": 17,
           "videos": [
+            {
+              "id": "T4mUUTSbgEA",
+              "title": "9. Sınıf Kimya 18. Ders | Metalik Bağ | Elektron Denizi Modeli | Maarif",
+              "url": "https://www.youtube.com/watch?v=T4mUUTSbgEA",
+              "thumbnail": "https://i.ytimg.com/vi/T4mUUTSbgEA/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
             {
               "id": "v-btvqRqi_k",
               "title": "9. Sınıf Kimya 17. Ders | Elektronegatiflik ve Kısmi Yükler | Periyodik Özellikler | MAARİF",
@@ -2843,7 +2850,7 @@
           "id": "PLbNLh4XXuKso",
           "title": "9. Sınıf Maarif Kimya | Yeni Müfredat",
           "url": "https://www.youtube.com/playlist?list=PLbNLh4XXuKso",
-          "videoCount": 18,
+          "videoCount": 19,
           "videos": [
             {
               "id": "GPEn7YBf3Mw",
@@ -2969,6 +2976,13 @@
               "title": "9. Sınıf Kimya 17. Ders | Elektronegatiflik ve Kısmi Yükler | Periyodik Özellikler | MAARİF",
               "url": "https://www.youtube.com/watch?v=v-btvqRqi_k",
               "thumbnail": "https://i.ytimg.com/vi/v-btvqRqi_k/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "T4mUUTSbgEA",
+              "title": "9. Sınıf Kimya 18. Ders | Metalik Bağ | Elektron Denizi Modeli | Maarif",
+              "url": "https://www.youtube.com/watch?v=T4mUUTSbgEA",
+              "thumbnail": "https://i.ytimg.com/vi/T4mUUTSbgEA/hqdefault.jpg",
               "channel": "Ferrum"
             }
           ],
@@ -4037,6 +4051,13 @@
       ],
       "videos": [
         {
+          "id": "T4mUUTSbgEA",
+          "title": "9. Sınıf Kimya 18. Ders | Metalik Bağ | Elektron Denizi Modeli | Maarif",
+          "url": "https://www.youtube.com/watch?v=T4mUUTSbgEA",
+          "thumbnail": "https://i.ytimg.com/vi/T4mUUTSbgEA/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
           "id": "O-nH19_DCb4",
           "title": "10. Sınıf Kimya 20. Ders | Difüzyon ve Efüzyon | Graham Yasası | Gazlar | Maarif Modeli",
           "url": "https://www.youtube.com/watch?v=O-nH19_DCb4",
@@ -4112,16 +4133,9 @@
           "url": "https://www.youtube.com/watch?v=fPlWjHbOzb8",
           "thumbnail": "https://i.ytimg.com/vi/fPlWjHbOzb8/hqdefault.jpg",
           "channel": "Ferrum"
-        },
-        {
-          "id": "RPPXpFS3Px8",
-          "title": "11. Sınıf Kimya 18. Ders | Denge Sabiti (Kc) Yazma ve Hesaplama | Soru Çözümü | MAARİF",
-          "url": "https://www.youtube.com/watch?v=RPPXpFS3Px8",
-          "thumbnail": "https://i.ytimg.com/vi/RPPXpFS3Px8/hqdefault.jpg",
-          "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-22T09:36:30.922Z"
+      "refreshedAt": "2026-12-23T09:09:46.314Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -4133,7 +4147,7 @@
         "Biyoloji"
       ],
       "archiveIndex": "media/my-teachers/biosem/index.json",
-      "videoCount": 491,
+      "videoCount": 496,
       "playlistCount": 16,
       "archiveComplete": true,
       "playlists": [
@@ -4782,8 +4796,43 @@
           "id": "PLMkKvY88diDE",
           "title": "10. SINIF Maarif Model 2027 | MEB | BİYOLOJİ",
           "url": "https://www.youtube.com/playlist?list=PLMkKvY88diDE",
-          "videoCount": 14,
+          "videoCount": 19,
           "videos": [
+            {
+              "id": "_NduiSmGnfE",
+              "title": "Fermantasyon | Etil Alkol ve Laktik Asit Fermantasyonu | 10. Sınıf Biyoloji Konu Anlatımı",
+              "url": "https://www.youtube.com/watch?v=_NduiSmGnfE",
+              "thumbnail": "https://i.ytimg.com/vi/_NduiSmGnfE/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
+            },
+            {
+              "id": "tvWZP526YiM",
+              "title": "Besinlerin Solunuma Katılma Yolları | 10. Sınıf Biyoloji Konu Anlatımı | Dosia",
+              "url": "https://www.youtube.com/watch?v=tvWZP526YiM",
+              "thumbnail": "https://i.ytimg.com/vi/tvWZP526YiM/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
+            },
+            {
+              "id": "WhF7ucVrwu0",
+              "title": "ETS ve Oksijensiz Solunum | 10. Sınıf Biyoloji Konu Anlatımı",
+              "url": "https://www.youtube.com/watch?v=WhF7ucVrwu0",
+              "thumbnail": "https://i.ytimg.com/vi/WhF7ucVrwu0/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
+            },
+            {
+              "id": "R95byXEwGqM",
+              "title": "Glikoliz ve Krebs Döngüsü | Pirüvat Oksidasyonu, Krebs'e Hazırlık | 10. Sınıf Biyoloji Konu Anlatımı",
+              "url": "https://www.youtube.com/watch?v=R95byXEwGqM",
+              "thumbnail": "https://i.ytimg.com/vi/R95byXEwGqM/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
+            },
+            {
+              "id": "64WVNcS0xeM",
+              "title": "Hücresel Solunum Özet | Oksijenli Solunum: Glikoliz, Krebs, ETS | 10. Sınıf Biyoloji Konu Anlatımı",
+              "url": "https://www.youtube.com/watch?v=64WVNcS0xeM",
+              "thumbnail": "https://i.ytimg.com/vi/64WVNcS0xeM/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
+            },
             {
               "id": "Qks8vDdCkzU",
               "title": "Besinlerin Emilimi | 10. Sınıf Biyoloji Konu Anlatımı | Dosia",
@@ -5346,6 +5395,41 @@
       ],
       "videos": [
         {
+          "id": "_NduiSmGnfE",
+          "title": "Fermantasyon | Etil Alkol ve Laktik Asit Fermantasyonu | 10. Sınıf Biyoloji Konu Anlatımı",
+          "url": "https://www.youtube.com/watch?v=_NduiSmGnfE",
+          "thumbnail": "https://i.ytimg.com/vi/_NduiSmGnfE/hqdefault.jpg",
+          "channel": "Biosem"
+        },
+        {
+          "id": "tvWZP526YiM",
+          "title": "Besinlerin Solunuma Katılma Yolları | 10. Sınıf Biyoloji Konu Anlatımı | Dosia",
+          "url": "https://www.youtube.com/watch?v=tvWZP526YiM",
+          "thumbnail": "https://i.ytimg.com/vi/tvWZP526YiM/hqdefault.jpg",
+          "channel": "Biosem"
+        },
+        {
+          "id": "WhF7ucVrwu0",
+          "title": "ETS ve Oksijensiz Solunum | 10. Sınıf Biyoloji Konu Anlatımı",
+          "url": "https://www.youtube.com/watch?v=WhF7ucVrwu0",
+          "thumbnail": "https://i.ytimg.com/vi/WhF7ucVrwu0/hqdefault.jpg",
+          "channel": "Biosem"
+        },
+        {
+          "id": "R95byXEwGqM",
+          "title": "Glikoliz ve Krebs Döngüsü | Pirüvat Oksidasyonu, Krebs'e Hazırlık | 10. Sınıf Biyoloji Konu Anlatımı",
+          "url": "https://www.youtube.com/watch?v=R95byXEwGqM",
+          "thumbnail": "https://i.ytimg.com/vi/R95byXEwGqM/hqdefault.jpg",
+          "channel": "Biosem"
+        },
+        {
+          "id": "64WVNcS0xeM",
+          "title": "Hücresel Solunum Özet | Oksijenli Solunum: Glikoliz, Krebs, ETS | 10. Sınıf Biyoloji Konu Anlatımı",
+          "url": "https://www.youtube.com/watch?v=64WVNcS0xeM",
+          "thumbnail": "https://i.ytimg.com/vi/64WVNcS0xeM/hqdefault.jpg",
+          "channel": "Biosem"
+        },
+        {
           "id": "Qks8vDdCkzU",
           "title": "Besinlerin Emilimi | 10. Sınıf Biyoloji Konu Anlatımı | Dosia",
           "url": "https://www.youtube.com/watch?v=Qks8vDdCkzU",
@@ -5393,44 +5477,9 @@
           "url": "https://www.youtube.com/watch?v=vRIYECoAUb0",
           "thumbnail": "https://i.ytimg.com/vi/vRIYECoAUb0/hqdefault.jpg",
           "channel": "Biosem"
-        },
-        {
-          "id": "b1zPEJzMmH4",
-          "title": "Monosakkaritler ve Disakkaritler | 9. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri | Biosem",
-          "url": "https://www.youtube.com/watch?v=b1zPEJzMmH4",
-          "thumbnail": "https://i.ytimg.com/vi/b1zPEJzMmH4/hqdefault.jpg",
-          "channel": "Biosem"
-        },
-        {
-          "id": "-FWdm2VNuzw",
-          "title": "Mineraller ve Özellikleri | 9. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri | Biosem",
-          "url": "https://www.youtube.com/watch?v=-FWdm2VNuzw",
-          "thumbnail": "https://i.ytimg.com/vi/-FWdm2VNuzw/hqdefault.jpg",
-          "channel": "Biosem"
-        },
-        {
-          "id": "h_zhZ4Jg9AQ",
-          "title": "Su ve Özellikleri, Dehidrasyon ve Hidroliz | 9. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri",
-          "url": "https://www.youtube.com/watch?v=h_zhZ4Jg9AQ",
-          "thumbnail": "https://i.ytimg.com/vi/h_zhZ4Jg9AQ/hqdefault.jpg",
-          "channel": "Biosem"
-        },
-        {
-          "id": "UUsD9WLOk0w",
-          "title": "10. Sınıf 1. Dönem 1. Yazılı Provaları | Tüm Senaryolar",
-          "url": "https://www.youtube.com/watch?v=UUsD9WLOk0w",
-          "thumbnail": "https://i.ytimg.com/vi/UUsD9WLOk0w/hqdefault.jpg",
-          "channel": "Biosem"
-        },
-        {
-          "id": "8YMJB_dAXUc",
-          "title": "9. Sınıf 1. Dönem 1. Yazılı Provaları | Tüm Senaryolar",
-          "url": "https://www.youtube.com/watch?v=8YMJB_dAXUc",
-          "thumbnail": "https://i.ytimg.com/vi/8YMJB_dAXUc/hqdefault.jpg",
-          "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-22T09:36:39.948Z"
+      "refreshedAt": "2026-12-23T09:09:56.436Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -8706,7 +8755,7 @@
           "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-22T09:36:50.422Z"
+      "refreshedAt": "2026-12-23T09:10:08.088Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -8719,7 +8768,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/kadir-gumus/index.json",
-      "videoCount": 268,
+      "videoCount": 269,
       "playlistCount": 29,
       "archiveComplete": true,
       "playlists": [
@@ -9179,7 +9228,7 @@
           "id": "PLafaoiA9RwWY",
           "title": "10 GÜNDE TYT KAMPI - YANKI (Kadir GÜMÜŞ)",
           "url": "https://www.youtube.com/playlist?list=PLafaoiA9RwWY",
-          "videoCount": 5,
+          "videoCount": 6,
           "videos": [
             {
               "id": "8e__mIp0K3o",
@@ -9196,15 +9245,8 @@
               "channel": "Kadir Gümüş"
             },
             {
-              "id": "kIppd9MhE9w",
-              "title": "TYT Sözcükte Yapı Tek Videoda + PDF | Yankı Kampı 4. Gün | Kadir Gümüş",
-              "url": "https://www.youtube.com/watch?v=kIppd9MhE9w",
-              "thumbnail": "https://i.ytimg.com/vi/kIppd9MhE9w/hqdefault.jpg",
-              "channel": "Kadir Gümüş"
-            },
-            {
               "id": "INeTSSReTRg",
-              "title": "3. GÜN - NOKTALAMA İŞARETLERİ- YANKI TYT KAMPI - (Kadir GÜMÜŞ) (Ücretsiz PDF)",
+              "title": "TYT Noktalama İşaretleri Tek Videoda + PDF | Yankı Kampı 3. Gün | Kadir Gümüş",
               "url": "https://www.youtube.com/watch?v=INeTSSReTRg",
               "thumbnail": "https://i.ytimg.com/vi/INeTSSReTRg/hqdefault.jpg",
               "channel": "Kadir Gümüş"
@@ -9214,6 +9256,20 @@
               "title": "TYT İsim, Sıfat, Zamir Tek Videoda + PDF | Yankı Kampı 5. Gün | Kadir Gümüş",
               "url": "https://www.youtube.com/watch?v=9_-yC4-OipE",
               "thumbnail": "https://i.ytimg.com/vi/9_-yC4-OipE/hqdefault.jpg",
+              "channel": "Kadir Gümüş"
+            },
+            {
+              "id": "kIppd9MhE9w",
+              "title": "TYT Sözcükte Yapı Tek Videoda + PDF | Yankı Kampı 4. Gün | Kadir Gümüş",
+              "url": "https://www.youtube.com/watch?v=kIppd9MhE9w",
+              "thumbnail": "https://i.ytimg.com/vi/kIppd9MhE9w/hqdefault.jpg",
+              "channel": "Kadir Gümüş"
+            },
+            {
+              "id": "igDr5kyFLoY",
+              "title": "TYT Tamlama, Zarf, Edat, Bağlaç, Ünlem Tek Videoda + PDF | Yankı Kampı 6. Gün | Kadir Gümüş",
+              "url": "https://www.youtube.com/watch?v=igDr5kyFLoY",
+              "thumbnail": "https://i.ytimg.com/vi/igDr5kyFLoY/hqdefault.jpg",
               "channel": "Kadir Gümüş"
             }
           ],
@@ -9505,6 +9561,20 @@
       ],
       "videos": [
         {
+          "id": "igDr5kyFLoY",
+          "title": "TYT Tamlama, Zarf, Edat, Bağlaç, Ünlem Tek Videoda + PDF | Yankı Kampı 6. Gün | Kadir Gümüş",
+          "url": "https://www.youtube.com/watch?v=igDr5kyFLoY",
+          "thumbnail": "https://i.ytimg.com/vi/igDr5kyFLoY/hqdefault.jpg",
+          "channel": "Kadir Gümüş"
+        },
+        {
+          "id": "kIppd9MhE9w",
+          "title": "TYT Sözcükte Yapı Tek Videoda + PDF | Yankı Kampı 4. Gün | Kadir Gümüş",
+          "url": "https://www.youtube.com/watch?v=kIppd9MhE9w",
+          "thumbnail": "https://i.ytimg.com/vi/kIppd9MhE9w/hqdefault.jpg",
+          "channel": "Kadir Gümüş"
+        },
+        {
           "id": "9_-yC4-OipE",
           "title": "TYT İsim, Sıfat, Zamir Tek Videoda + PDF | Yankı Kampı 5. Gün | Kadir Gümüş",
           "url": "https://www.youtube.com/watch?v=9_-yC4-OipE",
@@ -9513,16 +9583,9 @@
         },
         {
           "id": "INeTSSReTRg",
-          "title": "3. GÜN - NOKTALAMA İŞARETLERİ- YANKI TYT KAMPI - (Kadir GÜMÜŞ) (Ücretsiz PDF)",
+          "title": "TYT Noktalama İşaretleri Tek Videoda + PDF | Yankı Kampı 3. Gün | Kadir Gümüş",
           "url": "https://www.youtube.com/watch?v=INeTSSReTRg",
           "thumbnail": "https://i.ytimg.com/vi/INeTSSReTRg/hqdefault.jpg",
-          "channel": "Kadir Gümüş"
-        },
-        {
-          "id": "kIppd9MhE9w",
-          "title": "TYT Sözcükte Yapı Tek Videoda + PDF | Yankı Kampı 4. Gün | Kadir Gümüş",
-          "url": "https://www.youtube.com/watch?v=kIppd9MhE9w",
-          "thumbnail": "https://i.ytimg.com/vi/kIppd9MhE9w/hqdefault.jpg",
           "channel": "Kadir Gümüş"
         },
         {
@@ -9580,16 +9643,9 @@
           "url": "https://www.youtube.com/watch?v=9uo3-aoanGA",
           "thumbnail": "https://i.ytimg.com/vi/9uo3-aoanGA/hqdefault.jpg",
           "channel": "Kadir Gümüş"
-        },
-        {
-          "id": "pS84slsTGEI",
-          "title": "9. İsim (Ad) (10. Sınıf 1. Tema) KADİR GÜMÜŞ",
-          "url": "https://www.youtube.com/watch?v=pS84slsTGEI",
-          "thumbnail": "https://i.ytimg.com/vi/pS84slsTGEI/hqdefault.jpg",
-          "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-22T09:36:58.083Z"
+      "refreshedAt": "2026-12-23T09:10:16.306Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10418,7 +10474,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-22T09:37:00.078Z"
+      "refreshedAt": "2026-12-23T09:10:18.487Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10431,7 +10487,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2354,
+      "videoCount": 2356,
       "playlistCount": 78,
       "archiveComplete": true,
       "playlists": [
@@ -10439,8 +10495,15 @@
           "id": "PLNxZnq9nsLRM",
           "title": "15 GÜNDE AYT EDEBİYAT 2027 | Konu Bitirme Kampı",
           "url": "https://www.youtube.com/playlist?list=PLNxZnq9nsLRM",
-          "videoCount": 4,
+          "videoCount": 5,
           "videos": [
+            {
+              "id": "3zW4J_mkjnE",
+              "title": "İslamiyet Öncesi Türk Edebiyatı / Geçiş Dönemi +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 4.Gün",
+              "url": "https://www.youtube.com/watch?v=3zW4J_mkjnE",
+              "thumbnail": "https://i.ytimg.com/vi/3zW4J_mkjnE/hqdefault.jpg",
+              "channel": "Deniz Hoca"
+            },
             {
               "id": "_0pV5XGsPyM",
               "title": "SÖZ SANATLARI - EDEBİ AKIMLAR +2 NET / 15 Günde AYT Edebiyat Kampı 2027 / 3.Gün",
@@ -11196,6 +11259,20 @@
       ],
       "videos": [
         {
+          "id": "3zW4J_mkjnE",
+          "title": "İslamiyet Öncesi Türk Edebiyatı / Geçiş Dönemi +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 4.Gün",
+          "url": "https://www.youtube.com/watch?v=3zW4J_mkjnE",
+          "thumbnail": "https://i.ytimg.com/vi/3zW4J_mkjnE/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
+          "id": "IcEzciIvwh4",
+          "title": "10.SINIF TÜRKÇE BAĞLAM TEMELLİ SORU VE ÇÖZÜMLERİ / 2.Tema Kelimelerin Ritmi",
+          "url": "https://www.youtube.com/watch?v=IcEzciIvwh4",
+          "thumbnail": "https://i.ytimg.com/vi/IcEzciIvwh4/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
           "id": "Plb7qOs17TI",
           "title": "11.Sınıf Sandığın Kadar Uzun Değil!!!",
           "url": "https://www.youtube.com/watch?v=Plb7qOs17TI",
@@ -11264,23 +11341,9 @@
           "url": "https://www.youtube.com/watch?v=mM60fqERq7s",
           "thumbnail": "https://i.ytimg.com/vi/mM60fqERq7s/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "fjdtNPsdH1Y",
-          "title": "ÖSYM'LİK YARDIMCI DÜŞÜNCE SORULARI VE ÇÖZÜMLERİ / Meşakkat Paragraf Kampı",
-          "url": "https://www.youtube.com/watch?v=fjdtNPsdH1Y",
-          "thumbnail": "https://i.ytimg.com/vi/fjdtNPsdH1Y/hqdefault.jpg",
-          "channel": "Deniz Hoca"
-        },
-        {
-          "id": "9MZC1S98KEI",
-          "title": "9.SINIF EDEBİYAT 2.TEMA FULL TEKRAR / Anlam Arayışı Teması",
-          "url": "https://www.youtube.com/watch?v=9MZC1S98KEI",
-          "thumbnail": "https://i.ytimg.com/vi/9MZC1S98KEI/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-22T09:37:34.107Z"
+      "refreshedAt": "2026-12-23T09:10:55.355Z"
     }
   }
 }
