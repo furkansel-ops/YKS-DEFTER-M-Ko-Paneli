@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-23T09:10:55.380Z",
+  "generatedAt": "2026-12-24T09:24:19.944Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -1586,7 +1586,7 @@
           "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-23T09:03:59.908Z"
+      "refreshedAt": "2026-12-24T09:17:37.292Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -2546,7 +2546,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-23T09:09:11.607Z"
+      "refreshedAt": "2026-12-24T09:22:45.687Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -2558,7 +2558,7 @@
         "Kimya"
       ],
       "archiveIndex": "media/my-teachers/ferrum/index.json",
-      "videoCount": 1216,
+      "videoCount": 1217,
       "playlistCount": 114,
       "archiveComplete": true,
       "playlists": [
@@ -2722,8 +2722,15 @@
           "id": "PLTIdGhhzPaVQ",
           "title": "2028 MAARİF 1. Aşama(TYT) Kampı | Yeni Müfredat",
           "url": "https://www.youtube.com/playlist?list=PLTIdGhhzPaVQ",
-          "videoCount": 17,
+          "videoCount": 18,
           "videos": [
+            {
+              "id": "7ir5zvjkbRw",
+              "title": "9. Sınıf Kimya 19. Ders | İyonik Bağ | Genel Özellikleri | MAARİF",
+              "url": "https://www.youtube.com/watch?v=7ir5zvjkbRw",
+              "thumbnail": "https://i.ytimg.com/vi/7ir5zvjkbRw/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
             {
               "id": "T4mUUTSbgEA",
               "title": "9. Sınıf Kimya 18. Ders | Metalik Bağ | Elektron Denizi Modeli | Maarif",
@@ -2850,7 +2857,7 @@
           "id": "PLbNLh4XXuKso",
           "title": "9. Sınıf Maarif Kimya | Yeni Müfredat",
           "url": "https://www.youtube.com/playlist?list=PLbNLh4XXuKso",
-          "videoCount": 19,
+          "videoCount": 20,
           "videos": [
             {
               "id": "GPEn7YBf3Mw",
@@ -2983,6 +2990,13 @@
               "title": "9. Sınıf Kimya 18. Ders | Metalik Bağ | Elektron Denizi Modeli | Maarif",
               "url": "https://www.youtube.com/watch?v=T4mUUTSbgEA",
               "thumbnail": "https://i.ytimg.com/vi/T4mUUTSbgEA/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "7ir5zvjkbRw",
+              "title": "9. Sınıf Kimya 19. Ders | İyonik Bağ | Genel Özellikleri | MAARİF",
+              "url": "https://www.youtube.com/watch?v=7ir5zvjkbRw",
+              "thumbnail": "https://i.ytimg.com/vi/7ir5zvjkbRw/hqdefault.jpg",
               "channel": "Ferrum"
             }
           ],
@@ -4051,6 +4065,13 @@
       ],
       "videos": [
         {
+          "id": "7ir5zvjkbRw",
+          "title": "9. Sınıf Kimya 19. Ders | İyonik Bağ | Genel Özellikleri | MAARİF",
+          "url": "https://www.youtube.com/watch?v=7ir5zvjkbRw",
+          "thumbnail": "https://i.ytimg.com/vi/7ir5zvjkbRw/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
           "id": "T4mUUTSbgEA",
           "title": "9. Sınıf Kimya 18. Ders | Metalik Bağ | Elektron Denizi Modeli | Maarif",
           "url": "https://www.youtube.com/watch?v=T4mUUTSbgEA",
@@ -4126,16 +4147,9 @@
           "url": "https://www.youtube.com/watch?v=R3TbScQ0Oro",
           "thumbnail": "https://i.ytimg.com/vi/R3TbScQ0Oro/hqdefault.jpg",
           "channel": "Ferrum"
-        },
-        {
-          "id": "fPlWjHbOzb8",
-          "title": "11. Sınıf Kimya 19. Ders | Tepkime Oranı (Qc) ve Kc Karşılaştırması | Soru Çözümü | MAARİF",
-          "url": "https://www.youtube.com/watch?v=fPlWjHbOzb8",
-          "thumbnail": "https://i.ytimg.com/vi/fPlWjHbOzb8/hqdefault.jpg",
-          "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-23T09:09:46.314Z"
+      "refreshedAt": "2026-12-24T09:23:17.770Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -5479,7 +5493,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-23T09:09:56.436Z"
+      "refreshedAt": "2026-12-24T09:23:26.485Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -5491,7 +5505,7 @@
         "Fizik"
       ],
       "archiveIndex": "media/my-teachers/ozcan-aykin/index.json",
-      "videoCount": 655,
+      "videoCount": 656,
       "playlistCount": 15,
       "archiveComplete": true,
       "playlists": [
@@ -7589,7 +7603,7 @@
           "id": "PLPE6-HUVww5A",
           "title": "2028 TYT Fizik Kampı - Maarif Model 1. Aşama",
           "url": "https://www.youtube.com/playlist?list=PLPE6-HUVww5A",
-          "videoCount": 7,
+          "videoCount": 8,
           "videos": [
             {
               "id": "oFL9jS2XNKA",
@@ -7638,6 +7652,13 @@
               "title": "Vektörler - 2 | Kuvvet ve Hareket | 2028 1. Oturum Maarif Fizik Kampı",
               "url": "https://www.youtube.com/watch?v=8sM5Krs8g6Q",
               "thumbnail": "https://i.ytimg.com/vi/8sM5Krs8g6Q/hqdefault.jpg",
+              "channel": "Özcan Aykın FİZİK"
+            },
+            {
+              "id": "Fpj63G8dn0E",
+              "title": "Doğadaki Temel Kuvvetler | Kuvvet ve Hareket | 2028 1. Oturum Maarif Fizik Kampı",
+              "url": "https://www.youtube.com/watch?v=Fpj63G8dn0E",
+              "thumbnail": "https://i.ytimg.com/vi/Fpj63G8dn0E/hqdefault.jpg",
               "channel": "Özcan Aykın FİZİK"
             }
           ],
@@ -8671,6 +8692,13 @@
       ],
       "videos": [
         {
+          "id": "Fpj63G8dn0E",
+          "title": "Doğadaki Temel Kuvvetler | Kuvvet ve Hareket | 2028 1. Oturum Maarif Fizik Kampı",
+          "url": "https://www.youtube.com/watch?v=Fpj63G8dn0E",
+          "thumbnail": "https://i.ytimg.com/vi/Fpj63G8dn0E/hqdefault.jpg",
+          "channel": "Özcan Aykın"
+        },
+        {
           "id": "8sM5Krs8g6Q",
           "title": "Vektörler - 2 | Kuvvet ve Hareket | 2028 1. Oturum Maarif Fizik Kampı",
           "url": "https://www.youtube.com/watch?v=8sM5Krs8g6Q",
@@ -8746,16 +8774,9 @@
           "url": "https://www.youtube.com/watch?v=9uoX0CVvQ2g",
           "thumbnail": "https://i.ytimg.com/vi/9uoX0CVvQ2g/hqdefault.jpg",
           "channel": "Özcan Aykın"
-        },
-        {
-          "id": "nHem_usmE9Q",
-          "title": "Deneme - 11 | AYT Fizik 14 Deneme | 2026",
-          "url": "https://www.youtube.com/watch?v=nHem_usmE9Q",
-          "thumbnail": "https://i.ytimg.com/vi/nHem_usmE9Q/hqdefault.jpg",
-          "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-23T09:10:08.088Z"
+      "refreshedAt": "2026-12-24T09:23:37.616Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9645,7 +9666,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-23T09:10:16.306Z"
+      "refreshedAt": "2026-12-24T09:23:45.464Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10474,7 +10495,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-23T09:10:18.487Z"
+      "refreshedAt": "2026-12-24T09:23:47.372Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10487,7 +10508,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2356,
+      "videoCount": 2358,
       "playlistCount": 78,
       "archiveComplete": true,
       "playlists": [
@@ -10495,8 +10516,15 @@
           "id": "PLNxZnq9nsLRM",
           "title": "15 GÜNDE AYT EDEBİYAT 2027 | Konu Bitirme Kampı",
           "url": "https://www.youtube.com/playlist?list=PLNxZnq9nsLRM",
-          "videoCount": 5,
+          "videoCount": 6,
           "videos": [
+            {
+              "id": "-6bUCb1e-gs",
+              "title": "HALK EDEBİYATI +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 4.Gün",
+              "url": "https://www.youtube.com/watch?v=-6bUCb1e-gs",
+              "thumbnail": "https://i.ytimg.com/vi/-6bUCb1e-gs/hqdefault.jpg",
+              "channel": "Deniz Hoca"
+            },
             {
               "id": "3zW4J_mkjnE",
               "title": "İslamiyet Öncesi Türk Edebiyatı / Geçiş Dönemi +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 4.Gün",
@@ -11259,17 +11287,24 @@
       ],
       "videos": [
         {
-          "id": "3zW4J_mkjnE",
-          "title": "İslamiyet Öncesi Türk Edebiyatı / Geçiş Dönemi +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 4.Gün",
-          "url": "https://www.youtube.com/watch?v=3zW4J_mkjnE",
-          "thumbnail": "https://i.ytimg.com/vi/3zW4J_mkjnE/hqdefault.jpg",
-          "channel": "Deniz Hoca"
-        },
-        {
           "id": "IcEzciIvwh4",
           "title": "10.SINIF TÜRKÇE BAĞLAM TEMELLİ SORU VE ÇÖZÜMLERİ / 2.Tema Kelimelerin Ritmi",
           "url": "https://www.youtube.com/watch?v=IcEzciIvwh4",
           "thumbnail": "https://i.ytimg.com/vi/IcEzciIvwh4/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
+          "id": "-6bUCb1e-gs",
+          "title": "HALK EDEBİYATI +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 4.Gün",
+          "url": "https://www.youtube.com/watch?v=-6bUCb1e-gs",
+          "thumbnail": "https://i.ytimg.com/vi/-6bUCb1e-gs/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
+          "id": "3zW4J_mkjnE",
+          "title": "İslamiyet Öncesi Türk Edebiyatı / Geçiş Dönemi +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 4.Gün",
+          "url": "https://www.youtube.com/watch?v=3zW4J_mkjnE",
+          "thumbnail": "https://i.ytimg.com/vi/3zW4J_mkjnE/hqdefault.jpg",
           "channel": "Deniz Hoca"
         },
         {
@@ -11334,16 +11369,9 @@
           "url": "https://www.youtube.com/watch?v=9Q_ZWMgz-Pg",
           "thumbnail": "https://i.ytimg.com/vi/9Q_ZWMgz-Pg/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "mM60fqERq7s",
-          "title": "GÖKTÜRK KİTABELERİ / ORHUN ABİDELERİ / 11.Sınıf Edebiyat 2.TEMA: Kültür Yolculuğu 2027",
-          "url": "https://www.youtube.com/watch?v=mM60fqERq7s",
-          "thumbnail": "https://i.ytimg.com/vi/mM60fqERq7s/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-23T09:10:55.355Z"
+      "refreshedAt": "2026-12-24T09:24:19.939Z"
     }
   }
 }
