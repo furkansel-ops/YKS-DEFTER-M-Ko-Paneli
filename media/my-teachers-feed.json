@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-24T09:24:19.944Z",
+  "generatedAt": "2026-12-25T09:35:32.412Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -16,7 +16,7 @@
         "Geometri"
       ],
       "archiveIndex": "media/my-teachers/eyup-b/index.json",
-      "videoCount": 4932,
+      "videoCount": 4928,
       "playlistCount": 73,
       "archiveComplete": true,
       "playlists": [
@@ -324,7 +324,7 @@
           "id": "PLe8hYti248NU",
           "title": "10.sınıf fav",
           "url": "https://www.youtube.com/playlist?list=PLe8hYti248NU",
-          "videoCount": 36,
+          "videoCount": 32,
           "videos": [
             {
               "id": "NSmUNs1SBr4",
@@ -390,38 +390,10 @@
               "channel": "Eyüp B. Matematik Geometri"
             },
             {
-              "id": "sd9skPFXOZM",
-              "title": "YouTube videosu",
-              "url": "https://www.youtube.com/watch?v=sd9skPFXOZM",
-              "thumbnail": "https://i.ytimg.com/vi/sd9skPFXOZM/hqdefault.jpg",
-              "channel": "Eyüp B."
-            },
-            {
-              "id": "Va9SmfZbYWg",
-              "title": "YouTube videosu",
-              "url": "https://www.youtube.com/watch?v=Va9SmfZbYWg",
-              "thumbnail": "https://i.ytimg.com/vi/Va9SmfZbYWg/hqdefault.jpg",
-              "channel": "Eyüp B."
-            },
-            {
               "id": "mhckYZyXLp4",
               "title": "YouTube videosu",
               "url": "https://www.youtube.com/watch?v=mhckYZyXLp4",
               "thumbnail": "https://i.ytimg.com/vi/mhckYZyXLp4/hqdefault.jpg",
-              "channel": "Eyüp B."
-            },
-            {
-              "id": "k-Z_voq0fpg",
-              "title": "YouTube videosu",
-              "url": "https://www.youtube.com/watch?v=k-Z_voq0fpg",
-              "thumbnail": "https://i.ytimg.com/vi/k-Z_voq0fpg/hqdefault.jpg",
-              "channel": "Eyüp B."
-            },
-            {
-              "id": "G7eQM2JXgHk",
-              "title": "YouTube videosu",
-              "url": "https://www.youtube.com/watch?v=G7eQM2JXgHk",
-              "thumbnail": "https://i.ytimg.com/vi/G7eQM2JXgHk/hqdefault.jpg",
               "channel": "Eyüp B."
             },
             {
@@ -1586,7 +1558,7 @@
           "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-24T09:17:37.292Z"
+      "refreshedAt": "2026-12-25T09:28:30.080Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -2546,7 +2518,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-24T09:22:45.687Z"
+      "refreshedAt": "2026-12-25T09:33:45.607Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -2558,7 +2530,7 @@
         "Kimya"
       ],
       "archiveIndex": "media/my-teachers/ferrum/index.json",
-      "videoCount": 1217,
+      "videoCount": 1218,
       "playlistCount": 114,
       "archiveComplete": true,
       "playlists": [
@@ -2857,7 +2829,7 @@
           "id": "PLbNLh4XXuKso",
           "title": "9. Sınıf Maarif Kimya | Yeni Müfredat",
           "url": "https://www.youtube.com/playlist?list=PLbNLh4XXuKso",
-          "videoCount": 20,
+          "videoCount": 21,
           "videos": [
             {
               "id": "GPEn7YBf3Mw",
@@ -2997,6 +2969,13 @@
               "title": "9. Sınıf Kimya 19. Ders | İyonik Bağ | Genel Özellikleri | MAARİF",
               "url": "https://www.youtube.com/watch?v=7ir5zvjkbRw",
               "thumbnail": "https://i.ytimg.com/vi/7ir5zvjkbRw/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "jRJipvfXfYo",
+              "title": "YouTube videosu",
+              "url": "https://www.youtube.com/watch?v=jRJipvfXfYo",
+              "thumbnail": "https://i.ytimg.com/vi/jRJipvfXfYo/hqdefault.jpg",
               "channel": "Ferrum"
             }
           ],
@@ -4149,7 +4128,7 @@
           "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-24T09:23:17.770Z"
+      "refreshedAt": "2026-12-25T09:34:21.758Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -5493,7 +5472,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-24T09:23:26.485Z"
+      "refreshedAt": "2026-12-25T09:34:32.026Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -8776,7 +8755,7 @@
           "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-24T09:23:37.616Z"
+      "refreshedAt": "2026-12-25T09:34:44.163Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9273,13 +9252,6 @@
               "channel": "Kadir Gümüş"
             },
             {
-              "id": "9_-yC4-OipE",
-              "title": "TYT İsim, Sıfat, Zamir Tek Videoda + PDF | Yankı Kampı 5. Gün | Kadir Gümüş",
-              "url": "https://www.youtube.com/watch?v=9_-yC4-OipE",
-              "thumbnail": "https://i.ytimg.com/vi/9_-yC4-OipE/hqdefault.jpg",
-              "channel": "Kadir Gümüş"
-            },
-            {
               "id": "kIppd9MhE9w",
               "title": "TYT Sözcükte Yapı Tek Videoda + PDF | Yankı Kampı 4. Gün | Kadir Gümüş",
               "url": "https://www.youtube.com/watch?v=kIppd9MhE9w",
@@ -9291,6 +9263,13 @@
               "title": "TYT Tamlama, Zarf, Edat, Bağlaç, Ünlem Tek Videoda + PDF | Yankı Kampı 6. Gün | Kadir Gümüş",
               "url": "https://www.youtube.com/watch?v=igDr5kyFLoY",
               "thumbnail": "https://i.ytimg.com/vi/igDr5kyFLoY/hqdefault.jpg",
+              "channel": "Kadir Gümüş"
+            },
+            {
+              "id": "9_-yC4-OipE",
+              "title": "TYT İsim, Sıfat, Zamir Tek Videoda + PDF | Yankı Kampı 5. Gün | Kadir Gümüş",
+              "url": "https://www.youtube.com/watch?v=9_-yC4-OipE",
+              "thumbnail": "https://i.ytimg.com/vi/9_-yC4-OipE/hqdefault.jpg",
               "channel": "Kadir Gümüş"
             }
           ],
@@ -9582,6 +9561,13 @@
       ],
       "videos": [
         {
+          "id": "9_-yC4-OipE",
+          "title": "TYT İsim, Sıfat, Zamir Tek Videoda + PDF | Yankı Kampı 5. Gün | Kadir Gümüş",
+          "url": "https://www.youtube.com/watch?v=9_-yC4-OipE",
+          "thumbnail": "https://i.ytimg.com/vi/9_-yC4-OipE/hqdefault.jpg",
+          "channel": "Kadir Gümüş"
+        },
+        {
           "id": "igDr5kyFLoY",
           "title": "TYT Tamlama, Zarf, Edat, Bağlaç, Ünlem Tek Videoda + PDF | Yankı Kampı 6. Gün | Kadir Gümüş",
           "url": "https://www.youtube.com/watch?v=igDr5kyFLoY",
@@ -9593,13 +9579,6 @@
           "title": "TYT Sözcükte Yapı Tek Videoda + PDF | Yankı Kampı 4. Gün | Kadir Gümüş",
           "url": "https://www.youtube.com/watch?v=kIppd9MhE9w",
           "thumbnail": "https://i.ytimg.com/vi/kIppd9MhE9w/hqdefault.jpg",
-          "channel": "Kadir Gümüş"
-        },
-        {
-          "id": "9_-yC4-OipE",
-          "title": "TYT İsim, Sıfat, Zamir Tek Videoda + PDF | Yankı Kampı 5. Gün | Kadir Gümüş",
-          "url": "https://www.youtube.com/watch?v=9_-yC4-OipE",
-          "thumbnail": "https://i.ytimg.com/vi/9_-yC4-OipE/hqdefault.jpg",
           "channel": "Kadir Gümüş"
         },
         {
@@ -9666,7 +9645,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-24T09:23:45.464Z"
+      "refreshedAt": "2026-12-25T09:34:52.786Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10495,7 +10474,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-24T09:23:47.372Z"
+      "refreshedAt": "2026-12-25T09:34:55.021Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10508,7 +10487,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2358,
+      "videoCount": 2359,
       "playlistCount": 78,
       "archiveComplete": true,
       "playlists": [
@@ -10516,11 +10495,18 @@
           "id": "PLNxZnq9nsLRM",
           "title": "15 GÜNDE AYT EDEBİYAT 2027 | Konu Bitirme Kampı",
           "url": "https://www.youtube.com/playlist?list=PLNxZnq9nsLRM",
-          "videoCount": 6,
+          "videoCount": 7,
           "videos": [
             {
+              "id": "AT6xqpaNbdk",
+              "title": "DİVAN EDEBİYATI +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 6.Gün",
+              "url": "https://www.youtube.com/watch?v=AT6xqpaNbdk",
+              "thumbnail": "https://i.ytimg.com/vi/AT6xqpaNbdk/hqdefault.jpg",
+              "channel": "Deniz Hoca"
+            },
+            {
               "id": "-6bUCb1e-gs",
-              "title": "HALK EDEBİYATI +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 4.Gün",
+              "title": "HALK EDEBİYATI +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 5.Gün",
               "url": "https://www.youtube.com/watch?v=-6bUCb1e-gs",
               "thumbnail": "https://i.ytimg.com/vi/-6bUCb1e-gs/hqdefault.jpg",
               "channel": "Deniz Hoca"
@@ -11287,6 +11273,13 @@
       ],
       "videos": [
         {
+          "id": "AT6xqpaNbdk",
+          "title": "DİVAN EDEBİYATI +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 6.Gün",
+          "url": "https://www.youtube.com/watch?v=AT6xqpaNbdk",
+          "thumbnail": "https://i.ytimg.com/vi/AT6xqpaNbdk/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
           "id": "IcEzciIvwh4",
           "title": "10.SINIF TÜRKÇE BAĞLAM TEMELLİ SORU VE ÇÖZÜMLERİ / 2.Tema Kelimelerin Ritmi",
           "url": "https://www.youtube.com/watch?v=IcEzciIvwh4",
@@ -11295,7 +11288,7 @@
         },
         {
           "id": "-6bUCb1e-gs",
-          "title": "HALK EDEBİYATI +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 4.Gün",
+          "title": "HALK EDEBİYATI +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 5.Gün",
           "url": "https://www.youtube.com/watch?v=-6bUCb1e-gs",
           "thumbnail": "https://i.ytimg.com/vi/-6bUCb1e-gs/hqdefault.jpg",
           "channel": "Deniz Hoca"
@@ -11362,16 +11355,9 @@
           "url": "https://www.youtube.com/watch?v=c7ai5_5pLns",
           "thumbnail": "https://i.ytimg.com/vi/c7ai5_5pLns/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "9Q_ZWMgz-Pg",
-          "title": "TÜRK DÜNYASI ORTAK ESERLERİ (Divanü Lügati't-Türk, Kutadgu Bilig, Dede Korkut) / 11.Sınıf",
-          "url": "https://www.youtube.com/watch?v=9Q_ZWMgz-Pg",
-          "thumbnail": "https://i.ytimg.com/vi/9Q_ZWMgz-Pg/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-24T09:24:19.939Z"
+      "refreshedAt": "2026-12-25T09:35:32.408Z"
     }
   }
 }
