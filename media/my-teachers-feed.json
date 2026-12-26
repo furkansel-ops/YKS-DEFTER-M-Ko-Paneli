@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-25T09:35:32.412Z",
+  "generatedAt": "2026-12-26T09:07:00.612Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -16,7 +16,7 @@
         "Geometri"
       ],
       "archiveIndex": "media/my-teachers/eyup-b/index.json",
-      "videoCount": 4928,
+      "videoCount": 4927,
       "playlistCount": 73,
       "archiveComplete": true,
       "playlists": [
@@ -324,7 +324,7 @@
           "id": "PLe8hYti248NU",
           "title": "10.sınıf fav",
           "url": "https://www.youtube.com/playlist?list=PLe8hYti248NU",
-          "videoCount": 32,
+          "videoCount": 31,
           "videos": [
             {
               "id": "NSmUNs1SBr4",
@@ -388,13 +388,6 @@
               "url": "https://www.youtube.com/watch?v=IBTN3zucVME",
               "thumbnail": "https://i.ytimg.com/vi/IBTN3zucVME/hqdefault.jpg",
               "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "mhckYZyXLp4",
-              "title": "YouTube videosu",
-              "url": "https://www.youtube.com/watch?v=mhckYZyXLp4",
-              "thumbnail": "https://i.ytimg.com/vi/mhckYZyXLp4/hqdefault.jpg",
-              "channel": "Eyüp B."
             },
             {
               "id": "roBhm-8M_sM",
@@ -496,52 +489,52 @@
             },
             {
               "id": "vVsWdirA6bw",
-              "title": "YouTube videosu",
+              "title": "bölünebilme test 1 sayfa146 147 fav yayınları 10 sınıf",
               "url": "https://www.youtube.com/watch?v=vVsWdirA6bw",
               "thumbnail": "https://i.ytimg.com/vi/vVsWdirA6bw/hqdefault.jpg",
-              "channel": "Eyüp B."
+              "channel": "Eyüp B. Matematik Geometri"
             },
             {
               "id": "ywNbD3unifs",
-              "title": "YouTube videosu",
+              "title": "bölünebilme test 2 sayfa148 149 fav yayınları 10 sınıf",
               "url": "https://www.youtube.com/watch?v=ywNbD3unifs",
               "thumbnail": "https://i.ytimg.com/vi/ywNbD3unifs/hqdefault.jpg",
-              "channel": "Eyüp B."
+              "channel": "Eyüp B. Matematik Geometri"
             },
             {
               "id": "0w7liWM3WRc",
-              "title": "YouTube videosu",
+              "title": "bölünebilme test 3 sayfa150 151 fav yayınları 10 sınıf",
               "url": "https://www.youtube.com/watch?v=0w7liWM3WRc",
               "thumbnail": "https://i.ytimg.com/vi/0w7liWM3WRc/hqdefault.jpg",
-              "channel": "Eyüp B."
+              "channel": "Eyüp B. Matematik Geometri"
             },
             {
               "id": "2TTlAwzDd5s",
-              "title": "YouTube videosu",
+              "title": "bölünebilme test 4 sayfa152 153 fav yayınları 10 sınıf",
               "url": "https://www.youtube.com/watch?v=2TTlAwzDd5s",
               "thumbnail": "https://i.ytimg.com/vi/2TTlAwzDd5s/hqdefault.jpg",
-              "channel": "Eyüp B."
+              "channel": "Eyüp B. Matematik Geometri"
             },
             {
               "id": "0LjQj-RG6vc",
-              "title": "YouTube videosu",
+              "title": "bölünebilme beceri tmelli test 1 sayfa154 155 fav yayınları 10 sınıf",
               "url": "https://www.youtube.com/watch?v=0LjQj-RG6vc",
               "thumbnail": "https://i.ytimg.com/vi/0LjQj-RG6vc/hqdefault.jpg",
-              "channel": "Eyüp B."
+              "channel": "Eyüp B. Matematik Geometri"
             },
             {
               "id": "6_5GwkkzYQo",
-              "title": "YouTube videosu",
+              "title": "bölünebilme bağlam temelli test 1 sayfa156 fav yayınları 10 sınıf",
               "url": "https://www.youtube.com/watch?v=6_5GwkkzYQo",
               "thumbnail": "https://i.ytimg.com/vi/6_5GwkkzYQo/hqdefault.jpg",
-              "channel": "Eyüp B."
+              "channel": "Eyüp B. Matematik Geometri"
             },
             {
               "id": "6nTsaRGJjKA",
-              "title": "YouTube videosu",
+              "title": "bölünebilme bağlam temelli test 2 sayfa157 158fav yayınları 10 sınıf",
               "url": "https://www.youtube.com/watch?v=6nTsaRGJjKA",
               "thumbnail": "https://i.ytimg.com/vi/6nTsaRGJjKA/hqdefault.jpg",
-              "channel": "Eyüp B."
+              "channel": "Eyüp B. Matematik Geometri"
             },
             {
               "id": "qArFIRs9vwc",
@@ -1558,7 +1551,7 @@
           "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-25T09:28:30.080Z"
+      "refreshedAt": "2026-12-26T09:00:42.846Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -2518,7 +2511,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-25T09:33:45.607Z"
+      "refreshedAt": "2026-12-26T09:05:35.844Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -2694,8 +2687,15 @@
           "id": "PLTIdGhhzPaVQ",
           "title": "2028 MAARİF 1. Aşama(TYT) Kampı | Yeni Müfredat",
           "url": "https://www.youtube.com/playlist?list=PLTIdGhhzPaVQ",
-          "videoCount": 18,
+          "videoCount": 19,
           "videos": [
+            {
+              "id": "jRJipvfXfYo",
+              "title": "9. Sınıf Kimya 20. Ders | İyonik Bileşiklerin Formüllerinin Yazılması | MAARİF",
+              "url": "https://www.youtube.com/watch?v=jRJipvfXfYo",
+              "thumbnail": "https://i.ytimg.com/vi/jRJipvfXfYo/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
             {
               "id": "7ir5zvjkbRw",
               "title": "9. Sınıf Kimya 19. Ders | İyonik Bağ | Genel Özellikleri | MAARİF",
@@ -2973,7 +2973,7 @@
             },
             {
               "id": "jRJipvfXfYo",
-              "title": "YouTube videosu",
+              "title": "9. Sınıf Kimya 20. Ders | İyonik Bileşiklerin Formüllerinin Yazılması | MAARİF",
               "url": "https://www.youtube.com/watch?v=jRJipvfXfYo",
               "thumbnail": "https://i.ytimg.com/vi/jRJipvfXfYo/hqdefault.jpg",
               "channel": "Ferrum"
@@ -4044,6 +4044,13 @@
       ],
       "videos": [
         {
+          "id": "jRJipvfXfYo",
+          "title": "9. Sınıf Kimya 20. Ders | İyonik Bileşiklerin Formüllerinin Yazılması | MAARİF",
+          "url": "https://www.youtube.com/watch?v=jRJipvfXfYo",
+          "thumbnail": "https://i.ytimg.com/vi/jRJipvfXfYo/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
           "id": "7ir5zvjkbRw",
           "title": "9. Sınıf Kimya 19. Ders | İyonik Bağ | Genel Özellikleri | MAARİF",
           "url": "https://www.youtube.com/watch?v=7ir5zvjkbRw",
@@ -4119,16 +4126,9 @@
           "url": "https://www.youtube.com/watch?v=goyHiM8SzXc",
           "thumbnail": "https://i.ytimg.com/vi/goyHiM8SzXc/hqdefault.jpg",
           "channel": "Ferrum"
-        },
-        {
-          "id": "R3TbScQ0Oro",
-          "title": "11. Sınıf Kimya 20. Ders | Dengeye Etki Eden Faktörler 1 | Derişimin Dengeye Etkisi | MAARİF",
-          "url": "https://www.youtube.com/watch?v=R3TbScQ0Oro",
-          "thumbnail": "https://i.ytimg.com/vi/R3TbScQ0Oro/hqdefault.jpg",
-          "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-25T09:34:21.758Z"
+      "refreshedAt": "2026-12-26T09:06:04.547Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -5472,7 +5472,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-25T09:34:32.026Z"
+      "refreshedAt": "2026-12-26T09:06:12.779Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -5484,7 +5484,7 @@
         "Fizik"
       ],
       "archiveIndex": "media/my-teachers/ozcan-aykin/index.json",
-      "videoCount": 656,
+      "videoCount": 657,
       "playlistCount": 15,
       "archiveComplete": true,
       "playlists": [
@@ -8671,6 +8671,13 @@
       ],
       "videos": [
         {
+          "id": "y4lx9Asj4wY",
+          "title": "9. Sınıf Fizik 1. Dönem 2. Ortak Yazılı | Tüm Senaryolar | OYSS",
+          "url": "https://www.youtube.com/watch?v=y4lx9Asj4wY",
+          "thumbnail": "https://i.ytimg.com/vi/y4lx9Asj4wY/hqdefault.jpg",
+          "channel": "Özcan Aykın"
+        },
+        {
           "id": "Fpj63G8dn0E",
           "title": "Doğadaki Temel Kuvvetler | Kuvvet ve Hareket | 2028 1. Oturum Maarif Fizik Kampı",
           "url": "https://www.youtube.com/watch?v=Fpj63G8dn0E",
@@ -8746,16 +8753,9 @@
           "url": "https://www.youtube.com/watch?v=WxWhotNmVgs",
           "thumbnail": "https://i.ytimg.com/vi/WxWhotNmVgs/hqdefault.jpg",
           "channel": "Özcan Aykın"
-        },
-        {
-          "id": "9uoX0CVvQ2g",
-          "title": "Deneme - 12 | AYT Fizik 14 Deneme | 2026",
-          "url": "https://www.youtube.com/watch?v=9uoX0CVvQ2g",
-          "thumbnail": "https://i.ytimg.com/vi/9uoX0CVvQ2g/hqdefault.jpg",
-          "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-25T09:34:44.163Z"
+      "refreshedAt": "2026-12-26T09:06:22.035Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9645,7 +9645,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-25T09:34:52.786Z"
+      "refreshedAt": "2026-12-26T09:06:28.883Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10474,7 +10474,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-25T09:34:55.021Z"
+      "refreshedAt": "2026-12-26T09:06:30.825Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10487,7 +10487,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2359,
+      "videoCount": 2360,
       "playlistCount": 78,
       "archiveComplete": true,
       "playlists": [
@@ -10495,8 +10495,15 @@
           "id": "PLNxZnq9nsLRM",
           "title": "15 GÜNDE AYT EDEBİYAT 2027 | Konu Bitirme Kampı",
           "url": "https://www.youtube.com/playlist?list=PLNxZnq9nsLRM",
-          "videoCount": 7,
+          "videoCount": 8,
           "videos": [
+            {
+              "id": "rV0KOQn70UA",
+              "title": "DİVAN SANATÇILARI +3 NET / 15 Günde AYT Edebiyat Kampı 2027 / 7.Gün",
+              "url": "https://www.youtube.com/watch?v=rV0KOQn70UA",
+              "thumbnail": "https://i.ytimg.com/vi/rV0KOQn70UA/hqdefault.jpg",
+              "channel": "Deniz Hoca"
+            },
             {
               "id": "AT6xqpaNbdk",
               "title": "DİVAN EDEBİYATI +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 6.Gün",
@@ -11273,6 +11280,13 @@
       ],
       "videos": [
         {
+          "id": "rV0KOQn70UA",
+          "title": "DİVAN SANATÇILARI +3 NET / 15 Günde AYT Edebiyat Kampı 2027 / 7.Gün",
+          "url": "https://www.youtube.com/watch?v=rV0KOQn70UA",
+          "thumbnail": "https://i.ytimg.com/vi/rV0KOQn70UA/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
           "id": "AT6xqpaNbdk",
           "title": "DİVAN EDEBİYATI +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 6.Gün",
           "url": "https://www.youtube.com/watch?v=AT6xqpaNbdk",
@@ -11348,16 +11362,9 @@
           "url": "https://www.youtube.com/watch?v=2BxE-2bna2w",
           "thumbnail": "https://i.ytimg.com/vi/2BxE-2bna2w/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "c7ai5_5pLns",
-          "title": "Âşıklık Geleneği ve Âşık Atışması / 11.Sınıf Edebiyat 2.TEMA: Kültür Yolculuğu 2027",
-          "url": "https://www.youtube.com/watch?v=c7ai5_5pLns",
-          "thumbnail": "https://i.ytimg.com/vi/c7ai5_5pLns/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-25T09:35:32.408Z"
+      "refreshedAt": "2026-12-26T09:07:00.607Z"
     }
   }
 }
