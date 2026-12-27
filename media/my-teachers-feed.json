@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-26T09:07:00.612Z",
+  "generatedAt": "2026-12-27T09:30:26.628Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -18,7 +18,7 @@
       "archiveIndex": "media/my-teachers/eyup-b/index.json",
       "videoCount": 4927,
       "playlistCount": 73,
-      "archiveComplete": true,
+      "archiveComplete": false,
       "playlists": [
         {
           "id": "PLR1O59gyO3WY",
@@ -1551,7 +1551,7 @@
           "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-26T09:00:42.846Z"
+      "refreshedAt": "2026-12-27T09:23:48.737Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -2511,7 +2511,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-26T09:05:35.844Z"
+      "refreshedAt": "2026-12-27T09:28:52.805Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -4128,7 +4128,7 @@
           "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-26T09:06:04.547Z"
+      "refreshedAt": "2026-12-27T09:29:24.622Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -4140,7 +4140,7 @@
         "Biyoloji"
       ],
       "archiveIndex": "media/my-teachers/biosem/index.json",
-      "videoCount": 496,
+      "videoCount": 502,
       "playlistCount": 16,
       "archiveComplete": true,
       "playlists": [
@@ -5017,8 +5017,50 @@
           "id": "PLQUvAy0iZ3Fc",
           "title": "11. SINIF Maarif Model 2027 | MEB | BİYOLOJİ",
           "url": "https://www.youtube.com/playlist?list=PLQUvAy0iZ3Fc",
-          "videoCount": 6,
+          "videoCount": 12,
           "videos": [
+            {
+              "id": "g31aSbLTgkc",
+              "title": "Harekete Dayalı Tepki: Kemik, Kıkırdak ve Kas Doku | 11. Sınıf Biyoloji Konu Anlatımı",
+              "url": "https://www.youtube.com/watch?v=g31aSbLTgkc",
+              "thumbnail": "https://i.ytimg.com/vi/g31aSbLTgkc/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
+            },
+            {
+              "id": "NsCCszv_UIc",
+              "title": "Refleks Mekanizması | 11. Sınıf Biyoloji Konu Anlatımı | Dosia",
+              "url": "https://www.youtube.com/watch?v=NsCCszv_UIc",
+              "thumbnail": "https://i.ytimg.com/vi/NsCCszv_UIc/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
+            },
+            {
+              "id": "_Csj429mHZk",
+              "title": "İnsanda Sinir Sistemi: Beynin Bölümleri ve Görevleri | 11. Sınıf Biyoloji Konu Anlatımı",
+              "url": "https://www.youtube.com/watch?v=_Csj429mHZk",
+              "thumbnail": "https://i.ytimg.com/vi/_Csj429mHZk/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
+            },
+            {
+              "id": "lwhJ8RXBdkg",
+              "title": "Hayvanlarda Sinir Sistemi Farklılıkları | 11. Sınıf Biyoloji Konu Anlatımı | Dosia",
+              "url": "https://www.youtube.com/watch?v=lwhJ8RXBdkg",
+              "thumbnail": "https://i.ytimg.com/vi/lwhJ8RXBdkg/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
+            },
+            {
+              "id": "xBxjpvUKJAM",
+              "title": "Duyu Organları: Göz, Kulak, Burun, Dil ve Deri | 11. Sınıf Biyoloji Konu Anlatımı",
+              "url": "https://www.youtube.com/watch?v=xBxjpvUKJAM",
+              "thumbnail": "https://i.ytimg.com/vi/xBxjpvUKJAM/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
+            },
+            {
+              "id": "hHzpfKfEvQs",
+              "title": "Reseptör Çeşitleri ve Nöronlar | Nöronun Yapısı ve Sinapslar | 11. Sınıf Biyoloji Konu Anlatımı",
+              "url": "https://www.youtube.com/watch?v=hHzpfKfEvQs",
+              "thumbnail": "https://i.ytimg.com/vi/hHzpfKfEvQs/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
+            },
             {
               "id": "NpFekQ4jX7Y",
               "title": "11. Sınıf 1. Dönem 1. Yazılı Provaları | Tüm Senaryolar",
@@ -5388,6 +5430,48 @@
       ],
       "videos": [
         {
+          "id": "g31aSbLTgkc",
+          "title": "Harekete Dayalı Tepki: Kemik, Kıkırdak ve Kas Doku | 11. Sınıf Biyoloji Konu Anlatımı",
+          "url": "https://www.youtube.com/watch?v=g31aSbLTgkc",
+          "thumbnail": "https://i.ytimg.com/vi/g31aSbLTgkc/hqdefault.jpg",
+          "channel": "Biosem"
+        },
+        {
+          "id": "NsCCszv_UIc",
+          "title": "Refleks Mekanizması | 11. Sınıf Biyoloji Konu Anlatımı | Dosia",
+          "url": "https://www.youtube.com/watch?v=NsCCszv_UIc",
+          "thumbnail": "https://i.ytimg.com/vi/NsCCszv_UIc/hqdefault.jpg",
+          "channel": "Biosem"
+        },
+        {
+          "id": "_Csj429mHZk",
+          "title": "İnsanda Sinir Sistemi: Beynin Bölümleri ve Görevleri | 11. Sınıf Biyoloji Konu Anlatımı",
+          "url": "https://www.youtube.com/watch?v=_Csj429mHZk",
+          "thumbnail": "https://i.ytimg.com/vi/_Csj429mHZk/hqdefault.jpg",
+          "channel": "Biosem"
+        },
+        {
+          "id": "lwhJ8RXBdkg",
+          "title": "Hayvanlarda Sinir Sistemi Farklılıkları | 11. Sınıf Biyoloji Konu Anlatımı | Dosia",
+          "url": "https://www.youtube.com/watch?v=lwhJ8RXBdkg",
+          "thumbnail": "https://i.ytimg.com/vi/lwhJ8RXBdkg/hqdefault.jpg",
+          "channel": "Biosem"
+        },
+        {
+          "id": "xBxjpvUKJAM",
+          "title": "Duyu Organları: Göz, Kulak, Burun, Dil ve Deri | 11. Sınıf Biyoloji Konu Anlatımı",
+          "url": "https://www.youtube.com/watch?v=xBxjpvUKJAM",
+          "thumbnail": "https://i.ytimg.com/vi/xBxjpvUKJAM/hqdefault.jpg",
+          "channel": "Biosem"
+        },
+        {
+          "id": "hHzpfKfEvQs",
+          "title": "Reseptör Çeşitleri ve Nöronlar | Nöronun Yapısı ve Sinapslar | 11. Sınıf Biyoloji Konu Anlatımı",
+          "url": "https://www.youtube.com/watch?v=hHzpfKfEvQs",
+          "thumbnail": "https://i.ytimg.com/vi/hHzpfKfEvQs/hqdefault.jpg",
+          "channel": "Biosem"
+        },
+        {
           "id": "_NduiSmGnfE",
           "title": "Fermantasyon | Etil Alkol ve Laktik Asit Fermantasyonu | 10. Sınıf Biyoloji Konu Anlatımı",
           "url": "https://www.youtube.com/watch?v=_NduiSmGnfE",
@@ -5428,51 +5512,9 @@
           "url": "https://www.youtube.com/watch?v=Qks8vDdCkzU",
           "thumbnail": "https://i.ytimg.com/vi/Qks8vDdCkzU/hqdefault.jpg",
           "channel": "Biosem"
-        },
-        {
-          "id": "2WGh9omiszk",
-          "title": "Besinlerin Kimyasal Sindirimi | Karbonhidrat, Yağ ve Protein | 10. Sınıf Biyoloji Konu Anlatımı",
-          "url": "https://www.youtube.com/watch?v=2WGh9omiszk",
-          "thumbnail": "https://i.ytimg.com/vi/2WGh9omiszk/hqdefault.jpg",
-          "channel": "Biosem"
-        },
-        {
-          "id": "AhkJiWKG0KU",
-          "title": "İnsanda Sindirim - 2: Mide, İB ve KB, Karaciğer ve Pankreas | 10. Sınıf Biyoloji Konu Anlatımı",
-          "url": "https://www.youtube.com/watch?v=AhkJiWKG0KU",
-          "thumbnail": "https://i.ytimg.com/vi/AhkJiWKG0KU/hqdefault.jpg",
-          "channel": "Biosem"
-        },
-        {
-          "id": "4ew6SDqAKfU",
-          "title": "İnsanda Sindirim-1: Ağız, Tükürük Bezleri, Yutak ve Yemek Borusu | 10. Sınıf Biyoloji Konu Anlatımı",
-          "url": "https://www.youtube.com/watch?v=4ew6SDqAKfU",
-          "thumbnail": "https://i.ytimg.com/vi/4ew6SDqAKfU/hqdefault.jpg",
-          "channel": "Biosem"
-        },
-        {
-          "id": "OGp6BxLin44",
-          "title": "Canlılarda Sindirim Yapıları | 10. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri | Biosem",
-          "url": "https://www.youtube.com/watch?v=OGp6BxLin44",
-          "thumbnail": "https://i.ytimg.com/vi/OGp6BxLin44/hqdefault.jpg",
-          "channel": "Biosem"
-        },
-        {
-          "id": "Z-fAD3xMSJw",
-          "title": "Sindirim Çeşitleri: Mekanik ve Kimyasal | 10. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri",
-          "url": "https://www.youtube.com/watch?v=Z-fAD3xMSJw",
-          "thumbnail": "https://i.ytimg.com/vi/Z-fAD3xMSJw/hqdefault.jpg",
-          "channel": "Biosem"
-        },
-        {
-          "id": "vRIYECoAUb0",
-          "title": "Polisakkaritler | 9. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri",
-          "url": "https://www.youtube.com/watch?v=vRIYECoAUb0",
-          "thumbnail": "https://i.ytimg.com/vi/vRIYECoAUb0/hqdefault.jpg",
-          "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-26T09:06:12.779Z"
+      "refreshedAt": "2026-12-27T09:29:33.643Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -8755,7 +8797,7 @@
           "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-26T09:06:22.035Z"
+      "refreshedAt": "2026-12-27T09:29:44.244Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9259,17 +9301,17 @@
               "channel": "Kadir Gümüş"
             },
             {
-              "id": "igDr5kyFLoY",
-              "title": "TYT Tamlama, Zarf, Edat, Bağlaç, Ünlem Tek Videoda + PDF | Yankı Kampı 6. Gün | Kadir Gümüş",
-              "url": "https://www.youtube.com/watch?v=igDr5kyFLoY",
-              "thumbnail": "https://i.ytimg.com/vi/igDr5kyFLoY/hqdefault.jpg",
-              "channel": "Kadir Gümüş"
-            },
-            {
               "id": "9_-yC4-OipE",
               "title": "TYT İsim, Sıfat, Zamir Tek Videoda + PDF | Yankı Kampı 5. Gün | Kadir Gümüş",
               "url": "https://www.youtube.com/watch?v=9_-yC4-OipE",
               "thumbnail": "https://i.ytimg.com/vi/9_-yC4-OipE/hqdefault.jpg",
+              "channel": "Kadir Gümüş"
+            },
+            {
+              "id": "igDr5kyFLoY",
+              "title": "TYT Tamlama, Zarf, Edat, Bağlaç, Ünlem Tek Videoda + PDF | Yankı Kampı 6. Gün | Kadir Gümüş",
+              "url": "https://www.youtube.com/watch?v=igDr5kyFLoY",
+              "thumbnail": "https://i.ytimg.com/vi/igDr5kyFLoY/hqdefault.jpg",
               "channel": "Kadir Gümüş"
             }
           ],
@@ -9561,17 +9603,17 @@
       ],
       "videos": [
         {
-          "id": "9_-yC4-OipE",
-          "title": "TYT İsim, Sıfat, Zamir Tek Videoda + PDF | Yankı Kampı 5. Gün | Kadir Gümüş",
-          "url": "https://www.youtube.com/watch?v=9_-yC4-OipE",
-          "thumbnail": "https://i.ytimg.com/vi/9_-yC4-OipE/hqdefault.jpg",
-          "channel": "Kadir Gümüş"
-        },
-        {
           "id": "igDr5kyFLoY",
           "title": "TYT Tamlama, Zarf, Edat, Bağlaç, Ünlem Tek Videoda + PDF | Yankı Kampı 6. Gün | Kadir Gümüş",
           "url": "https://www.youtube.com/watch?v=igDr5kyFLoY",
           "thumbnail": "https://i.ytimg.com/vi/igDr5kyFLoY/hqdefault.jpg",
+          "channel": "Kadir Gümüş"
+        },
+        {
+          "id": "9_-yC4-OipE",
+          "title": "TYT İsim, Sıfat, Zamir Tek Videoda + PDF | Yankı Kampı 5. Gün | Kadir Gümüş",
+          "url": "https://www.youtube.com/watch?v=9_-yC4-OipE",
+          "thumbnail": "https://i.ytimg.com/vi/9_-yC4-OipE/hqdefault.jpg",
           "channel": "Kadir Gümüş"
         },
         {
@@ -9645,7 +9687,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-26T09:06:28.883Z"
+      "refreshedAt": "2026-12-27T09:29:51.793Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10474,7 +10516,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-26T09:06:30.825Z"
+      "refreshedAt": "2026-12-27T09:29:53.753Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10487,16 +10529,23 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2360,
+      "videoCount": 2365,
       "playlistCount": 78,
       "archiveComplete": true,
       "playlists": [
         {
           "id": "PLNxZnq9nsLRM",
-          "title": "15 GÜNDE AYT EDEBİYAT 2027 | Konu Bitirme Kampı",
+          "title": "15 GÜNDE AYT EDEBİYAT 2027",
           "url": "https://www.youtube.com/playlist?list=PLNxZnq9nsLRM",
-          "videoCount": 8,
+          "videoCount": 9,
           "videos": [
+            {
+              "id": "_oJu67br9DQ",
+              "title": "TANZİMAT EDEBİYATI VE SANATÇILARI +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 8.Gün",
+              "url": "https://www.youtube.com/watch?v=_oJu67br9DQ",
+              "thumbnail": "https://i.ytimg.com/vi/_oJu67br9DQ/hqdefault.jpg",
+              "channel": "Deniz Hoca"
+            },
             {
               "id": "rV0KOQn70UA",
               "title": "DİVAN SANATÇILARI +3 NET / 15 Günde AYT Edebiyat Kampı 2027 / 7.Gün",
@@ -11280,6 +11329,34 @@
       ],
       "videos": [
         {
+          "id": "_oJu67br9DQ",
+          "title": "TANZİMAT EDEBİYATI VE SANATÇILARI +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 8.Gün",
+          "url": "https://www.youtube.com/watch?v=_oJu67br9DQ",
+          "thumbnail": "https://i.ytimg.com/vi/_oJu67br9DQ/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
+          "id": "eipNadKkDwA",
+          "title": "11.Sınıf Edebiyat 1.Dönem 2.Yazılı FULL TEKRAR / Maarif Modeli",
+          "url": "https://www.youtube.com/watch?v=eipNadKkDwA",
+          "thumbnail": "https://i.ytimg.com/vi/eipNadKkDwA/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
+          "id": "RIdjM1ONWeg",
+          "title": "10.Sınıf 1.Dönem 2.Yazılı FULL TEKRAR | Maarif Modeli Sınava Hazırlık",
+          "url": "https://www.youtube.com/watch?v=RIdjM1ONWeg",
+          "thumbnail": "https://i.ytimg.com/vi/RIdjM1ONWeg/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
+          "id": "DTrUytWKptM",
+          "title": "9.Sınıf 1.Dönem 2.Yazılı FULL TEKRAR / Maarif Modeli",
+          "url": "https://www.youtube.com/watch?v=DTrUytWKptM",
+          "thumbnail": "https://i.ytimg.com/vi/DTrUytWKptM/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
           "id": "rV0KOQn70UA",
           "title": "DİVAN SANATÇILARI +3 NET / 15 Günde AYT Edebiyat Kampı 2027 / 7.Gün",
           "url": "https://www.youtube.com/watch?v=rV0KOQn70UA",
@@ -11334,37 +11411,9 @@
           "url": "https://www.youtube.com/watch?v=ZOdZ2_6WOIk",
           "thumbnail": "https://i.ytimg.com/vi/ZOdZ2_6WOIk/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "LdArbCSXGH8",
-          "title": "ŞİİR BİLGİSİ KONU ANLATIMI / 15 Günde AYT Edebiyat Kampı 2027 / 2.Gün",
-          "url": "https://www.youtube.com/watch?v=LdArbCSXGH8",
-          "thumbnail": "https://i.ytimg.com/vi/LdArbCSXGH8/hqdefault.jpg",
-          "channel": "Deniz Hoca"
-        },
-        {
-          "id": "cJbaNNYfY7I",
-          "title": "1.Gün: EDEBİYATA GİRİŞ / METİN TÜRLERİ / 15 Günde AYT Edebiyat Kampı 2027",
-          "url": "https://www.youtube.com/watch?v=cJbaNNYfY7I",
-          "thumbnail": "https://i.ytimg.com/vi/cJbaNNYfY7I/hqdefault.jpg",
-          "channel": "Deniz Hoca"
-        },
-        {
-          "id": "AQHPBdcuoVA",
-          "title": "Sürprizli Video: 15 Günde AYT EDEBİYAT Bitirme Kampı 2027",
-          "url": "https://www.youtube.com/watch?v=AQHPBdcuoVA",
-          "thumbnail": "https://i.ytimg.com/vi/AQHPBdcuoVA/hqdefault.jpg",
-          "channel": "Deniz Hoca"
-        },
-        {
-          "id": "2BxE-2bna2w",
-          "title": "PARAGRAF DENEMESİ (Ana Düşünce) / Meşakkat Paragraf Kampı",
-          "url": "https://www.youtube.com/watch?v=2BxE-2bna2w",
-          "thumbnail": "https://i.ytimg.com/vi/2BxE-2bna2w/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-26T09:07:00.607Z"
+      "refreshedAt": "2026-12-27T09:30:26.623Z"
     }
   }
 }
