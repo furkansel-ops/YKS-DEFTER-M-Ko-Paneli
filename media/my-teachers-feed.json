@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-27T09:30:26.628Z",
+  "generatedAt": "2026-12-28T10:26:44.336Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -16,28 +16,91 @@
         "Geometri"
       ],
       "archiveIndex": "media/my-teachers/eyup-b/index.json",
-      "videoCount": 4927,
+      "videoCount": 4947,
       "playlistCount": 73,
-      "archiveComplete": false,
+      "archiveComplete": true,
       "playlists": [
         {
           "id": "PLR1O59gyO3WY",
           "title": "Eyüp b tyt ayt geometri deneme çözümleri",
           "url": "https://www.youtube.com/playlist?list=PLR1O59gyO3WY",
-          "videoCount": 2,
+          "videoCount": 11,
           "videos": [
-            {
-              "id": "LvLCM4jkt68",
-              "title": "17.deneme çözümleri eyüp b ayt mini deneme çözümleri",
-              "url": "https://www.youtube.com/watch?v=LvLCM4jkt68",
-              "thumbnail": "https://i.ytimg.com/vi/LvLCM4jkt68/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
-            },
             {
               "id": "05TBzVcFOLA",
               "title": "Eyüp B TYT AYT geometri denemeleri Çıktı | 10tyt 15 ayt deneme",
               "url": "https://www.youtube.com/watch?v=05TBzVcFOLA",
               "thumbnail": "https://i.ytimg.com/vi/05TBzVcFOLA/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "7Wbmg6Pm-7s",
+              "title": "YouTube videosu",
+              "url": "https://www.youtube.com/watch?v=7Wbmg6Pm-7s",
+              "thumbnail": "https://i.ytimg.com/vi/7Wbmg6Pm-7s/hqdefault.jpg",
+              "channel": "Eyüp B."
+            },
+            {
+              "id": "itk1nnRgSgY",
+              "title": "TYT Geometri 2.Deneme Çözümleri Eyüp B TYT-AYT Geometri Denemeleri",
+              "url": "https://www.youtube.com/watch?v=itk1nnRgSgY",
+              "thumbnail": "https://i.ytimg.com/vi/itk1nnRgSgY/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "daTGZ30-2q4",
+              "title": "TYT Geometri 3.Deneme Çözümleri Eyüp B TYT-AYT Geometri Denemeleri",
+              "url": "https://www.youtube.com/watch?v=daTGZ30-2q4",
+              "thumbnail": "https://i.ytimg.com/vi/daTGZ30-2q4/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "q2tRZ2EUyF4",
+              "title": "TYT Geometri 4.Deneme Çözümleri Eyüp B TYT-AYT Geometri Denemeleri",
+              "url": "https://www.youtube.com/watch?v=q2tRZ2EUyF4",
+              "thumbnail": "https://i.ytimg.com/vi/q2tRZ2EUyF4/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "KqwAr0wrVy8",
+              "title": "TYT Geometri 5.Deneme Çözümleri Eyüp B TYT-AYT Geometri Denemeleri",
+              "url": "https://www.youtube.com/watch?v=KqwAr0wrVy8",
+              "thumbnail": "https://i.ytimg.com/vi/KqwAr0wrVy8/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "TTJ32hL-SYc",
+              "title": "TYT Geometri 6.Deneme Çözümleri Eyüp B TYT-AYT Geometri Denemeleri",
+              "url": "https://www.youtube.com/watch?v=TTJ32hL-SYc",
+              "thumbnail": "https://i.ytimg.com/vi/TTJ32hL-SYc/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "8ZVUElvahbU",
+              "title": "TYT Geometri 7.Deneme Çözümleri Eyüp B TYT-AYT Geometri Denemeleri",
+              "url": "https://www.youtube.com/watch?v=8ZVUElvahbU",
+              "thumbnail": "https://i.ytimg.com/vi/8ZVUElvahbU/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "4NFrKZtyM3w",
+              "title": "TYT Geometri 8.Deneme Çözümleri Eyüp B TYT-AYT Geometri Denemeleri",
+              "url": "https://www.youtube.com/watch?v=4NFrKZtyM3w",
+              "thumbnail": "https://i.ytimg.com/vi/4NFrKZtyM3w/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "S_g-zlXxEUE",
+              "title": "TYT Geometri 9.Deneme Çözümleri Eyüp B TYT-AYT Geometri Denemeleri",
+              "url": "https://www.youtube.com/watch?v=S_g-zlXxEUE",
+              "thumbnail": "https://i.ytimg.com/vi/S_g-zlXxEUE/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "xmdIuGCD_GA",
+              "title": "TYT Geometri 10.Deneme Çözümleri Eyüp B TYT-AYT Geometri Denemeleri",
+              "url": "https://www.youtube.com/watch?v=xmdIuGCD_GA",
+              "thumbnail": "https://i.ytimg.com/vi/xmdIuGCD_GA/hqdefault.jpg",
               "channel": "Eyüp B. Matematik Geometri"
             }
           ],
@@ -334,6 +397,13 @@
               "channel": "Eyüp B. Matematik Geometri"
             },
             {
+              "id": "qArFIRs9vwc",
+              "title": "10.Sınıf Fav Yayınları Matematik Soru Bankası| seviyesi,özellikleri,farkı",
+              "url": "https://www.youtube.com/watch?v=qArFIRs9vwc",
+              "thumbnail": "https://i.ytimg.com/vi/qArFIRs9vwc/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
               "id": "F6WlULj746M",
               "title": "İstatistiksel Araştırma Süreci 2.Test 10.sınıf Fav matematik maarif model",
               "url": "https://www.youtube.com/watch?v=F6WlULj746M",
@@ -535,13 +605,6 @@
               "url": "https://www.youtube.com/watch?v=6nTsaRGJjKA",
               "thumbnail": "https://i.ytimg.com/vi/6nTsaRGJjKA/hqdefault.jpg",
               "channel": "Eyüp B. Matematik Geometri"
-            },
-            {
-              "id": "qArFIRs9vwc",
-              "title": "10.Sınıf Fav Yayınları Matematik Soru Bankası| seviyesi,özellikleri,farkı",
-              "url": "https://www.youtube.com/watch?v=qArFIRs9vwc",
-              "thumbnail": "https://i.ytimg.com/vi/qArFIRs9vwc/hqdefault.jpg",
-              "channel": "Eyüp B. Matematik Geometri"
             }
           ],
           "contentComplete": true
@@ -550,13 +613,20 @@
           "id": "PLR7iuCy64ZVQ",
           "title": "9.sınıf fav",
           "url": "https://www.youtube.com/playlist?list=PLR7iuCy64ZVQ",
-          "videoCount": 37,
+          "videoCount": 47,
           "videos": [
             {
               "id": "bVk58ZBSg-E",
               "title": "1nicelikler ve değişimler doğrusal ilişki 1 test fav yayınları 9.sınıf matematik",
               "url": "https://www.youtube.com/watch?v=bVk58ZBSg-E",
               "thumbnail": "https://i.ytimg.com/vi/bVk58ZBSg-E/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "VY_omrvxn-4",
+              "title": "9.Sınıf Fav Yayınları Matematik Soru Bankası| seviyesi,özellikleri,farkı",
+              "url": "https://www.youtube.com/watch?v=VY_omrvxn-4",
+              "thumbnail": "https://i.ytimg.com/vi/VY_omrvxn-4/hqdefault.jpg",
               "channel": "Eyüp B. Matematik Geometri"
             },
             {
@@ -805,10 +875,73 @@
               "channel": "Eyüp B. Matematik Geometri"
             },
             {
-              "id": "VY_omrvxn-4",
-              "title": "9.Sınıf Fav Yayınları Matematik Soru Bankası| seviyesi,özellikleri,farkı",
-              "url": "https://www.youtube.com/watch?v=VY_omrvxn-4",
-              "thumbnail": "https://i.ytimg.com/vi/VY_omrvxn-4/hqdefault.jpg",
+              "id": "n1woahKNGfw",
+              "title": "Üçgende Açılar 1. Test 9.sınıf fav yayınları matematik çözümleri",
+              "url": "https://www.youtube.com/watch?v=n1woahKNGfw",
+              "thumbnail": "https://i.ytimg.com/vi/n1woahKNGfw/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "7vKUtf8Hqx4",
+              "title": "Üçgende Açılar 2.Test Fav Yayınları 9.Sınıf Matematik Çözümleri",
+              "url": "https://www.youtube.com/watch?v=7vKUtf8Hqx4",
+              "thumbnail": "https://i.ytimg.com/vi/7vKUtf8Hqx4/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "xX3vyu0HCGk",
+              "title": "Üçgende Açılar Beceri Temelli Test-1 Sayfa 205-206",
+              "url": "https://www.youtube.com/watch?v=xX3vyu0HCGk",
+              "thumbnail": "https://i.ytimg.com/vi/xX3vyu0HCGk/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "dDP6c4Xf9E8",
+              "title": "Üçgende Açılar Beceri Temelli Test-2",
+              "url": "https://www.youtube.com/watch?v=dDP6c4Xf9E8",
+              "thumbnail": "https://i.ytimg.com/vi/dDP6c4Xf9E8/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "uSNYPsprFTE",
+              "title": "Üçgende Açılar Beceri Temelli Test-3 Sayfa 212-213",
+              "url": "https://www.youtube.com/watch?v=uSNYPsprFTE",
+              "thumbnail": "https://i.ytimg.com/vi/uSNYPsprFTE/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "yNsYRsKQzY4",
+              "title": "Üçgende Açı Kenar İlişkileri 1.Test Fav Yayınları 9.Sınıf Matematik Çözümleri",
+              "url": "https://www.youtube.com/watch?v=yNsYRsKQzY4",
+              "thumbnail": "https://i.ytimg.com/vi/yNsYRsKQzY4/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "1fjjPdz6fKs",
+              "title": "üçgende açı kenar ilişkileri 2.test",
+              "url": "https://www.youtube.com/watch?v=1fjjPdz6fKs",
+              "thumbnail": "https://i.ytimg.com/vi/1fjjPdz6fKs/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "fmMQ8oDr1U8",
+              "title": "Üçgende Açı Kenar İlişkileri Beceri Temelli Test-1",
+              "url": "https://www.youtube.com/watch?v=fmMQ8oDr1U8",
+              "thumbnail": "https://i.ytimg.com/vi/fmMQ8oDr1U8/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "O85HcB5VELo",
+              "title": "Üçgende Açı Kenar İlişkileri Beceri Temelli Test-2",
+              "url": "https://www.youtube.com/watch?v=O85HcB5VELo",
+              "thumbnail": "https://i.ytimg.com/vi/O85HcB5VELo/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "NBqVy6_E2EM",
+              "title": "Geometrik Şekiller Bağlam Temelli Test",
+              "url": "https://www.youtube.com/watch?v=NBqVy6_E2EM",
+              "thumbnail": "https://i.ytimg.com/vi/NBqVy6_E2EM/hqdefault.jpg",
               "channel": "Eyüp B. Matematik Geometri"
             }
           ],
@@ -1467,6 +1600,76 @@
       ],
       "videos": [
         {
+          "id": "NBqVy6_E2EM",
+          "title": "Geometrik Şekiller Bağlam Temelli Test",
+          "url": "https://www.youtube.com/watch?v=NBqVy6_E2EM",
+          "thumbnail": "https://i.ytimg.com/vi/NBqVy6_E2EM/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
+          "id": "dDP6c4Xf9E8",
+          "title": "Üçgende Açılar Beceri Temelli Test-2",
+          "url": "https://www.youtube.com/watch?v=dDP6c4Xf9E8",
+          "thumbnail": "https://i.ytimg.com/vi/dDP6c4Xf9E8/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
+          "id": "1fjjPdz6fKs",
+          "title": "üçgende açı kenar ilişkileri 2.test",
+          "url": "https://www.youtube.com/watch?v=1fjjPdz6fKs",
+          "thumbnail": "https://i.ytimg.com/vi/1fjjPdz6fKs/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
+          "id": "uSNYPsprFTE",
+          "title": "Üçgende Açılar Beceri Temelli Test-3 Sayfa 212-213",
+          "url": "https://www.youtube.com/watch?v=uSNYPsprFTE",
+          "thumbnail": "https://i.ytimg.com/vi/uSNYPsprFTE/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
+          "id": "yNsYRsKQzY4",
+          "title": "Üçgende Açı Kenar İlişkileri 1.Test Fav Yayınları 9.Sınıf Matematik Çözümleri",
+          "url": "https://www.youtube.com/watch?v=yNsYRsKQzY4",
+          "thumbnail": "https://i.ytimg.com/vi/yNsYRsKQzY4/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
+          "id": "xX3vyu0HCGk",
+          "title": "Üçgende Açılar Beceri Temelli Test-1 Sayfa 205-206",
+          "url": "https://www.youtube.com/watch?v=xX3vyu0HCGk",
+          "thumbnail": "https://i.ytimg.com/vi/xX3vyu0HCGk/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
+          "id": "fmMQ8oDr1U8",
+          "title": "Üçgende Açı Kenar İlişkileri Beceri Temelli Test-1",
+          "url": "https://www.youtube.com/watch?v=fmMQ8oDr1U8",
+          "thumbnail": "https://i.ytimg.com/vi/fmMQ8oDr1U8/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
+          "id": "O85HcB5VELo",
+          "title": "Üçgende Açı Kenar İlişkileri Beceri Temelli Test-2",
+          "url": "https://www.youtube.com/watch?v=O85HcB5VELo",
+          "thumbnail": "https://i.ytimg.com/vi/O85HcB5VELo/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
+          "id": "7vKUtf8Hqx4",
+          "title": "Üçgende Açılar 2.Test Fav Yayınları 9.Sınıf Matematik Çözümleri",
+          "url": "https://www.youtube.com/watch?v=7vKUtf8Hqx4",
+          "thumbnail": "https://i.ytimg.com/vi/7vKUtf8Hqx4/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
+          "id": "n1woahKNGfw",
+          "title": "Üçgende Açılar 1. Test 9.sınıf fav yayınları matematik çözümleri",
+          "url": "https://www.youtube.com/watch?v=n1woahKNGfw",
+          "thumbnail": "https://i.ytimg.com/vi/n1woahKNGfw/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
           "id": "05TBzVcFOLA",
           "title": "Eyüp B TYT AYT geometri denemeleri Çıktı | 10tyt 15 ayt deneme",
           "url": "https://www.youtube.com/watch?v=05TBzVcFOLA",
@@ -1479,79 +1682,9 @@
           "url": "https://www.youtube.com/watch?v=-Ng2e7mD5DQ",
           "thumbnail": "https://i.ytimg.com/vi/-Ng2e7mD5DQ/hqdefault.jpg",
           "channel": "Eyüp B."
-        },
-        {
-          "id": "VY_omrvxn-4",
-          "title": "9.Sınıf Fav Yayınları Matematik Soru Bankası| seviyesi,özellikleri,farkı",
-          "url": "https://www.youtube.com/watch?v=VY_omrvxn-4",
-          "thumbnail": "https://i.ytimg.com/vi/VY_omrvxn-4/hqdefault.jpg",
-          "channel": "Eyüp B."
-        },
-        {
-          "id": "qArFIRs9vwc",
-          "title": "10.Sınıf Fav Yayınları Matematik Soru Bankası| seviyesi,özellikleri,farkı",
-          "url": "https://www.youtube.com/watch?v=qArFIRs9vwc",
-          "thumbnail": "https://i.ytimg.com/vi/qArFIRs9vwc/hqdefault.jpg",
-          "channel": "Eyüp B."
-        },
-        {
-          "id": "LxF9oEz95cE",
-          "title": "Korku ve Ümit | Çalışmalar Boşa Gitmiyor Ancak…",
-          "url": "https://www.youtube.com/watch?v=LxF9oEz95cE",
-          "thumbnail": "https://i.ytimg.com/vi/LxF9oEz95cE/hqdefault.jpg",
-          "channel": "Eyüp B."
-        },
-        {
-          "id": "1ZoMXGMwkwQ",
-          "title": "1.deneme çözümleri eyüp b ayt mini deneme çözümleri",
-          "url": "https://www.youtube.com/watch?v=1ZoMXGMwkwQ",
-          "thumbnail": "https://i.ytimg.com/vi/1ZoMXGMwkwQ/hqdefault.jpg",
-          "channel": "Eyüp B."
-        },
-        {
-          "id": "K0ZSNKMD6S0",
-          "title": "Eyüp B. TYT İlk 12 Konu Denemesi Çözümleri 7.Deneme",
-          "url": "https://www.youtube.com/watch?v=K0ZSNKMD6S0",
-          "thumbnail": "https://i.ytimg.com/vi/K0ZSNKMD6S0/hqdefault.jpg",
-          "channel": "Eyüp B."
-        },
-        {
-          "id": "caoscMsIy5Q",
-          "title": "Uğraşmayı Sevenler İçin Yine Güzel Bir Soru",
-          "url": "https://www.youtube.com/watch?v=caoscMsIy5Q",
-          "thumbnail": "https://i.ytimg.com/vi/caoscMsIy5Q/hqdefault.jpg",
-          "channel": "Eyüp B."
-        },
-        {
-          "id": "GmhYrZd97JE",
-          "title": "Eyüp B AYT Mini Deneme Çıktı | Seviyesi,Yeni Sorular,İnceleme Videosu",
-          "url": "https://www.youtube.com/watch?v=GmhYrZd97JE",
-          "thumbnail": "https://i.ytimg.com/vi/GmhYrZd97JE/hqdefault.jpg",
-          "channel": "Eyüp B."
-        },
-        {
-          "id": "bdhWDsIHNZs",
-          "title": "İlerleme Niyeti Olanlar İçin | Sorularınızın Düşündürdükleri",
-          "url": "https://www.youtube.com/watch?v=bdhWDsIHNZs",
-          "thumbnail": "https://i.ytimg.com/vi/bdhWDsIHNZs/hqdefault.jpg",
-          "channel": "Eyüp B."
-        },
-        {
-          "id": "CLJk0TTmXSI",
-          "title": "Uğraşmayı Sevenler İçin Güzel ve Zor Bir Soru",
-          "url": "https://www.youtube.com/watch?v=CLJk0TTmXSI",
-          "thumbnail": "https://i.ytimg.com/vi/CLJk0TTmXSI/hqdefault.jpg",
-          "channel": "Eyüp B."
-        },
-        {
-          "id": "Ck7AKmS58Wc",
-          "title": "Geometri üçgende alan ufak bir yorum sorusu",
-          "url": "https://www.youtube.com/watch?v=Ck7AKmS58Wc",
-          "thumbnail": "https://i.ytimg.com/vi/Ck7AKmS58Wc/hqdefault.jpg",
-          "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-27T09:23:48.737Z"
+      "refreshedAt": "2026-12-28T10:19:54.613Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -2511,7 +2644,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-27T09:28:52.805Z"
+      "refreshedAt": "2026-12-28T10:25:02.618Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -4128,7 +4261,7 @@
           "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-27T09:29:24.622Z"
+      "refreshedAt": "2026-12-28T10:25:35.788Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -5514,7 +5647,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-27T09:29:33.643Z"
+      "refreshedAt": "2026-12-28T10:25:45.629Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -5526,8 +5659,8 @@
         "Fizik"
       ],
       "archiveIndex": "media/my-teachers/ozcan-aykin/index.json",
-      "videoCount": 657,
-      "playlistCount": 15,
+      "videoCount": 658,
+      "playlistCount": 16,
       "archiveComplete": true,
       "playlists": [
         {
@@ -7621,6 +7754,22 @@
           "contentComplete": true
         },
         {
+          "id": "PLPniG_p1kwa4",
+          "title": "Yazılı Provaları",
+          "url": "https://www.youtube.com/playlist?list=PLPniG_p1kwa4",
+          "videoCount": 1,
+          "videos": [
+            {
+              "id": "h6-Mk5O14m0",
+              "title": "10. Sınıf Fizik 1. Dönem 2. Ortak Yazılı | Tüm Senaryolar | OYSS",
+              "url": "https://www.youtube.com/watch?v=h6-Mk5O14m0",
+              "thumbnail": "https://i.ytimg.com/vi/h6-Mk5O14m0/hqdefault.jpg",
+              "channel": "Özcan Aykın FİZİK"
+            }
+          ],
+          "contentComplete": true
+        },
+        {
           "id": "PLPE6-HUVww5A",
           "title": "2028 TYT Fizik Kampı - Maarif Model 1. Aşama",
           "url": "https://www.youtube.com/playlist?list=PLPE6-HUVww5A",
@@ -8231,487 +8380,16 @@
             }
           ],
           "contentComplete": true
-        },
-        {
-          "id": "PLhhV4F6NB0-vBJJd0N9pKrQfO3qN4zNFs",
-          "title": "12. Sınıf",
-          "url": "https://www.youtube.com/playlist?list=PLhhV4F6NB0-vBJJd0N9pKrQfO3qN4zNFs",
-          "videoCount": 67,
-          "videos": [
-            {
-              "id": "_AChhovUe5g",
-              "title": "Düzgün Çembersel Hareket - 1 | Temel Kavramlar | PDF",
-              "url": "https://www.youtube.com/watch?v=_AChhovUe5g",
-              "thumbnail": "https://i.ytimg.com/vi/_AChhovUe5g/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "WznjzKDOJZ0",
-              "title": "Cisimler Nasıl Çember Çizer? | Merkezcil İvme - Merkezcil Kuvvet | Deney + PDF",
-              "url": "https://www.youtube.com/watch?v=WznjzKDOJZ0",
-              "thumbnail": "https://i.ytimg.com/vi/WznjzKDOJZ0/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "IHlwAjyQ4kU",
-              "title": "Merkezcil İvme - Merkezcil Kuvvet 2. Bölüm | PDF",
-              "url": "https://www.youtube.com/watch?v=IHlwAjyQ4kU",
-              "thumbnail": "https://i.ytimg.com/vi/IHlwAjyQ4kU/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "xL6dpPRd94k",
-              "title": "Yatay Düzlemde Düzgün Çembersel Hareket - 1. Bölüm | Yatay Viraj | PDF",
-              "url": "https://www.youtube.com/watch?v=xL6dpPRd94k",
-              "thumbnail": "https://i.ytimg.com/vi/xL6dpPRd94k/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "--HpNBIyKS0",
-              "title": "Yatay Düzlemde Düzgün Çembersel Hareket - 2. Bölüm | Örnek Sorular | Deney + PDF",
-              "url": "https://www.youtube.com/watch?v=--HpNBIyKS0",
-              "thumbnail": "https://i.ytimg.com/vi/--HpNBIyKS0/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "ow2ZbzuArI0",
-              "title": "Düşey Düzlemde Düzgün Çembersel Hareket - 1. Bölüm | Minimum Hızla Dönme | PDF",
-              "url": "https://www.youtube.com/watch?v=ow2ZbzuArI0",
-              "thumbnail": "https://i.ytimg.com/vi/ow2ZbzuArI0/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "UEbrpELI0b0",
-              "title": "Eğimli Viraj - Konik Sarkaç - Dönen Silindir | Deney + PDF",
-              "url": "https://www.youtube.com/watch?v=UEbrpELI0b0",
-              "thumbnail": "https://i.ytimg.com/vi/UEbrpELI0b0/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "FydzPmU9Qzk",
-              "title": "Çembersel Hareket Soru Çözümü | Orta - Zor Seviye | PDF",
-              "url": "https://www.youtube.com/watch?v=FydzPmU9Qzk",
-              "thumbnail": "https://i.ytimg.com/vi/FydzPmU9Qzk/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "vf_SiJ9Xe9s",
-              "title": "Dönerek Öteleme Hareketi | Deney + Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=vf_SiJ9Xe9s",
-              "thumbnail": "https://i.ytimg.com/vi/vf_SiJ9Xe9s/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "-vRALyw3m_c",
-              "title": "Eylemsizlik Momenti ve Dönme Kinetik Enerjisi | Deney + Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=-vRALyw3m_c",
-              "thumbnail": "https://i.ytimg.com/vi/-vRALyw3m_c/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "qJYf-sB0cJ8",
-              "title": "Açısal Momentum | PDF",
-              "url": "https://www.youtube.com/watch?v=qJYf-sB0cJ8",
-              "thumbnail": "https://i.ytimg.com/vi/qJYf-sB0cJ8/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "jO5Repw4AbI",
-              "title": "Açısal İvme - Tork İlişkisi | Simülasyon + PDF",
-              "url": "https://www.youtube.com/watch?v=jO5Repw4AbI",
-              "thumbnail": "https://i.ytimg.com/vi/jO5Repw4AbI/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "RH70XydJkjQ",
-              "title": "Açısal Momentumun Korunumu | Jiroskop Nedir? | Deney | PDF",
-              "url": "https://www.youtube.com/watch?v=RH70XydJkjQ",
-              "thumbnail": "https://i.ytimg.com/vi/RH70XydJkjQ/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "4UsU8PeLFRc",
-              "title": "Açısal Momentum - Yanlış Çözülen Sorular | Orta - Zor Seviye Soru Çözümü | PDF",
-              "url": "https://www.youtube.com/watch?v=4UsU8PeLFRc",
-              "thumbnail": "https://i.ytimg.com/vi/4UsU8PeLFRc/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "fr7j4hYOjq8",
-              "title": "Kütle Çekim Kuvveti | Deney + Simülasyon | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=fr7j4hYOjq8",
-              "thumbnail": "https://i.ytimg.com/vi/fr7j4hYOjq8/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "2-RntqWB6yY",
-              "title": "Kütle Çekim Potansiyel Enerjisi - Bağlanma - Kurtulma Enerjileri | AYT | PDF",
-              "url": "https://www.youtube.com/watch?v=2-RntqWB6yY",
-              "thumbnail": "https://i.ytimg.com/vi/2-RntqWB6yY/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "jaqHCRF8AvM",
-              "title": "Kepler Kanunları | Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=jaqHCRF8AvM",
-              "thumbnail": "https://i.ytimg.com/vi/jaqHCRF8AvM/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "h-GnJxTRrpU",
-              "title": "Basit Harmonik Hareket Nedir? Nasıl Yapılır? | Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=h-GnJxTRrpU",
-              "thumbnail": "https://i.ytimg.com/vi/h-GnJxTRrpU/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "Kg5QpDaxmvc",
-              "title": "Basit Harmonik Hareket ile Düzgün Çembersel Hareket Arasındaki İlişki | PDF",
-              "url": "https://www.youtube.com/watch?v=Kg5QpDaxmvc",
-              "thumbnail": "https://i.ytimg.com/vi/Kg5QpDaxmvc/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "Uv4sYz_31-U",
-              "title": "Konum - Zaman Grafiği ve Kuvvet - Konum İlişkisi | Basit Harmonik Hareket | Animasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=Uv4sYz_31-U",
-              "thumbnail": "https://i.ytimg.com/vi/Uv4sYz_31-U/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "KqZz7OhNO7U",
-              "title": "İvme - Konum , Hız - Konum İlişkisi | Basit Harmonik Hareket | Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=KqZz7OhNO7U",
-              "thumbnail": "https://i.ytimg.com/vi/KqZz7OhNO7U/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "QIh13ZOpcaU",
-              "title": "Yay Sarkacı | Simülasyonla Periyot İncelemesi | Basit Harmonik Hareket | PDF",
-              "url": "https://www.youtube.com/watch?v=QIh13ZOpcaU",
-              "thumbnail": "https://i.ytimg.com/vi/QIh13ZOpcaU/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "LVQUcb8-ir0",
-              "title": "Basit Sarkaç | Simülasyonla Periyot İncelemesi | Basit Harmonik Hareket | PDF",
-              "url": "https://www.youtube.com/watch?v=LVQUcb8-ir0",
-              "thumbnail": "https://i.ytimg.com/vi/LVQUcb8-ir0/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "Bf7TxSnluEI",
-              "title": "Soru Çözümü | Basit Harmonik Hareket | Orta - Zor Seviye | PDF",
-              "url": "https://www.youtube.com/watch?v=Bf7TxSnluEI",
-              "thumbnail": "https://i.ytimg.com/vi/Bf7TxSnluEI/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "izkL4K4_Xoo",
-              "title": "Su Dalgalarında Kırınım | Kırınım Neden Gerçekleşir? | Deney | PDF",
-              "url": "https://www.youtube.com/watch?v=izkL4K4_Xoo",
-              "thumbnail": "https://i.ytimg.com/vi/izkL4K4_Xoo/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "k2GyyyUhpl0",
-              "title": "Su Dalgalarında Girişim | Deney | Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=k2GyyyUhpl0",
-              "thumbnail": "https://i.ytimg.com/vi/k2GyyyUhpl0/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "BBfFGncA6mA",
-              "title": "Soru Çözümü | Su Dalgalarında Kırınım ve Girişim | Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=BBfFGncA6mA",
-              "thumbnail": "https://i.ytimg.com/vi/BBfFGncA6mA/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "sfD1dpvRvRQ",
-              "title": "Çift Yarıkta Girişim | Saçak Genişliği Nelere Bağlıdır? | Deney | Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=sfD1dpvRvRQ",
-              "thumbnail": "https://i.ytimg.com/vi/sfD1dpvRvRQ/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "g4mXwHTeXFk",
-              "title": "Girişim Desenine Etki Eden Faktörler | Çift Yarıkta Girişim | PDF",
-              "url": "https://www.youtube.com/watch?v=g4mXwHTeXFk",
-              "thumbnail": "https://i.ytimg.com/vi/g4mXwHTeXFk/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "3W94j6u-e2A",
-              "title": "Tek Yarıkta Kırınım | Simülasyon | Deney | PDF",
-              "url": "https://www.youtube.com/watch?v=3W94j6u-e2A",
-              "thumbnail": "https://i.ytimg.com/vi/3W94j6u-e2A/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "T_vvGH9ufzA",
-              "title": "Soru Çözümü | Tek ve Çift Yarıkta Girişim | PDF",
-              "url": "https://www.youtube.com/watch?v=T_vvGH9ufzA",
-              "thumbnail": "https://i.ytimg.com/vi/T_vvGH9ufzA/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "UTaLNn1_SuE",
-              "title": "Doppler Olayı | Deney | Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=UTaLNn1_SuE",
-              "thumbnail": "https://i.ytimg.com/vi/UTaLNn1_SuE/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "qLVj7Q0S3JE",
-              "title": "Elektromanyetik Dalgalar Nasıl Oluşur? | Simülasyon | Deney | PDF",
-              "url": "https://www.youtube.com/watch?v=qLVj7Q0S3JE",
-              "thumbnail": "https://i.ytimg.com/vi/qLVj7Q0S3JE/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "HBSq2NXWYuc",
-              "title": "Elektromanyetik Spektrum | Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=HBSq2NXWYuc",
-              "thumbnail": "https://i.ytimg.com/vi/HBSq2NXWYuc/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "_ZV_VXzXSK4",
-              "title": "Soru Çözümü | Doppler Olayı ve Elektromanyetik Dalgalar | PDF",
-              "url": "https://www.youtube.com/watch?v=_ZV_VXzXSK4",
-              "thumbnail": "https://i.ytimg.com/vi/_ZV_VXzXSK4/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "KW3GQk_oZjo",
-              "title": "Dalton - Thomson Atom Modelleri | Milikan Yağ Damlası Deneyi | PDF",
-              "url": "https://www.youtube.com/watch?v=KW3GQk_oZjo",
-              "thumbnail": "https://i.ytimg.com/vi/KW3GQk_oZjo/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "_9UQsCjWdKg",
-              "title": "Rutherford Atom Modeli | Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=_9UQsCjWdKg",
-              "thumbnail": "https://i.ytimg.com/vi/_9UQsCjWdKg/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "U8CtktQtCFY",
-              "title": "Bohr Atom Modeli | Açısal Momentum, Yarıçap ve Enerji Formülleri | PDF",
-              "url": "https://www.youtube.com/watch?v=U8CtktQtCFY",
-              "thumbnail": "https://i.ytimg.com/vi/U8CtktQtCFY/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "eXAU9Jr3Wfk",
-              "title": "Atom Nasıl Işıma Yapar ? | Uyarılma - Işıma - İyonlaşma | Deney | PDF",
-              "url": "https://www.youtube.com/watch?v=eXAU9Jr3Wfk",
-              "thumbnail": "https://i.ytimg.com/vi/eXAU9Jr3Wfk/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "avQ7QMCQWlc",
-              "title": "Atom Nasıl Uyarılır? | Franck Hertz Deneyi | Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=avQ7QMCQWlc",
-              "thumbnail": "https://i.ytimg.com/vi/avQ7QMCQWlc/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "5ReZ6_JQvp4",
-              "title": "Modern Atom Teorisi | Heisenberg Belirsizlik İlkesi | Deney | Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=5ReZ6_JQvp4",
-              "thumbnail": "https://i.ytimg.com/vi/5ReZ6_JQvp4/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "7sOrWDTnDq4",
-              "title": "Atom Modelleri Soru Çözümü",
-              "url": "https://www.youtube.com/watch?v=7sOrWDTnDq4",
-              "thumbnail": "https://i.ytimg.com/vi/7sOrWDTnDq4/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "hNXPgjPwnRQ",
-              "title": "Büyük Patlama ve Evrenin Oluşumu | Kırmızıya Kayma Nasıl Olur? | PDF",
-              "url": "https://www.youtube.com/watch?v=hNXPgjPwnRQ",
-              "thumbnail": "https://i.ytimg.com/vi/hNXPgjPwnRQ/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "1MaQVAkv2sk",
-              "title": "Temel Parçacıklar | Atom Altı Parçacıklar ve Standart Model | PDF",
-              "url": "https://www.youtube.com/watch?v=1MaQVAkv2sk",
-              "thumbnail": "https://i.ytimg.com/vi/1MaQVAkv2sk/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "nzQUf2ke9Sg",
-              "title": "Parçacıklar Nasıl Kütle Kazanır? | Atom Altı Parçacıklar ve Standart Model | PDF",
-              "url": "https://www.youtube.com/watch?v=nzQUf2ke9Sg",
-              "thumbnail": "https://i.ytimg.com/vi/nzQUf2ke9Sg/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "tCEpUxc69fg",
-              "title": "Soru Çözümü | Atom Altı Parçacıklar ve Büyük Patlama | PDF",
-              "url": "https://www.youtube.com/watch?v=tCEpUxc69fg",
-              "thumbnail": "https://i.ytimg.com/vi/tCEpUxc69fg/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "lebcQdK7rM0",
-              "title": "Neden Bazı Çekirdekler Kararsızdır? | Radyoaktivite | PDF",
-              "url": "https://www.youtube.com/watch?v=lebcQdK7rM0",
-              "thumbnail": "https://i.ytimg.com/vi/lebcQdK7rM0/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "meTg5OMlO58",
-              "title": "Alfa, Beta, Gama Işımaları | Radyoaktivite | Deney | PDF",
-              "url": "https://www.youtube.com/watch?v=meTg5OMlO58",
-              "thumbnail": "https://i.ytimg.com/vi/meTg5OMlO58/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "9LP6XSWCI94",
-              "title": "Fisyon ve Füzyon Tepkimeleri | Radyoaktivite | Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=9LP6XSWCI94",
-              "thumbnail": "https://i.ytimg.com/vi/9LP6XSWCI94/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "M2Os7fjDoUA",
-              "title": "Soru Çözümü | Radyoaktivite | PDF",
-              "url": "https://www.youtube.com/watch?v=M2Os7fjDoUA",
-              "thumbnail": "https://i.ytimg.com/vi/M2Os7fjDoUA/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "-laLxwXfSx0",
-              "title": "Michelson - Morley Deneyi | Animasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=-laLxwXfSx0",
-              "thumbnail": "https://i.ytimg.com/vi/-laLxwXfSx0/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "BNE2Fl_fmO4",
-              "title": "Zaman Nasıl Yavaşlar? | Temel Postulatlar - Göreli Zaman | Özel Görelilik | PDF",
-              "url": "https://www.youtube.com/watch?v=BNE2Fl_fmO4",
-              "thumbnail": "https://i.ytimg.com/vi/BNE2Fl_fmO4/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "r1eWDJF3duo",
-              "title": "Uzunluk Nasıl Kısalır? | İkizler Paradoksu - Göreli Uzunluk | Özel Görelilik | PDF",
-              "url": "https://www.youtube.com/watch?v=r1eWDJF3duo",
-              "thumbnail": "https://i.ytimg.com/vi/r1eWDJF3duo/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "meLyLr8N-Ro",
-              "title": "Işıma Nasıl Gerçekleşir? | Siyah Cisim Işıması | Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=meLyLr8N-Ro",
-              "thumbnail": "https://i.ytimg.com/vi/meLyLr8N-Ro/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "1eL5sn07Or0",
-              "title": "Kesikli Enerji Ne Demektir? | Siyah Cisim Işıması | PDF",
-              "url": "https://www.youtube.com/watch?v=1eL5sn07Or0",
-              "thumbnail": "https://i.ytimg.com/vi/1eL5sn07Or0/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "91GSWLSdkdI",
-              "title": "Hertz Deneyi - Foton Kavramı | Fotoelektrik Olay | Deney - Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=91GSWLSdkdI",
-              "thumbnail": "https://i.ytimg.com/vi/91GSWLSdkdI/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "EmNLNbSBQKc",
-              "title": "Fotoelektrik Denklemi - Enerji Frekans Grafiği | Fotoelektrik Olay | Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=EmNLNbSBQKc",
-              "thumbnail": "https://i.ytimg.com/vi/EmNLNbSBQKc/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "uAUG8lU0yOw",
-              "title": "Fotoelektrik Akımı - Doyma Gerilimi | Fotoelektrik Olay | PDF",
-              "url": "https://www.youtube.com/watch?v=uAUG8lU0yOw",
-              "thumbnail": "https://i.ytimg.com/vi/uAUG8lU0yOw/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "HWZJNAHMRao",
-              "title": "Kesme Gerilimi - Günlük Hayat Uygulamaları | Fotoelektrik Olay | PDF",
-              "url": "https://www.youtube.com/watch?v=HWZJNAHMRao",
-              "thumbnail": "https://i.ytimg.com/vi/HWZJNAHMRao/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "9KedBxY3iOo",
-              "title": "Soru Çözümü | Fotoelektrik Olay | PDF",
-              "url": "https://www.youtube.com/watch?v=9KedBxY3iOo",
-              "thumbnail": "https://i.ytimg.com/vi/9KedBxY3iOo/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "EsIkO1k5dEk",
-              "title": "Compton Saçılması | Deney | PDF",
-              "url": "https://www.youtube.com/watch?v=EsIkO1k5dEk",
-              "thumbnail": "https://i.ytimg.com/vi/EsIkO1k5dEk/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "NuVSkBbKeEM",
-              "title": "Işığın İkili Doğası - De Broglie Dalga Boyu | Madde Dalgaları | Animasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=NuVSkBbKeEM",
-              "thumbnail": "https://i.ytimg.com/vi/NuVSkBbKeEM/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "g3CF1AwOeuY",
-              "title": "Görüntüleme Teknolojileri | Modern Fiziğin Teknolojideki Uygulamaları | PDF",
-              "url": "https://www.youtube.com/watch?v=g3CF1AwOeuY",
-              "thumbnail": "https://i.ytimg.com/vi/g3CF1AwOeuY/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "eeHL7Bx_B8I",
-              "title": "Güneş Pilleri Nasıl Çalışır? | Yarı İletken Teknolojileri | PDF",
-              "url": "https://www.youtube.com/watch?v=eeHL7Bx_B8I",
-              "thumbnail": "https://i.ytimg.com/vi/eeHL7Bx_B8I/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "iBBLcA0_1lQ",
-              "title": "Süper İletkenler | Deney | Modern Fiziğin Teknolojideki Uygulamaları | PDF",
-              "url": "https://www.youtube.com/watch?v=iBBLcA0_1lQ",
-              "thumbnail": "https://i.ytimg.com/vi/iBBLcA0_1lQ/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "n-N8DthY01Q",
-              "title": "Nanoteknoloji ve Lazer Işınları | Simülasyon | PDF",
-              "url": "https://www.youtube.com/watch?v=n-N8DthY01Q",
-              "thumbnail": "https://i.ytimg.com/vi/n-N8DthY01Q/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            },
-            {
-              "id": "2x2VCEdrgIU",
-              "title": "Soru Çözümü | Modern Fiziğin Teknolojideki Uygulamaları | PDF",
-              "url": "https://www.youtube.com/watch?v=2x2VCEdrgIU",
-              "thumbnail": "https://i.ytimg.com/vi/2x2VCEdrgIU/hqdefault.jpg",
-              "channel": "Özcan Aykın"
-            }
-          ],
-          "contentComplete": true
         }
       ],
       "videos": [
+        {
+          "id": "h6-Mk5O14m0",
+          "title": "10. Sınıf Fizik 1. Dönem 2. Ortak Yazılı | Tüm Senaryolar | OYSS",
+          "url": "https://www.youtube.com/watch?v=h6-Mk5O14m0",
+          "thumbnail": "https://i.ytimg.com/vi/h6-Mk5O14m0/hqdefault.jpg",
+          "channel": "Özcan Aykın"
+        },
         {
           "id": "y4lx9Asj4wY",
           "title": "9. Sınıf Fizik 1. Dönem 2. Ortak Yazılı | Tüm Senaryolar | OYSS",
@@ -8788,16 +8466,9 @@
           "url": "https://www.youtube.com/watch?v=c6Zl3gJxmaA",
           "thumbnail": "https://i.ytimg.com/vi/c6Zl3gJxmaA/hqdefault.jpg",
           "channel": "Özcan Aykın"
-        },
-        {
-          "id": "WxWhotNmVgs",
-          "title": "Deneme - 13 | AYT Fizik 14 Deneme | 2026",
-          "url": "https://www.youtube.com/watch?v=WxWhotNmVgs",
-          "thumbnail": "https://i.ytimg.com/vi/WxWhotNmVgs/hqdefault.jpg",
-          "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-27T09:29:44.244Z"
+      "refreshedAt": "2026-12-28T10:25:57.446Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9687,7 +9358,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-27T09:29:51.793Z"
+      "refreshedAt": "2026-12-28T10:26:06.480Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10516,7 +10187,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-27T09:29:53.753Z"
+      "refreshedAt": "2026-12-28T10:26:08.533Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -11329,17 +11000,17 @@
       ],
       "videos": [
         {
-          "id": "_oJu67br9DQ",
-          "title": "TANZİMAT EDEBİYATI VE SANATÇILARI +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 8.Gün",
-          "url": "https://www.youtube.com/watch?v=_oJu67br9DQ",
-          "thumbnail": "https://i.ytimg.com/vi/_oJu67br9DQ/hqdefault.jpg",
-          "channel": "Deniz Hoca"
-        },
-        {
           "id": "eipNadKkDwA",
           "title": "11.Sınıf Edebiyat 1.Dönem 2.Yazılı FULL TEKRAR / Maarif Modeli",
           "url": "https://www.youtube.com/watch?v=eipNadKkDwA",
           "thumbnail": "https://i.ytimg.com/vi/eipNadKkDwA/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
+          "id": "_oJu67br9DQ",
+          "title": "TANZİMAT EDEBİYATI VE SANATÇILARI +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 8.Gün",
+          "url": "https://www.youtube.com/watch?v=_oJu67br9DQ",
+          "thumbnail": "https://i.ytimg.com/vi/_oJu67br9DQ/hqdefault.jpg",
           "channel": "Deniz Hoca"
         },
         {
@@ -11413,7 +11084,7 @@
           "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-27T09:30:26.623Z"
+      "refreshedAt": "2026-12-28T10:26:44.331Z"
     }
   }
 }
