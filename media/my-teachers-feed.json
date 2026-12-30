@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-29T10:06:01.936Z",
+  "generatedAt": "2026-12-30T09:59:08.200Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -16,7 +16,7 @@
         "Geometri"
       ],
       "archiveIndex": "media/my-teachers/eyup-b/index.json",
-      "videoCount": 4947,
+      "videoCount": 4948,
       "playlistCount": 73,
       "archiveComplete": true,
       "playlists": [
@@ -951,7 +951,7 @@
           "id": "PLXH23KK5BEgk",
           "title": "2027 YKS REHBERLİK",
           "url": "https://www.youtube.com/playlist?list=PLXH23KK5BEgk",
-          "videoCount": 21,
+          "videoCount": 22,
           "videos": [
             {
               "id": "6-FykvTaYQo",
@@ -1098,6 +1098,13 @@
               "title": "Korku ve Ümit | Çalışmalar Boşa Gitmiyor Ancak…",
               "url": "https://www.youtube.com/watch?v=LxF9oEz95cE",
               "thumbnail": "https://i.ytimg.com/vi/LxF9oEz95cE/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "1YYu5W3CZHU",
+              "title": "Hızlanmak için bunları yapacak mısın?",
+              "url": "https://www.youtube.com/watch?v=1YYu5W3CZHU",
+              "thumbnail": "https://i.ytimg.com/vi/1YYu5W3CZHU/hqdefault.jpg",
               "channel": "Eyüp B. Matematik Geometri"
             }
           ],
@@ -1600,6 +1607,13 @@
       ],
       "videos": [
         {
+          "id": "1YYu5W3CZHU",
+          "title": "Hızlanmak için bunları yapacak mısın?",
+          "url": "https://www.youtube.com/watch?v=1YYu5W3CZHU",
+          "thumbnail": "https://i.ytimg.com/vi/1YYu5W3CZHU/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
           "id": "7Wbmg6Pm-7s",
           "title": "TYT Geometri 1.Deneme Çözümleri Eyüp B TYT-AYT Geometri Denemeleri",
           "url": "https://www.youtube.com/watch?v=7Wbmg6Pm-7s",
@@ -1675,16 +1689,9 @@
           "url": "https://www.youtube.com/watch?v=n1woahKNGfw",
           "thumbnail": "https://i.ytimg.com/vi/n1woahKNGfw/hqdefault.jpg",
           "channel": "Eyüp B."
-        },
-        {
-          "id": "05TBzVcFOLA",
-          "title": "Eyüp B TYT AYT geometri denemeleri Çıktı | 10tyt 15 ayt deneme",
-          "url": "https://www.youtube.com/watch?v=05TBzVcFOLA",
-          "thumbnail": "https://i.ytimg.com/vi/05TBzVcFOLA/hqdefault.jpg",
-          "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-29T09:59:06.531Z"
+      "refreshedAt": "2026-12-30T09:51:32.977Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -1697,10 +1704,75 @@
         "Geometri"
       ],
       "archiveIndex": "media/my-teachers/3d-yayinlari/index.json",
-      "videoCount": 28468,
-      "playlistCount": 414,
+      "videoCount": 28476,
+      "playlistCount": 415,
       "archiveComplete": false,
       "playlists": [
+        {
+          "id": "PLLxIgWW-dzJY",
+          "title": "2027 3D Türkiye Geneli Deneme Sınavı 2 - TYT",
+          "url": "https://www.youtube.com/playlist?list=PLLxIgWW-dzJY",
+          "videoCount": 8,
+          "videos": [
+            {
+              "id": "aVtA3WPrfgY",
+              "title": "3D Türkiye Geneli Deneme Sınavı 2 - TYT B Kitapçığı Matematik Soru Çözümleri",
+              "url": "https://www.youtube.com/watch?v=aVtA3WPrfgY",
+              "thumbnail": "https://i.ytimg.com/vi/aVtA3WPrfgY/hqdefault.jpg",
+              "channel": "3D Yayınları"
+            },
+            {
+              "id": "-ztnHAvH5D4",
+              "title": "3D Türkiye Geneli Deneme Sınavı 2 - TYT A Kitapçığı Sosyal Bilimler Soru Çözümleri",
+              "url": "https://www.youtube.com/watch?v=-ztnHAvH5D4",
+              "thumbnail": "https://i.ytimg.com/vi/-ztnHAvH5D4/hqdefault.jpg",
+              "channel": "3D Yayınları"
+            },
+            {
+              "id": "askrJmkdpho",
+              "title": "3D Türkiye Geneli Deneme Sınavı 2 - TYT A Kitapçığı Matematik Soru Çözümleri",
+              "url": "https://www.youtube.com/watch?v=askrJmkdpho",
+              "thumbnail": "https://i.ytimg.com/vi/askrJmkdpho/hqdefault.jpg",
+              "channel": "3D Yayınları"
+            },
+            {
+              "id": "E4S74ybTI2E",
+              "title": "3D Türkiye Geneli Deneme Sınavı 2 - TYT A Kitapçığı Türkçe Soru Çözümleri",
+              "url": "https://www.youtube.com/watch?v=E4S74ybTI2E",
+              "thumbnail": "https://i.ytimg.com/vi/E4S74ybTI2E/hqdefault.jpg",
+              "channel": "3D Yayınları"
+            },
+            {
+              "id": "_K7sHEu215s",
+              "title": "3D Türkiye Geneli Deneme Sınavı 2 - TYT B Kitapçığı Fen Bilimleri Soru Çözümleri",
+              "url": "https://www.youtube.com/watch?v=_K7sHEu215s",
+              "thumbnail": "https://i.ytimg.com/vi/_K7sHEu215s/hqdefault.jpg",
+              "channel": "3D Yayınları"
+            },
+            {
+              "id": "c1nTktjtC7w",
+              "title": "3D Türkiye Geneli Deneme Sınavı 2 - TYT A Kitapçığı Fen bilimleri Soru Çözümleri",
+              "url": "https://www.youtube.com/watch?v=c1nTktjtC7w",
+              "thumbnail": "https://i.ytimg.com/vi/c1nTktjtC7w/hqdefault.jpg",
+              "channel": "3D Yayınları"
+            },
+            {
+              "id": "Egie9ixiEcI",
+              "title": "3D Türkiye Geneli Deneme Sınavı 2 - TYT B Kitapçığı Türkçe Soru Çözümleri",
+              "url": "https://www.youtube.com/watch?v=Egie9ixiEcI",
+              "thumbnail": "https://i.ytimg.com/vi/Egie9ixiEcI/hqdefault.jpg",
+              "channel": "3D Yayınları"
+            },
+            {
+              "id": "iVAPasUS51s",
+              "title": "3D Türkiye Geneli Deneme Sınavı 2 - TYT B Kitapçığı Sosyal Bilimler Soru Çözümleri",
+              "url": "https://www.youtube.com/watch?v=iVAPasUS51s",
+              "thumbnail": "https://i.ytimg.com/vi/iVAPasUS51s/hqdefault.jpg",
+              "channel": "3D Yayınları"
+            }
+          ],
+          "contentComplete": true
+        },
         {
           "id": "PLfK1XnUk_Upc",
           "title": "2027 3D Türkiye Geneli Deneme Sınavı 1 - TYT",
@@ -2477,85 +2549,6 @@
             }
           ],
           "contentComplete": true
-        },
-        {
-          "id": "PLHKFDO2DXqMo",
-          "title": "AYT MATEMATİK SİMÜLASYON DENEMELERİ 2027 | FATİH DEMİRKAYA",
-          "url": "https://www.youtube.com/playlist?list=PLHKFDO2DXqMo",
-          "videoCount": 10,
-          "videos": [
-            {
-              "id": "W4HmLjKVuo8",
-              "title": "AYT 3D Matematik Simülasyon Denemeleri Deneme 10 Soru Çözümleri | Fatih Demirkaya",
-              "url": "https://www.youtube.com/watch?v=W4HmLjKVuo8",
-              "thumbnail": "https://i.ytimg.com/vi/W4HmLjKVuo8/hqdefault.jpg",
-              "channel": "3D Yayınları"
-            },
-            {
-              "id": "DxoeqSiGmtQ",
-              "title": "AYT 3D Matematik Simülasyon Denemeleri Deneme 09 Soru Çözümleri | Fatih Demirkaya",
-              "url": "https://www.youtube.com/watch?v=DxoeqSiGmtQ",
-              "thumbnail": "https://i.ytimg.com/vi/DxoeqSiGmtQ/hqdefault.jpg",
-              "channel": "3D Yayınları"
-            },
-            {
-              "id": "XtD51OJac1k",
-              "title": "AYT 3D Matematik Simülasyon Denemeleri Deneme 08 Soru Çözümleri | Fatih Demirkaya",
-              "url": "https://www.youtube.com/watch?v=XtD51OJac1k",
-              "thumbnail": "https://i.ytimg.com/vi/XtD51OJac1k/hqdefault.jpg",
-              "channel": "3D Yayınları"
-            },
-            {
-              "id": "NMkEslWu5VI",
-              "title": "AYT 3D Matematik Simülasyon Denemeleri Deneme 07 Soru Çözümleri | Fatih Demirkaya",
-              "url": "https://www.youtube.com/watch?v=NMkEslWu5VI",
-              "thumbnail": "https://i.ytimg.com/vi/NMkEslWu5VI/hqdefault.jpg",
-              "channel": "3D Yayınları"
-            },
-            {
-              "id": "WuodsJ4uxBo",
-              "title": "AYT 3D Matematik Simülasyon Denemeleri Deneme 06 Soru Çözümleri | Fatih Demirkaya",
-              "url": "https://www.youtube.com/watch?v=WuodsJ4uxBo",
-              "thumbnail": "https://i.ytimg.com/vi/WuodsJ4uxBo/hqdefault.jpg",
-              "channel": "3D Yayınları"
-            },
-            {
-              "id": "vSQnbZx4z7s",
-              "title": "AYT 3D Matematik Simülasyon Denemeleri Deneme 05 Soru Çözümleri | Fatih Demirkaya",
-              "url": "https://www.youtube.com/watch?v=vSQnbZx4z7s",
-              "thumbnail": "https://i.ytimg.com/vi/vSQnbZx4z7s/hqdefault.jpg",
-              "channel": "3D Yayınları"
-            },
-            {
-              "id": "qobmNfB24DM",
-              "title": "AYT 3D Matematik Simülasyon Denemeleri Deneme 04 Soru Çözümleri | Fatih Demirkaya",
-              "url": "https://www.youtube.com/watch?v=qobmNfB24DM",
-              "thumbnail": "https://i.ytimg.com/vi/qobmNfB24DM/hqdefault.jpg",
-              "channel": "3D Yayınları"
-            },
-            {
-              "id": "aR0V5A-E9qY",
-              "title": "AYT 3D Matematik Simülasyon Denemeleri Deneme 03 Soru Çözümleri | Fatih Demirkaya",
-              "url": "https://www.youtube.com/watch?v=aR0V5A-E9qY",
-              "thumbnail": "https://i.ytimg.com/vi/aR0V5A-E9qY/hqdefault.jpg",
-              "channel": "3D Yayınları"
-            },
-            {
-              "id": "otRuWm9JUTc",
-              "title": "AYT 3D Matematik Simülasyon Denemeleri Deneme 02 Soru Çözümleri | Fatih Demirkaya",
-              "url": "https://www.youtube.com/watch?v=otRuWm9JUTc",
-              "thumbnail": "https://i.ytimg.com/vi/otRuWm9JUTc/hqdefault.jpg",
-              "channel": "3D Yayınları"
-            },
-            {
-              "id": "7r_BFe68cDM",
-              "title": "AYT 3D Matematik Simülasyon Denemeleri Deneme 01 Soru Çözümleri | Fatih Demirkaya",
-              "url": "https://www.youtube.com/watch?v=7r_BFe68cDM",
-              "thumbnail": "https://i.ytimg.com/vi/7r_BFe68cDM/hqdefault.jpg",
-              "channel": "3D Yayınları"
-            }
-          ],
-          "contentComplete": true
         }
       ],
       "videos": [
@@ -2644,7 +2637,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-29T10:04:19.466Z"
+      "refreshedAt": "2026-12-30T09:57:05.311Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -2656,7 +2649,7 @@
         "Kimya"
       ],
       "archiveIndex": "media/my-teachers/ferrum/index.json",
-      "videoCount": 1220,
+      "videoCount": 1223,
       "playlistCount": 114,
       "archiveComplete": true,
       "playlists": [
@@ -2820,8 +2813,29 @@
           "id": "PLTIdGhhzPaVQ",
           "title": "2028 MAARİF 1. Aşama(TYT) Kampı | Yeni Müfredat",
           "url": "https://www.youtube.com/playlist?list=PLTIdGhhzPaVQ",
-          "videoCount": 22,
+          "videoCount": 25,
           "videos": [
+            {
+              "id": "OMIFossF0vc",
+              "title": "9. Sınıf Kimya 25. Ders | Kovalent Bileşiklerin Adlandırılması | MAARİF",
+              "url": "https://www.youtube.com/watch?v=OMIFossF0vc",
+              "thumbnail": "https://i.ytimg.com/vi/OMIFossF0vc/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "mSsPo8jcsXs",
+              "title": "9. Sınıf Kimya 24. Ders | İyonik Bileşiklerin Adlandırılması | MAARİF",
+              "url": "https://www.youtube.com/watch?v=mSsPo8jcsXs",
+              "thumbnail": "https://i.ytimg.com/vi/mSsPo8jcsXs/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "NplkcWn2hbE",
+              "title": "9. Sınıf Kimya 23. Ders | Polar ve Apolar Moleküller | Molekül Polarlığı",
+              "url": "https://www.youtube.com/watch?v=NplkcWn2hbE",
+              "thumbnail": "https://i.ytimg.com/vi/NplkcWn2hbE/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
             {
               "id": "raEBm1JkuYg",
               "title": "9. Sınıf Kimya 22. Ders | Lewis Nokta Yapısı | Dublet ve Oktet | MAARİF",
@@ -2983,7 +2997,7 @@
           "id": "PLbNLh4XXuKso",
           "title": "9. Sınıf Maarif Kimya | Yeni Müfredat",
           "url": "https://www.youtube.com/playlist?list=PLbNLh4XXuKso",
-          "videoCount": 23,
+          "videoCount": 26,
           "videos": [
             {
               "id": "GPEn7YBf3Mw",
@@ -3144,6 +3158,27 @@
               "title": "9. Sınıf Kimya 22. Ders | Lewis Nokta Yapısı | Dublet ve Oktet | MAARİF",
               "url": "https://www.youtube.com/watch?v=raEBm1JkuYg",
               "thumbnail": "https://i.ytimg.com/vi/raEBm1JkuYg/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "NplkcWn2hbE",
+              "title": "9. Sınıf Kimya 23. Ders | Polar ve Apolar Moleküller | Molekül Polarlığı",
+              "url": "https://www.youtube.com/watch?v=NplkcWn2hbE",
+              "thumbnail": "https://i.ytimg.com/vi/NplkcWn2hbE/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "mSsPo8jcsXs",
+              "title": "9. Sınıf Kimya 24. Ders | İyonik Bileşiklerin Adlandırılması | MAARİF",
+              "url": "https://www.youtube.com/watch?v=mSsPo8jcsXs",
+              "thumbnail": "https://i.ytimg.com/vi/mSsPo8jcsXs/hqdefault.jpg",
+              "channel": "Ferrum"
+            },
+            {
+              "id": "OMIFossF0vc",
+              "title": "9. Sınıf Kimya 25. Ders | Kovalent Bileşiklerin Adlandırılması | MAARİF",
+              "url": "https://www.youtube.com/watch?v=OMIFossF0vc",
+              "thumbnail": "https://i.ytimg.com/vi/OMIFossF0vc/hqdefault.jpg",
               "channel": "Ferrum"
             }
           ],
@@ -4212,6 +4247,27 @@
       ],
       "videos": [
         {
+          "id": "OMIFossF0vc",
+          "title": "9. Sınıf Kimya 25. Ders | Kovalent Bileşiklerin Adlandırılması | MAARİF",
+          "url": "https://www.youtube.com/watch?v=OMIFossF0vc",
+          "thumbnail": "https://i.ytimg.com/vi/OMIFossF0vc/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
+          "id": "mSsPo8jcsXs",
+          "title": "9. Sınıf Kimya 24. Ders | İyonik Bileşiklerin Adlandırılması | MAARİF",
+          "url": "https://www.youtube.com/watch?v=mSsPo8jcsXs",
+          "thumbnail": "https://i.ytimg.com/vi/mSsPo8jcsXs/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
+          "id": "NplkcWn2hbE",
+          "title": "9. Sınıf Kimya 23. Ders | Polar ve Apolar Moleküller | Molekül Polarlığı",
+          "url": "https://www.youtube.com/watch?v=NplkcWn2hbE",
+          "thumbnail": "https://i.ytimg.com/vi/NplkcWn2hbE/hqdefault.jpg",
+          "channel": "Ferrum"
+        },
+        {
           "id": "raEBm1JkuYg",
           "title": "9. Sınıf Kimya 22. Ders | Lewis Nokta Yapısı | Dublet ve Oktet | MAARİF",
           "url": "https://www.youtube.com/watch?v=raEBm1JkuYg",
@@ -4273,30 +4329,9 @@
           "url": "https://www.youtube.com/watch?v=d9G2SJoFS0w",
           "thumbnail": "https://i.ytimg.com/vi/d9G2SJoFS0w/hqdefault.jpg",
           "channel": "Ferrum"
-        },
-        {
-          "id": "fZ3EcvE5zEs",
-          "title": "Yoruldun mu? Yeniden Başlamak | YKS 2027 Motivasyon",
-          "url": "https://www.youtube.com/watch?v=fZ3EcvE5zEs",
-          "thumbnail": "https://i.ytimg.com/vi/fZ3EcvE5zEs/hqdefault.jpg",
-          "channel": "Ferrum"
-        },
-        {
-          "id": "Mxbt2ZB8d2Y",
-          "title": "10. Sınıf Kimya 16. Ders | Gazların Özelliklerini Etkileyen Nicelikler | Gazlar | MAARİF",
-          "url": "https://www.youtube.com/watch?v=Mxbt2ZB8d2Y",
-          "thumbnail": "https://i.ytimg.com/vi/Mxbt2ZB8d2Y/hqdefault.jpg",
-          "channel": "Ferrum"
-        },
-        {
-          "id": "K7mF4E7Xsqg",
-          "title": "10. Sınıf Kimya 15. Ders | Gazların Genel Özellikleri | Gazlar | MAARİF",
-          "url": "https://www.youtube.com/watch?v=K7mF4E7Xsqg",
-          "thumbnail": "https://i.ytimg.com/vi/K7mF4E7Xsqg/hqdefault.jpg",
-          "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-29T10:04:54.313Z"
+      "refreshedAt": "2026-12-30T09:57:46.889Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -5682,7 +5717,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-29T10:05:03.951Z"
+      "refreshedAt": "2026-12-30T09:57:58.833Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -5694,7 +5729,7 @@
         "Fizik"
       ],
       "archiveIndex": "media/my-teachers/ozcan-aykin/index.json",
-      "videoCount": 658,
+      "videoCount": 659,
       "playlistCount": 16,
       "archiveComplete": true,
       "playlists": [
@@ -7792,13 +7827,27 @@
           "id": "PLPniG_p1kwa4",
           "title": "Yazılı Provaları",
           "url": "https://www.youtube.com/playlist?list=PLPniG_p1kwa4",
-          "videoCount": 1,
+          "videoCount": 3,
           "videos": [
+            {
+              "id": "9turLGw9eK8",
+              "title": "11. Sınıf Fizik 1. Dönem 2. Ortak Yazılı | Tüm Senaryolar | OYSS",
+              "url": "https://www.youtube.com/watch?v=9turLGw9eK8",
+              "thumbnail": "https://i.ytimg.com/vi/9turLGw9eK8/hqdefault.jpg",
+              "channel": "Özcan Aykın FİZİK"
+            },
             {
               "id": "h6-Mk5O14m0",
               "title": "10. Sınıf Fizik 1. Dönem 2. Ortak Yazılı | Tüm Senaryolar | OYSS",
               "url": "https://www.youtube.com/watch?v=h6-Mk5O14m0",
               "thumbnail": "https://i.ytimg.com/vi/h6-Mk5O14m0/hqdefault.jpg",
+              "channel": "Özcan Aykın FİZİK"
+            },
+            {
+              "id": "y4lx9Asj4wY",
+              "title": "9. Sınıf Fizik 1. Dönem 2. Ortak Yazılı | Tüm Senaryolar | OYSS",
+              "url": "https://www.youtube.com/watch?v=y4lx9Asj4wY",
+              "thumbnail": "https://i.ytimg.com/vi/y4lx9Asj4wY/hqdefault.jpg",
               "channel": "Özcan Aykın FİZİK"
             }
           ],
@@ -8419,6 +8468,13 @@
       ],
       "videos": [
         {
+          "id": "9turLGw9eK8",
+          "title": "11. Sınıf Fizik 1. Dönem 2. Ortak Yazılı | Tüm Senaryolar | OYSS",
+          "url": "https://www.youtube.com/watch?v=9turLGw9eK8",
+          "thumbnail": "https://i.ytimg.com/vi/9turLGw9eK8/hqdefault.jpg",
+          "channel": "Özcan Aykın"
+        },
+        {
           "id": "h6-Mk5O14m0",
           "title": "10. Sınıf Fizik 1. Dönem 2. Ortak Yazılı | Tüm Senaryolar | OYSS",
           "url": "https://www.youtube.com/watch?v=h6-Mk5O14m0",
@@ -8494,16 +8550,9 @@
           "url": "https://www.youtube.com/watch?v=FQ1lkZ9JQnI",
           "thumbnail": "https://i.ytimg.com/vi/FQ1lkZ9JQnI/hqdefault.jpg",
           "channel": "Özcan Aykın"
-        },
-        {
-          "id": "c6Zl3gJxmaA",
-          "title": "Deneme - 14 | AYT Fizik 14 Deneme | 2026",
-          "url": "https://www.youtube.com/watch?v=c6Zl3gJxmaA",
-          "thumbnail": "https://i.ytimg.com/vi/c6Zl3gJxmaA/hqdefault.jpg",
-          "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-29T10:05:15.660Z"
+      "refreshedAt": "2026-12-30T09:58:12.908Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -9393,7 +9442,7 @@
           "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-29T10:05:24.125Z"
+      "refreshedAt": "2026-12-30T09:58:22.815Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10222,7 +10271,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-29T10:05:26.216Z"
+      "refreshedAt": "2026-12-30T09:58:25.393Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10235,7 +10284,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2366,
+      "videoCount": 2368,
       "playlistCount": 78,
       "archiveComplete": true,
       "playlists": [
@@ -10243,8 +10292,15 @@
           "id": "PLNxZnq9nsLRM",
           "title": "15 GÜNDE AYT EDEBİYAT 2027",
           "url": "https://www.youtube.com/playlist?list=PLNxZnq9nsLRM",
-          "videoCount": 10,
+          "videoCount": 12,
           "videos": [
+            {
+              "id": "wQrqlisgHvA",
+              "title": "MİLLİ EDEBİYAT VE SANATÇILARI +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 10.Gün",
+              "url": "https://www.youtube.com/watch?v=wQrqlisgHvA",
+              "thumbnail": "https://i.ytimg.com/vi/wQrqlisgHvA/hqdefault.jpg",
+              "channel": "Deniz Hoca"
+            },
             {
               "id": "GntiuFus_oM",
               "title": "SERVETİFÜNUN VE SANATÇILARI +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 9.Gün",
@@ -10313,6 +10369,13 @@
               "title": "Sürprizli Video: 15 Günde AYT EDEBİYAT Bitirme Kampı 2027",
               "url": "https://www.youtube.com/watch?v=AQHPBdcuoVA",
               "thumbnail": "https://i.ytimg.com/vi/AQHPBdcuoVA/hqdefault.jpg",
+              "channel": "Deniz Hoca"
+            },
+            {
+              "id": "jrd8CH5lhyU",
+              "title": "CUMHURİYET DÖNEMİ ŞİİR VE ŞAİRLERİ 1 +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 10.Gün",
+              "url": "https://www.youtube.com/watch?v=jrd8CH5lhyU",
+              "thumbnail": "https://i.ytimg.com/vi/jrd8CH5lhyU/hqdefault.jpg",
               "channel": "Deniz Hoca"
             }
           ],
@@ -11042,6 +11105,13 @@
       ],
       "videos": [
         {
+          "id": "wQrqlisgHvA",
+          "title": "MİLLİ EDEBİYAT VE SANATÇILARI +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 10.Gün",
+          "url": "https://www.youtube.com/watch?v=wQrqlisgHvA",
+          "thumbnail": "https://i.ytimg.com/vi/wQrqlisgHvA/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
           "id": "GntiuFus_oM",
           "title": "SERVETİFÜNUN VE SANATÇILARI +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 9.Gün",
           "url": "https://www.youtube.com/watch?v=GntiuFus_oM",
@@ -11117,16 +11187,9 @@
           "url": "https://www.youtube.com/watch?v=Plb7qOs17TI",
           "thumbnail": "https://i.ytimg.com/vi/Plb7qOs17TI/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "_0pV5XGsPyM",
-          "title": "SÖZ SANATLARI - EDEBİ AKIMLAR +2 NET / 15 Günde AYT Edebiyat Kampı 2027 / 3.Gün",
-          "url": "https://www.youtube.com/watch?v=_0pV5XGsPyM",
-          "thumbnail": "https://i.ytimg.com/vi/_0pV5XGsPyM/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-29T10:06:01.931Z"
+      "refreshedAt": "2026-12-30T09:59:08.191Z"
     }
   }
 }
