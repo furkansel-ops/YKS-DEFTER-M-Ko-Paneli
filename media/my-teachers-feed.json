@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-30T09:59:08.200Z",
+  "generatedAt": "2026-12-31T09:57:24.454Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -1691,7 +1691,7 @@
           "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-30T09:51:32.977Z"
+      "refreshedAt": "2026-12-31T09:50:40.323Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -2637,7 +2637,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-30T09:57:05.311Z"
+      "refreshedAt": "2026-12-31T09:55:46.670Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -4331,7 +4331,7 @@
           "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-30T09:57:46.889Z"
+      "refreshedAt": "2026-12-31T09:56:19.098Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -4343,7 +4343,7 @@
         "Biyoloji"
       ],
       "archiveIndex": "media/my-teachers/biosem/index.json",
-      "videoCount": 502,
+      "videoCount": 505,
       "playlistCount": 16,
       "archiveComplete": true,
       "playlists": [
@@ -4927,7 +4927,7 @@
           "id": "PLPiKfgD2PWLY",
           "title": "Biyoloji 26-27 Yazılı Hazırlıkları",
           "url": "https://www.youtube.com/playlist?list=PLPiKfgD2PWLY",
-          "videoCount": 8,
+          "videoCount": 10,
           "videos": [
             {
               "id": "Gezsr1bV8uE",
@@ -4984,6 +4984,20 @@
               "url": "https://www.youtube.com/watch?v=6iAXf2hs7Lc",
               "thumbnail": "https://i.ytimg.com/vi/6iAXf2hs7Lc/hqdefault.jpg",
               "channel": "Biosem"
+            },
+            {
+              "id": "_19tnGCo30A",
+              "title": "9. Sınıf Biyoloji 1. Dönem 2. Yazılı Genel Tekrar | Dosia | Biosem",
+              "url": "https://www.youtube.com/watch?v=_19tnGCo30A",
+              "thumbnail": "https://i.ytimg.com/vi/_19tnGCo30A/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
+            },
+            {
+              "id": "7pmpQ9Djevk",
+              "title": "10. Sınıf Biyoloji 1. Dönem 2. Yazılı Genel Tekrar | Dosia | Biosem",
+              "url": "https://www.youtube.com/watch?v=7pmpQ9Djevk",
+              "thumbnail": "https://i.ytimg.com/vi/7pmpQ9Djevk/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
             }
           ],
           "contentComplete": true
@@ -4992,8 +5006,15 @@
           "id": "PLMkKvY88diDE",
           "title": "10. SINIF Maarif Model 2027 | MEB | BİYOLOJİ",
           "url": "https://www.youtube.com/playlist?list=PLMkKvY88diDE",
-          "videoCount": 19,
+          "videoCount": 20,
           "videos": [
+            {
+              "id": "7pmpQ9Djevk",
+              "title": "10. Sınıf Biyoloji 1. Dönem 2. Yazılı Genel Tekrar | Dosia | Biosem",
+              "url": "https://www.youtube.com/watch?v=7pmpQ9Djevk",
+              "thumbnail": "https://i.ytimg.com/vi/7pmpQ9Djevk/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
+            },
             {
               "id": "_NduiSmGnfE",
               "title": "Fermantasyon | Etil Alkol ve Laktik Asit Fermantasyonu | 10. Sınıf Biyoloji Konu Anlatımı",
@@ -5134,8 +5155,15 @@
           "id": "PLNgjhYy7HAMY",
           "title": "9. SINIF Maarif Model 2027 | MEB | BİYOLOJİ",
           "url": "https://www.youtube.com/playlist?list=PLNgjhYy7HAMY",
-          "videoCount": 11,
+          "videoCount": 12,
           "videos": [
+            {
+              "id": "_19tnGCo30A",
+              "title": "9. Sınıf Biyoloji 1. Dönem 2. Yazılı Genel Tekrar | Dosia | Biosem",
+              "url": "https://www.youtube.com/watch?v=_19tnGCo30A",
+              "thumbnail": "https://i.ytimg.com/vi/_19tnGCo30A/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
+            },
             {
               "id": "vRIYECoAUb0",
               "title": "Polisakkaritler | 9. Sınıf Biyoloji Konu Anlatımı | Dosia Materyalleri",
@@ -5220,8 +5248,15 @@
           "id": "PLQUvAy0iZ3Fc",
           "title": "11. SINIF Maarif Model 2027 | MEB | BİYOLOJİ",
           "url": "https://www.youtube.com/playlist?list=PLQUvAy0iZ3Fc",
-          "videoCount": 12,
+          "videoCount": 13,
           "videos": [
+            {
+              "id": "tnjC1LaBBaI",
+              "title": "11. Sınıf Biyoloji 1. Dönem 2. Yazılı Genel Tekrar | Dosia | Biosem",
+              "url": "https://www.youtube.com/watch?v=tnjC1LaBBaI",
+              "thumbnail": "https://i.ytimg.com/vi/tnjC1LaBBaI/hqdefault.jpg",
+              "channel": "Biosem Biyoloji"
+            },
             {
               "id": "g31aSbLTgkc",
               "title": "Harekete Dayalı Tepki: Kemik, Kıkırdak ve Kas Doku | 11. Sınıf Biyoloji Konu Anlatımı",
@@ -5633,6 +5668,27 @@
       ],
       "videos": [
         {
+          "id": "tnjC1LaBBaI",
+          "title": "11. Sınıf Biyoloji 1. Dönem 2. Yazılı Genel Tekrar | Dosia | Biosem",
+          "url": "https://www.youtube.com/watch?v=tnjC1LaBBaI",
+          "thumbnail": "https://i.ytimg.com/vi/tnjC1LaBBaI/hqdefault.jpg",
+          "channel": "Biosem"
+        },
+        {
+          "id": "7pmpQ9Djevk",
+          "title": "10. Sınıf Biyoloji 1. Dönem 2. Yazılı Genel Tekrar | Dosia | Biosem",
+          "url": "https://www.youtube.com/watch?v=7pmpQ9Djevk",
+          "thumbnail": "https://i.ytimg.com/vi/7pmpQ9Djevk/hqdefault.jpg",
+          "channel": "Biosem"
+        },
+        {
+          "id": "_19tnGCo30A",
+          "title": "9. Sınıf Biyoloji 1. Dönem 2. Yazılı Genel Tekrar | Dosia | Biosem",
+          "url": "https://www.youtube.com/watch?v=_19tnGCo30A",
+          "thumbnail": "https://i.ytimg.com/vi/_19tnGCo30A/hqdefault.jpg",
+          "channel": "Biosem"
+        },
+        {
           "id": "g31aSbLTgkc",
           "title": "Harekete Dayalı Tepki: Kemik, Kıkırdak ve Kas Doku | 11. Sınıf Biyoloji Konu Anlatımı",
           "url": "https://www.youtube.com/watch?v=g31aSbLTgkc",
@@ -5694,30 +5750,9 @@
           "url": "https://www.youtube.com/watch?v=WhF7ucVrwu0",
           "thumbnail": "https://i.ytimg.com/vi/WhF7ucVrwu0/hqdefault.jpg",
           "channel": "Biosem"
-        },
-        {
-          "id": "R95byXEwGqM",
-          "title": "Glikoliz ve Krebs Döngüsü | Pirüvat Oksidasyonu, Krebs'e Hazırlık | 10. Sınıf Biyoloji Konu Anlatımı",
-          "url": "https://www.youtube.com/watch?v=R95byXEwGqM",
-          "thumbnail": "https://i.ytimg.com/vi/R95byXEwGqM/hqdefault.jpg",
-          "channel": "Biosem"
-        },
-        {
-          "id": "64WVNcS0xeM",
-          "title": "Hücresel Solunum Özet | Oksijenli Solunum: Glikoliz, Krebs, ETS | 10. Sınıf Biyoloji Konu Anlatımı",
-          "url": "https://www.youtube.com/watch?v=64WVNcS0xeM",
-          "thumbnail": "https://i.ytimg.com/vi/64WVNcS0xeM/hqdefault.jpg",
-          "channel": "Biosem"
-        },
-        {
-          "id": "Qks8vDdCkzU",
-          "title": "Besinlerin Emilimi | 10. Sınıf Biyoloji Konu Anlatımı | Dosia",
-          "url": "https://www.youtube.com/watch?v=Qks8vDdCkzU",
-          "thumbnail": "https://i.ytimg.com/vi/Qks8vDdCkzU/hqdefault.jpg",
-          "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-30T09:57:58.833Z"
+      "refreshedAt": "2026-12-31T09:56:28.634Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -8552,7 +8587,7 @@
           "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-30T09:58:12.908Z"
+      "refreshedAt": "2026-12-31T09:56:40.018Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -8565,8 +8600,8 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/kadir-gumus/index.json",
-      "videoCount": 269,
-      "playlistCount": 29,
+      "videoCount": 270,
+      "playlistCount": 30,
       "archiveComplete": true,
       "playlists": [
         {
@@ -9022,6 +9057,22 @@
           "contentComplete": true
         },
         {
+          "id": "PLDqe1dzFmXn8",
+          "title": "1. DÖNEM 2. YAZILI ÇALIŞMALARI (9-10-11. SINIF)",
+          "url": "https://www.youtube.com/playlist?list=PLDqe1dzFmXn8",
+          "videoCount": 1,
+          "videos": [
+            {
+              "id": "Hs3vfB7hIwY",
+              "title": "9. Sınıf Türk Dili ve Edebiyatı 1. Dönem 2. Yazılı | 4 Senaryoya Göre Genel Tekrar + PDF",
+              "url": "https://www.youtube.com/watch?v=Hs3vfB7hIwY",
+              "thumbnail": "https://i.ytimg.com/vi/Hs3vfB7hIwY/hqdefault.jpg",
+              "channel": "Kadir Gümüş"
+            }
+          ],
+          "contentComplete": true
+        },
+        {
           "id": "PLafaoiA9RwWY",
           "title": "10 GÜNDE TYT KAMPI - YANKI (Kadir GÜMÜŞ)",
           "url": "https://www.youtube.com/playlist?list=PLafaoiA9RwWY",
@@ -9229,8 +9280,15 @@
           "id": "PLbJSnKeFOIks",
           "title": "9. SINIF - MAARİF (ÖZET KONU ANLATIM) (TÜRK DİLİ VE EDEBİYATI)",
           "url": "https://www.youtube.com/playlist?list=PLbJSnKeFOIks",
-          "videoCount": 11,
+          "videoCount": 12,
           "videos": [
+            {
+              "id": "Hs3vfB7hIwY",
+              "title": "9. Sınıf Türk Dili ve Edebiyatı 1. Dönem 2. Yazılı | 4 Senaryoya Göre Genel Tekrar + PDF",
+              "url": "https://www.youtube.com/watch?v=Hs3vfB7hIwY",
+              "thumbnail": "https://i.ytimg.com/vi/Hs3vfB7hIwY/hqdefault.jpg",
+              "channel": "Kadir Gümüş"
+            },
             {
               "id": "cg2gWnZugvc",
               "title": "11. Ses Bilgisi (9. Sınıf 1. Tema) KADİR GÜMÜŞ",
@@ -9310,53 +9368,16 @@
             }
           ],
           "contentComplete": true
-        },
-        {
-          "id": "PLYdcKFkWayl8",
-          "title": "1. DÖNEM 1. YAZILILAR (2027) (5-6-7-8. SINIFLAR)",
-          "url": "https://www.youtube.com/playlist?list=PLYdcKFkWayl8",
-          "videoCount": 5,
-          "videos": [
-            {
-              "id": "kUiynIoV5Ow",
-              "title": "8. SINIF - TÜRKÇE- 1. DÖNEM 1. YAZILI - OYSS (Kadir GÜMÜŞ)",
-              "url": "https://www.youtube.com/watch?v=kUiynIoV5Ow",
-              "thumbnail": "https://i.ytimg.com/vi/kUiynIoV5Ow/hqdefault.jpg",
-              "channel": "Kadir Gümüş"
-            },
-            {
-              "id": "lYBH78z-Fi8",
-              "title": "7. SINIF - TÜRKÇE- MAARİF 1. DÖNEM 1. YAZILI - OYSS (Kadir GÜMÜŞ)",
-              "url": "https://www.youtube.com/watch?v=lYBH78z-Fi8",
-              "thumbnail": "https://i.ytimg.com/vi/lYBH78z-Fi8/hqdefault.jpg",
-              "channel": "Kadir Gümüş"
-            },
-            {
-              "id": "nKzxHl_wUAk",
-              "title": "6. SINIF - TÜRKÇE- MAARİF 1. DÖNEM 1. YAZILI - OYSS (Kadir GÜMÜŞ)",
-              "url": "https://www.youtube.com/watch?v=nKzxHl_wUAk",
-              "thumbnail": "https://i.ytimg.com/vi/nKzxHl_wUAk/hqdefault.jpg",
-              "channel": "Kadir Gümüş"
-            },
-            {
-              "id": "ZSsorj9Rw9Y",
-              "title": "5. SINIF - TÜRKÇE- MAARİF 1. DÖNEM 1. YAZILI - OYSS (Kadir GÜMÜŞ)",
-              "url": "https://www.youtube.com/watch?v=ZSsorj9Rw9Y",
-              "thumbnail": "https://i.ytimg.com/vi/ZSsorj9Rw9Y/hqdefault.jpg",
-              "channel": "Kadir Gümüş"
-            },
-            {
-              "id": "hkoxYBf7oyc",
-              "title": "5. SINIF - TÜRKÇE- MAARİF 1. DÖNEM 1. YAZILI - OYSS (Kadir GÜMÜŞ)",
-              "url": "https://www.youtube.com/watch?v=hkoxYBf7oyc",
-              "thumbnail": "https://i.ytimg.com/vi/hkoxYBf7oyc/hqdefault.jpg",
-              "channel": "Kadir Gümüş"
-            }
-          ],
-          "contentComplete": true
         }
       ],
       "videos": [
+        {
+          "id": "Hs3vfB7hIwY",
+          "title": "9. Sınıf Türk Dili ve Edebiyatı 1. Dönem 2. Yazılı | 4 Senaryoya Göre Genel Tekrar + PDF",
+          "url": "https://www.youtube.com/watch?v=Hs3vfB7hIwY",
+          "thumbnail": "https://i.ytimg.com/vi/Hs3vfB7hIwY/hqdefault.jpg",
+          "channel": "Kadir Gümüş"
+        },
         {
           "id": "igDr5kyFLoY",
           "title": "TYT Tamlama, Zarf, Edat, Bağlaç, Ünlem Tek Videoda + PDF | Yankı Kampı 6. Gün | Kadir Gümüş",
@@ -9433,16 +9454,9 @@
           "url": "https://www.youtube.com/watch?v=_Vzanw8ulqk",
           "thumbnail": "https://i.ytimg.com/vi/_Vzanw8ulqk/hqdefault.jpg",
           "channel": "Kadir Gümüş"
-        },
-        {
-          "id": "9uo3-aoanGA",
-          "title": "10. Sıfat (Ön Ad) (10. Sınıf 1. Tema) KADİR GÜMÜŞ",
-          "url": "https://www.youtube.com/watch?v=9uo3-aoanGA",
-          "thumbnail": "https://i.ytimg.com/vi/9uo3-aoanGA/hqdefault.jpg",
-          "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-30T09:58:22.815Z"
+      "refreshedAt": "2026-12-31T09:56:48.017Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10271,7 +10285,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-30T09:58:25.393Z"
+      "refreshedAt": "2026-12-31T09:56:50.035Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10284,7 +10298,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2368,
+      "videoCount": 2370,
       "playlistCount": 78,
       "archiveComplete": true,
       "playlists": [
@@ -10292,8 +10306,22 @@
           "id": "PLNxZnq9nsLRM",
           "title": "15 GÜNDE AYT EDEBİYAT 2027",
           "url": "https://www.youtube.com/playlist?list=PLNxZnq9nsLRM",
-          "videoCount": 12,
+          "videoCount": 13,
           "videos": [
+            {
+              "id": "F9upx3WnpWA",
+              "title": "CUMHURİYET DÖNEMİ ŞİİR VE ŞAİRLERİ 2 +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 12.Gün",
+              "url": "https://www.youtube.com/watch?v=F9upx3WnpWA",
+              "thumbnail": "https://i.ytimg.com/vi/F9upx3WnpWA/hqdefault.jpg",
+              "channel": "Deniz Hoca"
+            },
+            {
+              "id": "jrd8CH5lhyU",
+              "title": "CUMHURİYET DÖNEMİ ŞİİR VE ŞAİRLERİ 1 +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 11.Gün",
+              "url": "https://www.youtube.com/watch?v=jrd8CH5lhyU",
+              "thumbnail": "https://i.ytimg.com/vi/jrd8CH5lhyU/hqdefault.jpg",
+              "channel": "Deniz Hoca"
+            },
             {
               "id": "wQrqlisgHvA",
               "title": "MİLLİ EDEBİYAT VE SANATÇILARI +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 10.Gün",
@@ -10369,13 +10397,6 @@
               "title": "Sürprizli Video: 15 Günde AYT EDEBİYAT Bitirme Kampı 2027",
               "url": "https://www.youtube.com/watch?v=AQHPBdcuoVA",
               "thumbnail": "https://i.ytimg.com/vi/AQHPBdcuoVA/hqdefault.jpg",
-              "channel": "Deniz Hoca"
-            },
-            {
-              "id": "jrd8CH5lhyU",
-              "title": "CUMHURİYET DÖNEMİ ŞİİR VE ŞAİRLERİ 1 +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 10.Gün",
-              "url": "https://www.youtube.com/watch?v=jrd8CH5lhyU",
-              "thumbnail": "https://i.ytimg.com/vi/jrd8CH5lhyU/hqdefault.jpg",
               "channel": "Deniz Hoca"
             }
           ],
@@ -11105,6 +11126,20 @@
       ],
       "videos": [
         {
+          "id": "F9upx3WnpWA",
+          "title": "CUMHURİYET DÖNEMİ ŞİİR VE ŞAİRLERİ 2 +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 12.Gün",
+          "url": "https://www.youtube.com/watch?v=F9upx3WnpWA",
+          "thumbnail": "https://i.ytimg.com/vi/F9upx3WnpWA/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
+          "id": "jrd8CH5lhyU",
+          "title": "CUMHURİYET DÖNEMİ ŞİİR VE ŞAİRLERİ 1 +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 11.Gün",
+          "url": "https://www.youtube.com/watch?v=jrd8CH5lhyU",
+          "thumbnail": "https://i.ytimg.com/vi/jrd8CH5lhyU/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
           "id": "wQrqlisgHvA",
           "title": "MİLLİ EDEBİYAT VE SANATÇILARI +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 10.Gün",
           "url": "https://www.youtube.com/watch?v=wQrqlisgHvA",
@@ -11173,23 +11208,9 @@
           "url": "https://www.youtube.com/watch?v=-6bUCb1e-gs",
           "thumbnail": "https://i.ytimg.com/vi/-6bUCb1e-gs/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "3zW4J_mkjnE",
-          "title": "İslamiyet Öncesi Türk Edebiyatı / Geçiş Dönemi +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 4.Gün",
-          "url": "https://www.youtube.com/watch?v=3zW4J_mkjnE",
-          "thumbnail": "https://i.ytimg.com/vi/3zW4J_mkjnE/hqdefault.jpg",
-          "channel": "Deniz Hoca"
-        },
-        {
-          "id": "Plb7qOs17TI",
-          "title": "11.Sınıf Sandığın Kadar Uzun Değil!!!",
-          "url": "https://www.youtube.com/watch?v=Plb7qOs17TI",
-          "thumbnail": "https://i.ytimg.com/vi/Plb7qOs17TI/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-30T09:59:08.191Z"
+      "refreshedAt": "2026-12-31T09:57:24.449Z"
     }
   }
 }
