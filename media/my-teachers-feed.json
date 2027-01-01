@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2026-12-31T09:57:24.454Z",
+  "generatedAt": "2027-01-01T10:17:19.990Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -16,7 +16,7 @@
         "Geometri"
       ],
       "archiveIndex": "media/my-teachers/eyup-b/index.json",
-      "videoCount": 4948,
+      "videoCount": 4949,
       "playlistCount": 73,
       "archiveComplete": true,
       "playlists": [
@@ -613,7 +613,7 @@
           "id": "PLR7iuCy64ZVQ",
           "title": "9.sınıf fav",
           "url": "https://www.youtube.com/playlist?list=PLR7iuCy64ZVQ",
-          "videoCount": 47,
+          "videoCount": 48,
           "videos": [
             {
               "id": "bVk58ZBSg-E",
@@ -942,6 +942,13 @@
               "title": "Geometrik Şekiller Bağlam Temelli Test",
               "url": "https://www.youtube.com/watch?v=NBqVy6_E2EM",
               "thumbnail": "https://i.ytimg.com/vi/NBqVy6_E2EM/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "z_HclzXBu7g",
+              "title": "9.Sınıf Matematik 1.Dönem 2.Yazılı Hazırlık Soruları ve Çözümleri | Kolay Orta Zor Senaryolar",
+              "url": "https://www.youtube.com/watch?v=z_HclzXBu7g",
+              "thumbnail": "https://i.ytimg.com/vi/z_HclzXBu7g/hqdefault.jpg",
               "channel": "Eyüp B. Matematik Geometri"
             }
           ],
@@ -1607,6 +1614,13 @@
       ],
       "videos": [
         {
+          "id": "z_HclzXBu7g",
+          "title": "9.Sınıf Matematik 1.Dönem 2.Yazılı Hazırlık Soruları ve Çözümleri | Kolay Orta Zor Senaryolar",
+          "url": "https://www.youtube.com/watch?v=z_HclzXBu7g",
+          "thumbnail": "https://i.ytimg.com/vi/z_HclzXBu7g/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
           "id": "1YYu5W3CZHU",
           "title": "Hızlanmak için bunları yapacak mısın?",
           "url": "https://www.youtube.com/watch?v=1YYu5W3CZHU",
@@ -1682,16 +1696,9 @@
           "url": "https://www.youtube.com/watch?v=7vKUtf8Hqx4",
           "thumbnail": "https://i.ytimg.com/vi/7vKUtf8Hqx4/hqdefault.jpg",
           "channel": "Eyüp B."
-        },
-        {
-          "id": "n1woahKNGfw",
-          "title": "Üçgende Açılar 1. Test 9.sınıf fav yayınları matematik çözümleri",
-          "url": "https://www.youtube.com/watch?v=n1woahKNGfw",
-          "thumbnail": "https://i.ytimg.com/vi/n1woahKNGfw/hqdefault.jpg",
-          "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2026-12-31T09:50:40.323Z"
+      "refreshedAt": "2027-01-01T10:11:04.079Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -2637,7 +2644,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2026-12-31T09:55:46.670Z"
+      "refreshedAt": "2027-01-01T10:15:56.870Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -4331,7 +4338,7 @@
           "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2026-12-31T09:56:19.098Z"
+      "refreshedAt": "2027-01-01T10:16:25.186Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -5752,7 +5759,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2026-12-31T09:56:28.634Z"
+      "refreshedAt": "2027-01-01T10:16:33.133Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -8587,7 +8594,7 @@
           "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2026-12-31T09:56:40.018Z"
+      "refreshedAt": "2027-01-01T10:16:43.114Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -8600,7 +8607,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/kadir-gumus/index.json",
-      "videoCount": 270,
+      "videoCount": 271,
       "playlistCount": 30,
       "archiveComplete": true,
       "playlists": [
@@ -9372,6 +9379,13 @@
       ],
       "videos": [
         {
+          "id": "dVCx8tf49SM",
+          "title": "10. Sınıf Türk Dili ve Edebiyatı 1. Dönem 2. Yazılı | 5 Senaryoya Göre Genel Tekrar + PDF",
+          "url": "https://www.youtube.com/watch?v=dVCx8tf49SM",
+          "thumbnail": "https://i.ytimg.com/vi/dVCx8tf49SM/hqdefault.jpg",
+          "channel": "Kadir Gümüş"
+        },
+        {
           "id": "Hs3vfB7hIwY",
           "title": "9. Sınıf Türk Dili ve Edebiyatı 1. Dönem 2. Yazılı | 4 Senaryoya Göre Genel Tekrar + PDF",
           "url": "https://www.youtube.com/watch?v=Hs3vfB7hIwY",
@@ -9447,16 +9461,9 @@
           "url": "https://www.youtube.com/watch?v=FWooVrzgbwk",
           "thumbnail": "https://i.ytimg.com/vi/FWooVrzgbwk/hqdefault.jpg",
           "channel": "Kadir Gümüş"
-        },
-        {
-          "id": "_Vzanw8ulqk",
-          "title": "8. Tekke Tasavvuf Edb (10. Sınıf 1. Tema) KADİR GÜMÜŞ",
-          "url": "https://www.youtube.com/watch?v=_Vzanw8ulqk",
-          "thumbnail": "https://i.ytimg.com/vi/_Vzanw8ulqk/hqdefault.jpg",
-          "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2026-12-31T09:56:48.017Z"
+      "refreshedAt": "2027-01-01T10:16:49.840Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10285,7 +10292,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2026-12-31T09:56:50.035Z"
+      "refreshedAt": "2027-01-01T10:16:51.541Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10298,7 +10305,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2370,
+      "videoCount": 2371,
       "playlistCount": 78,
       "archiveComplete": true,
       "playlists": [
@@ -10306,8 +10313,15 @@
           "id": "PLNxZnq9nsLRM",
           "title": "15 GÜNDE AYT EDEBİYAT 2027",
           "url": "https://www.youtube.com/playlist?list=PLNxZnq9nsLRM",
-          "videoCount": 13,
+          "videoCount": 14,
           "videos": [
+            {
+              "id": "w0nFVifZqIo",
+              "title": "CUMHURİYET DÖNEMİ ROMANI 1 +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 12.Gün",
+              "url": "https://www.youtube.com/watch?v=w0nFVifZqIo",
+              "thumbnail": "https://i.ytimg.com/vi/w0nFVifZqIo/hqdefault.jpg",
+              "channel": "Deniz Hoca"
+            },
             {
               "id": "F9upx3WnpWA",
               "title": "CUMHURİYET DÖNEMİ ŞİİR VE ŞAİRLERİ 2 +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 12.Gün",
@@ -11126,6 +11140,13 @@
       ],
       "videos": [
         {
+          "id": "w0nFVifZqIo",
+          "title": "CUMHURİYET DÖNEMİ ROMANI 1 +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 12.Gün",
+          "url": "https://www.youtube.com/watch?v=w0nFVifZqIo",
+          "thumbnail": "https://i.ytimg.com/vi/w0nFVifZqIo/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
           "id": "F9upx3WnpWA",
           "title": "CUMHURİYET DÖNEMİ ŞİİR VE ŞAİRLERİ 2 +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 12.Gün",
           "url": "https://www.youtube.com/watch?v=F9upx3WnpWA",
@@ -11201,16 +11222,9 @@
           "url": "https://www.youtube.com/watch?v=IcEzciIvwh4",
           "thumbnail": "https://i.ytimg.com/vi/IcEzciIvwh4/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "-6bUCb1e-gs",
-          "title": "HALK EDEBİYATI +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 5.Gün",
-          "url": "https://www.youtube.com/watch?v=-6bUCb1e-gs",
-          "thumbnail": "https://i.ytimg.com/vi/-6bUCb1e-gs/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2026-12-31T09:57:24.449Z"
+      "refreshedAt": "2027-01-01T10:17:19.985Z"
     }
   }
 }
