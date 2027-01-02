@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "user-selected-official-channels",
-  "generatedAt": "2027-01-01T10:17:19.990Z",
+  "generatedAt": "2027-01-02T09:41:14.514Z",
   "teacherCount": 8,
   "refreshedCount": 8,
   "teachers": {
@@ -16,10 +16,110 @@
         "Geometri"
       ],
       "archiveIndex": "media/my-teachers/eyup-b/index.json",
-      "videoCount": 4949,
-      "playlistCount": 73,
+      "videoCount": 4962,
+      "playlistCount": 74,
       "archiveComplete": true,
       "playlists": [
+        {
+          "id": "PLG7ugKoUDyLg",
+          "title": "11.Sınıf Fav Matematik Çözümleri",
+          "url": "https://www.youtube.com/playlist?list=PLG7ugKoUDyLg",
+          "videoCount": 13,
+          "videos": [
+            {
+              "id": "vTrr3rrXM9s",
+              "title": "Çokgende Açı Test-1 Sayfa 143-145 11.sınıf fav matematik",
+              "url": "https://www.youtube.com/watch?v=vTrr3rrXM9s",
+              "thumbnail": "https://i.ytimg.com/vi/vTrr3rrXM9s/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "1LFrUsZQn1w",
+              "title": "Çokgende Açı Test-2 Sayfa 146-147 11.sınıf fav matematik",
+              "url": "https://www.youtube.com/watch?v=1LFrUsZQn1w",
+              "thumbnail": "https://i.ytimg.com/vi/1LFrUsZQn1w/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "P-JGEVsXiS8",
+              "title": "Çokgende Açı Test-3 Sayfa 148-149 11.sınıf fav matematik",
+              "url": "https://www.youtube.com/watch?v=P-JGEVsXiS8",
+              "thumbnail": "https://i.ytimg.com/vi/P-JGEVsXiS8/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "pa2XTYDPI6c",
+              "title": "Çokgende Açı Test-4 Sayfa 150-151 11.sınıf fav matematik",
+              "url": "https://www.youtube.com/watch?v=pa2XTYDPI6c",
+              "thumbnail": "https://i.ytimg.com/vi/pa2XTYDPI6c/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "FXnZUqHwCwE",
+              "title": "Çokgende Açı Test-5 Sayfa 152-153 11.sınıf fav matematik",
+              "url": "https://www.youtube.com/watch?v=FXnZUqHwCwE",
+              "thumbnail": "https://i.ytimg.com/vi/FXnZUqHwCwE/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "1ZHlqdrCir4",
+              "title": "Çokgende Uzunluk Test-1 Sayfa 154-156 11.sınıf fav matematik",
+              "url": "https://www.youtube.com/watch?v=1ZHlqdrCir4",
+              "thumbnail": "https://i.ytimg.com/vi/1ZHlqdrCir4/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "IkrkRUUlNKA",
+              "title": "Çokgende Uzunluk Test-2 Sayfa 157-158 11.sınıf fav matematik",
+              "url": "https://www.youtube.com/watch?v=IkrkRUUlNKA",
+              "thumbnail": "https://i.ytimg.com/vi/IkrkRUUlNKA/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "NsKnyrqfxuQ",
+              "title": "Çokgende Uzunluk Test-3 Sayfa 159-160 11.sınıf fav matematik",
+              "url": "https://www.youtube.com/watch?v=NsKnyrqfxuQ",
+              "thumbnail": "https://i.ytimg.com/vi/NsKnyrqfxuQ/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "P5Vy8aYDxW8",
+              "title": "Çokgende Uzunluk Test-4 Sayfa 161-162 11.sınıf fav matematik",
+              "url": "https://www.youtube.com/watch?v=P5Vy8aYDxW8",
+              "thumbnail": "https://i.ytimg.com/vi/P5Vy8aYDxW8/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "-jugwEQIfsM",
+              "title": "Çokgende Alan Test-1 Sayfa 163-165 11.Sınıf Fav Matematik Çözümleri",
+              "url": "https://www.youtube.com/watch?v=-jugwEQIfsM",
+              "thumbnail": "https://i.ytimg.com/vi/-jugwEQIfsM/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "T18VKUJpin0",
+              "title": "Çokgende Alan Test-2 Sayfa 166-167 11.Sınıf Fav Matematik Çözümleri",
+              "url": "https://www.youtube.com/watch?v=T18VKUJpin0",
+              "thumbnail": "https://i.ytimg.com/vi/T18VKUJpin0/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "CRhBefI9Fno",
+              "title": "Çokgende Alan Test-3 Sayfa 168-169 11.Sınıf Fav Matematik Çözümleri",
+              "url": "https://www.youtube.com/watch?v=CRhBefI9Fno",
+              "thumbnail": "https://i.ytimg.com/vi/CRhBefI9Fno/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            },
+            {
+              "id": "yvM0JxgjnqY",
+              "title": "Çokgenler Beceri Temelli Test-1 Sayfa 170-171 11.Sınıf Fav Matematik Çözümleri",
+              "url": "https://www.youtube.com/watch?v=yvM0JxgjnqY",
+              "thumbnail": "https://i.ytimg.com/vi/yvM0JxgjnqY/hqdefault.jpg",
+              "channel": "Eyüp B. Matematik Geometri"
+            }
+          ],
+          "contentComplete": true
+        },
         {
           "id": "PLR1O59gyO3WY",
           "title": "Eyüp b tyt ayt geometri deneme çözümleri",
@@ -1321,298 +1421,72 @@
             }
           ],
           "contentComplete": true
-        },
-        {
-          "id": "PLto0Y-Oz3y1rC3sViHQS6h7oc5Vdy8cFu",
-          "title": "40 Soru 40 Şarkı eşleşmesi",
-          "url": "https://www.youtube.com/playlist?list=PLto0Y-Oz3y1rC3sViHQS6h7oc5Vdy8cFu",
-          "videoCount": 40,
-          "videos": [
-            {
-              "id": "ZXYaTnyaJok",
-              "title": "Büyük Ev Ablukada - GÜNEŞ YERİNDE",
-              "url": "https://www.youtube.com/watch?v=ZXYaTnyaJok",
-              "thumbnail": "https://i.ytimg.com/vi/ZXYaTnyaJok/hqdefault.jpg",
-              "channel": "BÜYÜK EV ABLUKADA"
-            },
-            {
-              "id": "DeumyOzKqgI",
-              "title": "Adele - Skyfall (Official Lyric Video)",
-              "url": "https://www.youtube.com/watch?v=DeumyOzKqgI",
-              "thumbnail": "https://i.ytimg.com/vi/DeumyOzKqgI/hqdefault.jpg",
-              "channel": "Adele"
-            },
-            {
-              "id": "Ew_yAxw4VhM",
-              "title": "Büyük Ev Ablukada - HOŞÇAKAL KADAR",
-              "url": "https://www.youtube.com/watch?v=Ew_yAxw4VhM",
-              "thumbnail": "https://i.ytimg.com/vi/Ew_yAxw4VhM/hqdefault.jpg",
-              "channel": "BÜYÜK EV ABLUKADA"
-            },
-            {
-              "id": "_rPeRkVmCtg",
-              "title": "Damien Rice - Cold Water (Album O)",
-              "url": "https://www.youtube.com/watch?v=_rPeRkVmCtg",
-              "thumbnail": "https://i.ytimg.com/vi/_rPeRkVmCtg/hqdefault.jpg",
-              "channel": "damienricemusic"
-            },
-            {
-              "id": "oKMgBYS6MZA",
-              "title": "Bir Ateşe Attın - Kamuran Akkor [HD Audio]",
-              "url": "https://www.youtube.com/watch?v=oKMgBYS6MZA",
-              "thumbnail": "https://i.ytimg.com/vi/oKMgBYS6MZA/hqdefault.jpg",
-              "channel": "DEKA Müzik"
-            },
-            {
-              "id": "doZN3wGUqEQ",
-              "title": "Winter Woman.",
-              "url": "https://www.youtube.com/watch?v=doZN3wGUqEQ",
-              "thumbnail": "https://i.ytimg.com/vi/doZN3wGUqEQ/hqdefault.jpg",
-              "channel": "RAYE"
-            },
-            {
-              "id": "H58vbez_m4E",
-              "title": "Kendrick Lamar - Not Like Us",
-              "url": "https://www.youtube.com/watch?v=H58vbez_m4E",
-              "thumbnail": "https://i.ytimg.com/vi/H58vbez_m4E/hqdefault.jpg",
-              "channel": "Kendrick Lamar"
-            },
-            {
-              "id": "NGFSNE18Ywc",
-              "title": "Avril Lavigne - Nobody's Home (Official Video)",
-              "url": "https://www.youtube.com/watch?v=NGFSNE18Ywc",
-              "thumbnail": "https://i.ytimg.com/vi/NGFSNE18Ywc/hqdefault.jpg",
-              "channel": "Avril Lavigne"
-            },
-            {
-              "id": "o9oQOqe3vqc",
-              "title": "Edis - Arıyorum (Official Video)",
-              "url": "https://www.youtube.com/watch?v=o9oQOqe3vqc",
-              "thumbnail": "https://i.ytimg.com/vi/o9oQOqe3vqc/hqdefault.jpg",
-              "channel": "Edis"
-            },
-            {
-              "id": "vp5qJlr4go0",
-              "title": "Lianne La Havas - \"Starry Starry Night\" from Loving Vincent (Original Motion Picture Soundtrack)",
-              "url": "https://www.youtube.com/watch?v=vp5qJlr4go0",
-              "thumbnail": "https://i.ytimg.com/vi/vp5qJlr4go0/hqdefault.jpg",
-              "channel": "Milan Records USA"
-            },
-            {
-              "id": "n95hUZEAam0",
-              "title": "Büyük Ev Ablukada - İHTİMALLERİN HEYECANINA ÜZÜLÜYORUM",
-              "url": "https://www.youtube.com/watch?v=n95hUZEAam0",
-              "thumbnail": "https://i.ytimg.com/vi/n95hUZEAam0/hqdefault.jpg",
-              "channel": "BÜYÜK EV ABLUKADA"
-            },
-            {
-              "id": "5soixb2U6xM",
-              "title": "Affection - Cigarettes After Sex",
-              "url": "https://www.youtube.com/watch?v=5soixb2U6xM",
-              "thumbnail": "https://i.ytimg.com/vi/5soixb2U6xM/hqdefault.jpg",
-              "channel": "Cigarettes After Sex"
-            },
-            {
-              "id": "Z0DQxI3KM7o",
-              "title": "HAUSER - Oblivion (Piazzolla)",
-              "url": "https://www.youtube.com/watch?v=Z0DQxI3KM7o",
-              "thumbnail": "https://i.ytimg.com/vi/Z0DQxI3KM7o/hqdefault.jpg",
-              "channel": "HAUSER"
-            },
-            {
-              "id": "N3WhY5mTMXA",
-              "title": "Sezen Aksu - Kutlama (Official Audio)",
-              "url": "https://www.youtube.com/watch?v=N3WhY5mTMXA",
-              "thumbnail": "https://i.ytimg.com/vi/N3WhY5mTMXA/hqdefault.jpg",
-              "channel": "Sezen Aksu"
-            },
-            {
-              "id": "q1Off2D3xTo",
-              "title": "Just Say I Love Him",
-              "url": "https://www.youtube.com/watch?v=q1Off2D3xTo",
-              "thumbnail": "https://i.ytimg.com/vi/q1Off2D3xTo/hqdefault.jpg",
-              "channel": "Hindi Zahra"
-            },
-            {
-              "id": "OElqe19CWVc",
-              "title": "Güneş Özgeç - Ikaria (Official Video)",
-              "url": "https://www.youtube.com/watch?v=OElqe19CWVc",
-              "thumbnail": "https://i.ytimg.com/vi/OElqe19CWVc/hqdefault.jpg",
-              "channel": "Güneş Özgeç"
-            },
-            {
-              "id": "DvJluSKlU4E",
-              "title": "Evanescence - Hello (Remastered 2023) - Official Visualizer",
-              "url": "https://www.youtube.com/watch?v=DvJluSKlU4E",
-              "thumbnail": "https://i.ytimg.com/vi/DvJluSKlU4E/hqdefault.jpg",
-              "channel": "Evanescence"
-            },
-            {
-              "id": "t936rzOt3Zc",
-              "title": "Una Furtiva Lagrima - Enrico Caruso 1904. Remastered.",
-              "url": "https://www.youtube.com/watch?v=t936rzOt3Zc",
-              "thumbnail": "https://i.ytimg.com/vi/t936rzOt3Zc/hqdefault.jpg",
-              "channel": "Tom Frøkjær"
-            },
-            {
-              "id": "FPqXQkyz6RM",
-              "title": "Moody Blues - Melancholy Man (1970)",
-              "url": "https://www.youtube.com/watch?v=FPqXQkyz6RM",
-              "thumbnail": "https://i.ytimg.com/vi/FPqXQkyz6RM/hqdefault.jpg",
-              "channel": "Fansclips"
-            },
-            {
-              "id": "fJ9rUzIMcZQ",
-              "title": "Queen – Bohemian Rhapsody (Official Video Remastered)",
-              "url": "https://www.youtube.com/watch?v=fJ9rUzIMcZQ",
-              "thumbnail": "https://i.ytimg.com/vi/fJ9rUzIMcZQ/hqdefault.jpg",
-              "channel": "Queen Official"
-            },
-            {
-              "id": "BzIbyDbmsyg",
-              "title": "Huey Lewis & The News - Do You Believe In Love",
-              "url": "https://www.youtube.com/watch?v=BzIbyDbmsyg",
-              "thumbnail": "https://i.ytimg.com/vi/BzIbyDbmsyg/hqdefault.jpg",
-              "channel": "hueylewisofficial"
-            },
-            {
-              "id": "9-o3Cld1IS0",
-              "title": "Teese",
-              "url": "https://www.youtube.com/watch?v=9-o3Cld1IS0",
-              "thumbnail": "https://i.ytimg.com/vi/9-o3Cld1IS0/hqdefault.jpg",
-              "channel": "Warpaint"
-            },
-            {
-              "id": "hn3wJ1_1Zsg",
-              "title": "LP - Lost On You (Official Music Video)",
-              "url": "https://www.youtube.com/watch?v=hn3wJ1_1Zsg",
-              "thumbnail": "https://i.ytimg.com/vi/hn3wJ1_1Zsg/hqdefault.jpg",
-              "channel": "LP"
-            },
-            {
-              "id": "09t2uFgwDbY",
-              "title": "Sea Wolf - The Violet Hour (official music video)",
-              "url": "https://www.youtube.com/watch?v=09t2uFgwDbY",
-              "thumbnail": "https://i.ytimg.com/vi/09t2uFgwDbY/hqdefault.jpg",
-              "channel": "Dangerbird Records"
-            },
-            {
-              "id": "p2zNzsPXcHs",
-              "title": "Dön Bak Dünyaya - Pinhani (İnandığın Masallar, 2006)",
-              "url": "https://www.youtube.com/watch?v=p2zNzsPXcHs",
-              "thumbnail": "https://i.ytimg.com/vi/p2zNzsPXcHs/hqdefault.jpg",
-              "channel": "Pinhani"
-            },
-            {
-              "id": "Gb1iGDchKYs",
-              "title": "UEFA Champions League Legacy Anthem",
-              "url": "https://www.youtube.com/watch?v=Gb1iGDchKYs",
-              "thumbnail": "https://i.ytimg.com/vi/Gb1iGDchKYs/hqdefault.jpg",
-              "channel": "UEFA - Topic"
-            },
-            {
-              "id": "7pOr3dBFAeY",
-              "title": "Scorpions - Still Loving You (Official Video)",
-              "url": "https://www.youtube.com/watch?v=7pOr3dBFAeY",
-              "thumbnail": "https://i.ytimg.com/vi/7pOr3dBFAeY/hqdefault.jpg",
-              "channel": "Scorpions"
-            },
-            {
-              "id": "XjFsZj1aHow",
-              "title": "Scorpions - Wind Of Change (World Events Version)",
-              "url": "https://www.youtube.com/watch?v=XjFsZj1aHow",
-              "thumbnail": "https://i.ytimg.com/vi/XjFsZj1aHow/hqdefault.jpg",
-              "channel": "Scorpions"
-            },
-            {
-              "id": "9NFUkRnsp4s",
-              "title": "Sena Şener - Sevmemeliyiz (Official Video)",
-              "url": "https://www.youtube.com/watch?v=9NFUkRnsp4s",
-              "thumbnail": "https://i.ytimg.com/vi/9NFUkRnsp4s/hqdefault.jpg",
-              "channel": "paga play"
-            },
-            {
-              "id": "6EA-MIYY1bg",
-              "title": "Hooverphonic - Mad About You (Live at Koningin Elisabethzaal 2012)",
-              "url": "https://www.youtube.com/watch?v=6EA-MIYY1bg",
-              "thumbnail": "https://i.ytimg.com/vi/6EA-MIYY1bg/hqdefault.jpg",
-              "channel": "HooverphonicMusic"
-            },
-            {
-              "id": "N7SblmXJMoI",
-              "title": "Başak Yavuz - Bu Aralar",
-              "url": "https://www.youtube.com/watch?v=N7SblmXJMoI",
-              "thumbnail": "https://i.ytimg.com/vi/N7SblmXJMoI/hqdefault.jpg",
-              "channel": "Alternatif Müzik"
-            },
-            {
-              "id": "qW16MZ6ZWYA",
-              "title": "Cry You Out Of My Heart",
-              "url": "https://www.youtube.com/watch?v=qW16MZ6ZWYA",
-              "thumbnail": "https://i.ytimg.com/vi/qW16MZ6ZWYA/hqdefault.jpg",
-              "channel": "Ella Fitzgerald"
-            },
-            {
-              "id": "lWA2pjMjpBs",
-              "title": "Rihanna - Diamonds",
-              "url": "https://www.youtube.com/watch?v=lWA2pjMjpBs",
-              "thumbnail": "https://i.ytimg.com/vi/lWA2pjMjpBs/hqdefault.jpg",
-              "channel": "Rihanna"
-            },
-            {
-              "id": "fSoG3P3MZ1w",
-              "title": "City of Light",
-              "url": "https://www.youtube.com/watch?v=fSoG3P3MZ1w",
-              "thumbnail": "https://i.ytimg.com/vi/fSoG3P3MZ1w/hqdefault.jpg",
-              "channel": "Palatine"
-            },
-            {
-              "id": "3hY0lxS-Nbw",
-              "title": "Ferdi Özbeğen - Gündüzüm Seninle",
-              "url": "https://www.youtube.com/watch?v=3hY0lxS-Nbw",
-              "thumbnail": "https://i.ytimg.com/vi/3hY0lxS-Nbw/hqdefault.jpg",
-              "channel": "netd müzik"
-            },
-            {
-              "id": "qziKtfY6L6k",
-              "title": "Barış Manço : Kol Düğmeleri HD Klip",
-              "url": "https://www.youtube.com/watch?v=qziKtfY6L6k",
-              "thumbnail": "https://i.ytimg.com/vi/qziKtfY6L6k/hqdefault.jpg",
-              "channel": "barismancotv"
-            },
-            {
-              "id": "NbPsnWUe-y8",
-              "title": "Sena Şener - Dostum Değil Uykular",
-              "url": "https://www.youtube.com/watch?v=NbPsnWUe-y8",
-              "thumbnail": "https://i.ytimg.com/vi/NbPsnWUe-y8/hqdefault.jpg",
-              "channel": "paga play"
-            },
-            {
-              "id": "VjT7CmN0O7w",
-              "title": "mor ve ötesi - Melekler Ölmez (Official Video)",
-              "url": "https://www.youtube.com/watch?v=VjT7CmN0O7w",
-              "thumbnail": "https://i.ytimg.com/vi/VjT7CmN0O7w/hqdefault.jpg",
-              "channel": "mor ve ötesi"
-            },
-            {
-              "id": "HsM_VmN6ytk",
-              "title": "Vera Lynn - We'll Meet Again",
-              "url": "https://www.youtube.com/watch?v=HsM_VmN6ytk",
-              "thumbnail": "https://i.ytimg.com/vi/HsM_VmN6ytk/hqdefault.jpg",
-              "channel": "TheDayThemusicDidDie"
-            },
-            {
-              "id": "qH4ryqWze6U",
-              "title": "Savoir Adore - \"Dreamers\" - Official Music Video",
-              "url": "https://www.youtube.com/watch?v=qH4ryqWze6U",
-              "thumbnail": "https://i.ytimg.com/vi/qH4ryqWze6U/hqdefault.jpg",
-              "channel": "SavoirAdore"
-            }
-          ],
-          "contentComplete": true
         }
       ],
       "videos": [
+        {
+          "id": "P-JGEVsXiS8",
+          "title": "Çokgende Açı Test-3 Sayfa 148-149 11.sınıf fav matematik",
+          "url": "https://www.youtube.com/watch?v=P-JGEVsXiS8",
+          "thumbnail": "https://i.ytimg.com/vi/P-JGEVsXiS8/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
+          "id": "1LFrUsZQn1w",
+          "title": "Çokgende Açı Test-2 Sayfa 146-147 11.sınıf fav matematik",
+          "url": "https://www.youtube.com/watch?v=1LFrUsZQn1w",
+          "thumbnail": "https://i.ytimg.com/vi/1LFrUsZQn1w/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
+          "id": "FXnZUqHwCwE",
+          "title": "Çokgende Açı Test-5 Sayfa 152-153 11.sınıf fav matematik",
+          "url": "https://www.youtube.com/watch?v=FXnZUqHwCwE",
+          "thumbnail": "https://i.ytimg.com/vi/FXnZUqHwCwE/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
+          "id": "P5Vy8aYDxW8",
+          "title": "Çokgende Uzunluk Test-4 Sayfa 161-162 11.sınıf fav matematik",
+          "url": "https://www.youtube.com/watch?v=P5Vy8aYDxW8",
+          "thumbnail": "https://i.ytimg.com/vi/P5Vy8aYDxW8/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
+          "id": "1ZHlqdrCir4",
+          "title": "Çokgende Uzunluk Test-1 Sayfa 154-156 11.sınıf fav matematik",
+          "url": "https://www.youtube.com/watch?v=1ZHlqdrCir4",
+          "thumbnail": "https://i.ytimg.com/vi/1ZHlqdrCir4/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
+          "id": "pa2XTYDPI6c",
+          "title": "Çokgende Açı Test-4 Sayfa 150-151 11.sınıf fav matematik",
+          "url": "https://www.youtube.com/watch?v=pa2XTYDPI6c",
+          "thumbnail": "https://i.ytimg.com/vi/pa2XTYDPI6c/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
+          "id": "IkrkRUUlNKA",
+          "title": "Çokgende Uzunluk Test-2 Sayfa 157-158 11.sınıf fav matematik",
+          "url": "https://www.youtube.com/watch?v=IkrkRUUlNKA",
+          "thumbnail": "https://i.ytimg.com/vi/IkrkRUUlNKA/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
+          "id": "NsKnyrqfxuQ",
+          "title": "Çokgende Uzunluk Test-3 Sayfa 159-160 11.sınıf fav matematik",
+          "url": "https://www.youtube.com/watch?v=NsKnyrqfxuQ",
+          "thumbnail": "https://i.ytimg.com/vi/NsKnyrqfxuQ/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
+        {
+          "id": "vTrr3rrXM9s",
+          "title": "Çokgende Açı Test-1 Sayfa 143-145 11.sınıf fav matematik",
+          "url": "https://www.youtube.com/watch?v=vTrr3rrXM9s",
+          "thumbnail": "https://i.ytimg.com/vi/vTrr3rrXM9s/hqdefault.jpg",
+          "channel": "Eyüp B."
+        },
         {
           "id": "z_HclzXBu7g",
           "title": "9.Sınıf Matematik 1.Dönem 2.Yazılı Hazırlık Soruları ve Çözümleri | Kolay Orta Zor Senaryolar",
@@ -1633,72 +1507,9 @@
           "url": "https://www.youtube.com/watch?v=7Wbmg6Pm-7s",
           "thumbnail": "https://i.ytimg.com/vi/7Wbmg6Pm-7s/hqdefault.jpg",
           "channel": "Eyüp B."
-        },
-        {
-          "id": "NBqVy6_E2EM",
-          "title": "Geometrik Şekiller Bağlam Temelli Test",
-          "url": "https://www.youtube.com/watch?v=NBqVy6_E2EM",
-          "thumbnail": "https://i.ytimg.com/vi/NBqVy6_E2EM/hqdefault.jpg",
-          "channel": "Eyüp B."
-        },
-        {
-          "id": "dDP6c4Xf9E8",
-          "title": "Üçgende Açılar Beceri Temelli Test-2",
-          "url": "https://www.youtube.com/watch?v=dDP6c4Xf9E8",
-          "thumbnail": "https://i.ytimg.com/vi/dDP6c4Xf9E8/hqdefault.jpg",
-          "channel": "Eyüp B."
-        },
-        {
-          "id": "1fjjPdz6fKs",
-          "title": "üçgende açı kenar ilişkileri 2.test",
-          "url": "https://www.youtube.com/watch?v=1fjjPdz6fKs",
-          "thumbnail": "https://i.ytimg.com/vi/1fjjPdz6fKs/hqdefault.jpg",
-          "channel": "Eyüp B."
-        },
-        {
-          "id": "uSNYPsprFTE",
-          "title": "Üçgende Açılar Beceri Temelli Test-3 Sayfa 212-213",
-          "url": "https://www.youtube.com/watch?v=uSNYPsprFTE",
-          "thumbnail": "https://i.ytimg.com/vi/uSNYPsprFTE/hqdefault.jpg",
-          "channel": "Eyüp B."
-        },
-        {
-          "id": "yNsYRsKQzY4",
-          "title": "Üçgende Açı Kenar İlişkileri 1.Test Fav Yayınları 9.Sınıf Matematik Çözümleri",
-          "url": "https://www.youtube.com/watch?v=yNsYRsKQzY4",
-          "thumbnail": "https://i.ytimg.com/vi/yNsYRsKQzY4/hqdefault.jpg",
-          "channel": "Eyüp B."
-        },
-        {
-          "id": "xX3vyu0HCGk",
-          "title": "Üçgende Açılar Beceri Temelli Test-1 Sayfa 205-206",
-          "url": "https://www.youtube.com/watch?v=xX3vyu0HCGk",
-          "thumbnail": "https://i.ytimg.com/vi/xX3vyu0HCGk/hqdefault.jpg",
-          "channel": "Eyüp B."
-        },
-        {
-          "id": "fmMQ8oDr1U8",
-          "title": "Üçgende Açı Kenar İlişkileri Beceri Temelli Test-1",
-          "url": "https://www.youtube.com/watch?v=fmMQ8oDr1U8",
-          "thumbnail": "https://i.ytimg.com/vi/fmMQ8oDr1U8/hqdefault.jpg",
-          "channel": "Eyüp B."
-        },
-        {
-          "id": "O85HcB5VELo",
-          "title": "Üçgende Açı Kenar İlişkileri Beceri Temelli Test-2",
-          "url": "https://www.youtube.com/watch?v=O85HcB5VELo",
-          "thumbnail": "https://i.ytimg.com/vi/O85HcB5VELo/hqdefault.jpg",
-          "channel": "Eyüp B."
-        },
-        {
-          "id": "7vKUtf8Hqx4",
-          "title": "Üçgende Açılar 2.Test Fav Yayınları 9.Sınıf Matematik Çözümleri",
-          "url": "https://www.youtube.com/watch?v=7vKUtf8Hqx4",
-          "thumbnail": "https://i.ytimg.com/vi/7vKUtf8Hqx4/hqdefault.jpg",
-          "channel": "Eyüp B."
         }
       ],
-      "refreshedAt": "2027-01-01T10:11:04.079Z"
+      "refreshedAt": "2027-01-02T09:34:10.099Z"
     },
     "3D Yayınları": {
       "name": "3D Yayınları",
@@ -2644,7 +2455,7 @@
           "channel": "3D Yayınları"
         }
       ],
-      "refreshedAt": "2027-01-01T10:15:56.870Z"
+      "refreshedAt": "2027-01-02T09:39:29.144Z"
     },
     "Ferrum": {
       "name": "Ferrum",
@@ -4338,7 +4149,7 @@
           "channel": "Ferrum"
         }
       ],
-      "refreshedAt": "2027-01-01T10:16:25.186Z"
+      "refreshedAt": "2027-01-02T09:40:04.614Z"
     },
     "Biosem": {
       "name": "Biosem",
@@ -5759,7 +5570,7 @@
           "channel": "Biosem"
         }
       ],
-      "refreshedAt": "2027-01-01T10:16:33.133Z"
+      "refreshedAt": "2027-01-02T09:40:14.640Z"
     },
     "Özcan Aykın": {
       "name": "Özcan Aykın",
@@ -5771,7 +5582,7 @@
         "Fizik"
       ],
       "archiveIndex": "media/my-teachers/ozcan-aykin/index.json",
-      "videoCount": 659,
+      "videoCount": 660,
       "playlistCount": 16,
       "archiveComplete": true,
       "playlists": [
@@ -7899,7 +7710,7 @@
           "id": "PLPE6-HUVww5A",
           "title": "2028 TYT Fizik Kampı - Maarif Model 1. Aşama",
           "url": "https://www.youtube.com/playlist?list=PLPE6-HUVww5A",
-          "videoCount": 8,
+          "videoCount": 9,
           "videos": [
             {
               "id": "oFL9jS2XNKA",
@@ -7955,6 +7766,13 @@
               "title": "Doğadaki Temel Kuvvetler | Kuvvet ve Hareket | 2028 1. Oturum Maarif Fizik Kampı",
               "url": "https://www.youtube.com/watch?v=Fpj63G8dn0E",
               "thumbnail": "https://i.ytimg.com/vi/Fpj63G8dn0E/hqdefault.jpg",
+              "channel": "Özcan Aykın FİZİK"
+            },
+            {
+              "id": "NHejb2edK0c",
+              "title": "Alınan Yol, Yer Değiştirme, Sürat ve Hız | Kuvvet ve Hareket | 2028 1. Oturum Maarif Fizik Kampı",
+              "url": "https://www.youtube.com/watch?v=NHejb2edK0c",
+              "thumbnail": "https://i.ytimg.com/vi/NHejb2edK0c/hqdefault.jpg",
               "channel": "Özcan Aykın FİZİK"
             }
           ],
@@ -8510,6 +8328,13 @@
       ],
       "videos": [
         {
+          "id": "NHejb2edK0c",
+          "title": "Alınan Yol, Yer Değiştirme, Sürat ve Hız | Kuvvet ve Hareket | 2028 1. Oturum Maarif Fizik Kampı",
+          "url": "https://www.youtube.com/watch?v=NHejb2edK0c",
+          "thumbnail": "https://i.ytimg.com/vi/NHejb2edK0c/hqdefault.jpg",
+          "channel": "Özcan Aykın"
+        },
+        {
           "id": "9turLGw9eK8",
           "title": "11. Sınıf Fizik 1. Dönem 2. Ortak Yazılı | Tüm Senaryolar | OYSS",
           "url": "https://www.youtube.com/watch?v=9turLGw9eK8",
@@ -8585,16 +8410,9 @@
           "url": "https://www.youtube.com/watch?v=oFL9jS2XNKA",
           "thumbnail": "https://i.ytimg.com/vi/oFL9jS2XNKA/hqdefault.jpg",
           "channel": "Özcan Aykın"
-        },
-        {
-          "id": "FQ1lkZ9JQnI",
-          "title": "2027 | Başlıyoruz! | ÖSYM Ne İstiyor, Biz Ne Yapacağız?",
-          "url": "https://www.youtube.com/watch?v=FQ1lkZ9JQnI",
-          "thumbnail": "https://i.ytimg.com/vi/FQ1lkZ9JQnI/hqdefault.jpg",
-          "channel": "Özcan Aykın"
         }
       ],
-      "refreshedAt": "2027-01-01T10:16:43.114Z"
+      "refreshedAt": "2027-01-02T09:40:26.918Z"
     },
     "Kadir Gümüş": {
       "name": "Kadir Gümüş",
@@ -8607,7 +8425,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/kadir-gumus/index.json",
-      "videoCount": 271,
+      "videoCount": 273,
       "playlistCount": 30,
       "archiveComplete": true,
       "playlists": [
@@ -9067,13 +8885,34 @@
           "id": "PLDqe1dzFmXn8",
           "title": "1. DÖNEM 2. YAZILI ÇALIŞMALARI (9-10-11. SINIF)",
           "url": "https://www.youtube.com/playlist?list=PLDqe1dzFmXn8",
-          "videoCount": 1,
+          "videoCount": 4,
           "videos": [
             {
               "id": "Hs3vfB7hIwY",
               "title": "9. Sınıf Türk Dili ve Edebiyatı 1. Dönem 2. Yazılı | 4 Senaryoya Göre Genel Tekrar + PDF",
               "url": "https://www.youtube.com/watch?v=Hs3vfB7hIwY",
               "thumbnail": "https://i.ytimg.com/vi/Hs3vfB7hIwY/hqdefault.jpg",
+              "channel": "Kadir Gümüş"
+            },
+            {
+              "id": "dVCx8tf49SM",
+              "title": "10. Sınıf Türk Dili ve Edebiyatı 1. Dönem 2. Yazılı | 5 Senaryoya Göre Genel Tekrar + PDF",
+              "url": "https://www.youtube.com/watch?v=dVCx8tf49SM",
+              "thumbnail": "https://i.ytimg.com/vi/dVCx8tf49SM/hqdefault.jpg",
+              "channel": "Kadir Gümüş"
+            },
+            {
+              "id": "Wf4gssjMEuo",
+              "title": "11. Sınıf Türk Dili ve Edebiyatı 1. Dönem 2. Yazılı | 5 Senaryoya Göre Genel Tekrar + PDF",
+              "url": "https://www.youtube.com/watch?v=Wf4gssjMEuo",
+              "thumbnail": "https://i.ytimg.com/vi/Wf4gssjMEuo/hqdefault.jpg",
+              "channel": "Kadir Gümüş"
+            },
+            {
+              "id": "PJAcLT_OQaU",
+              "title": "12. Sınıf Türk Dili ve Edebiyatı 1. Dönem 2. Yazılı | Genel Tekrar + PDF",
+              "url": "https://www.youtube.com/watch?v=PJAcLT_OQaU",
+              "thumbnail": "https://i.ytimg.com/vi/PJAcLT_OQaU/hqdefault.jpg",
               "channel": "Kadir Gümüş"
             }
           ],
@@ -9287,15 +9126,8 @@
           "id": "PLbJSnKeFOIks",
           "title": "9. SINIF - MAARİF (ÖZET KONU ANLATIM) (TÜRK DİLİ VE EDEBİYATI)",
           "url": "https://www.youtube.com/playlist?list=PLbJSnKeFOIks",
-          "videoCount": 12,
+          "videoCount": 11,
           "videos": [
-            {
-              "id": "Hs3vfB7hIwY",
-              "title": "9. Sınıf Türk Dili ve Edebiyatı 1. Dönem 2. Yazılı | 4 Senaryoya Göre Genel Tekrar + PDF",
-              "url": "https://www.youtube.com/watch?v=Hs3vfB7hIwY",
-              "thumbnail": "https://i.ytimg.com/vi/Hs3vfB7hIwY/hqdefault.jpg",
-              "channel": "Kadir Gümüş"
-            },
             {
               "id": "cg2gWnZugvc",
               "title": "11. Ses Bilgisi (9. Sınıf 1. Tema) KADİR GÜMÜŞ",
@@ -9379,6 +9211,20 @@
       ],
       "videos": [
         {
+          "id": "PJAcLT_OQaU",
+          "title": "12. Sınıf Türk Dili ve Edebiyatı 1. Dönem 2. Yazılı | Genel Tekrar + PDF",
+          "url": "https://www.youtube.com/watch?v=PJAcLT_OQaU",
+          "thumbnail": "https://i.ytimg.com/vi/PJAcLT_OQaU/hqdefault.jpg",
+          "channel": "Kadir Gümüş"
+        },
+        {
+          "id": "Wf4gssjMEuo",
+          "title": "11. Sınıf Türk Dili ve Edebiyatı 1. Dönem 2. Yazılı | 5 Senaryoya Göre Genel Tekrar + PDF",
+          "url": "https://www.youtube.com/watch?v=Wf4gssjMEuo",
+          "thumbnail": "https://i.ytimg.com/vi/Wf4gssjMEuo/hqdefault.jpg",
+          "channel": "Kadir Gümüş"
+        },
+        {
           "id": "dVCx8tf49SM",
           "title": "10. Sınıf Türk Dili ve Edebiyatı 1. Dönem 2. Yazılı | 5 Senaryoya Göre Genel Tekrar + PDF",
           "url": "https://www.youtube.com/watch?v=dVCx8tf49SM",
@@ -9447,23 +9293,9 @@
           "url": "https://www.youtube.com/watch?v=OETLoSZsW5Q",
           "thumbnail": "https://i.ytimg.com/vi/OETLoSZsW5Q/hqdefault.jpg",
           "channel": "Kadir Gümüş"
-        },
-        {
-          "id": "YJr47c_81PA",
-          "title": "9. SINIF - TÜRK DİLİ VE EDEBİYATI - 1. DÖNEM 1. YAZILI - FULL TEKRAR (1. TEMA) (KADİR GÜMÜŞ)",
-          "url": "https://www.youtube.com/watch?v=YJr47c_81PA",
-          "thumbnail": "https://i.ytimg.com/vi/YJr47c_81PA/hqdefault.jpg",
-          "channel": "Kadir Gümüş"
-        },
-        {
-          "id": "FWooVrzgbwk",
-          "title": "11. SINIF - TÜRK DİLİ VE EDEBİYATI - 1. DÖNEM 1. YAZILI - FULL TEKRAR (1. TEMA) (KADİR GÜMÜŞ)",
-          "url": "https://www.youtube.com/watch?v=FWooVrzgbwk",
-          "thumbnail": "https://i.ytimg.com/vi/FWooVrzgbwk/hqdefault.jpg",
-          "channel": "Kadir Gümüş"
         }
       ],
-      "refreshedAt": "2027-01-01T10:16:49.840Z"
+      "refreshedAt": "2027-01-02T09:40:35.845Z"
     },
     "Aker Kartal": {
       "name": "Aker Kartal",
@@ -10292,7 +10124,7 @@
           "channel": "Aker Kartal"
         }
       ],
-      "refreshedAt": "2027-01-01T10:16:51.541Z"
+      "refreshedAt": "2027-01-02T09:40:38.055Z"
     },
     "Deniz Hoca": {
       "name": "Deniz Hoca",
@@ -10305,7 +10137,7 @@
         "Edebiyat"
       ],
       "archiveIndex": "media/my-teachers/deniz-hoca/index.json",
-      "videoCount": 2371,
+      "videoCount": 2375,
       "playlistCount": 78,
       "archiveComplete": true,
       "playlists": [
@@ -11140,6 +10972,34 @@
       ],
       "videos": [
         {
+          "id": "8LMmrTCiMvU",
+          "title": "11.Sınıf Edebiyat 1.Dönem 2.Yazılı Soruları / OYSS / 1.Prova",
+          "url": "https://www.youtube.com/watch?v=8LMmrTCiMvU",
+          "thumbnail": "https://i.ytimg.com/vi/8LMmrTCiMvU/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
+          "id": "Uv2oT51mey4",
+          "title": "10.Sınıf Edebiyat 1.Dönem 2.Yazılı Soruları / OYSS / 1.Prova",
+          "url": "https://www.youtube.com/watch?v=Uv2oT51mey4",
+          "thumbnail": "https://i.ytimg.com/vi/Uv2oT51mey4/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
+          "id": "GNAHYKxwzwE",
+          "title": "9.Sınıf Edebiyat 1.Dönem 2.Yazılı Soruları / OYSS / 1.Prova",
+          "url": "https://www.youtube.com/watch?v=GNAHYKxwzwE",
+          "thumbnail": "https://i.ytimg.com/vi/GNAHYKxwzwE/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
+          "id": "bKg7DAQz3Ps",
+          "title": "2028 YKS Türkçe Testinde Neler Değişecek?",
+          "url": "https://www.youtube.com/watch?v=bKg7DAQz3Ps",
+          "thumbnail": "https://i.ytimg.com/vi/bKg7DAQz3Ps/hqdefault.jpg",
+          "channel": "Deniz Hoca"
+        },
+        {
           "id": "w0nFVifZqIo",
           "title": "CUMHURİYET DÖNEMİ ROMANI 1 +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 12.Gün",
           "url": "https://www.youtube.com/watch?v=w0nFVifZqIo",
@@ -11194,37 +11054,9 @@
           "url": "https://www.youtube.com/watch?v=RIdjM1ONWeg",
           "thumbnail": "https://i.ytimg.com/vi/RIdjM1ONWeg/hqdefault.jpg",
           "channel": "Deniz Hoca"
-        },
-        {
-          "id": "DTrUytWKptM",
-          "title": "9.Sınıf 1.Dönem 2.Yazılı FULL TEKRAR / Maarif Modeli",
-          "url": "https://www.youtube.com/watch?v=DTrUytWKptM",
-          "thumbnail": "https://i.ytimg.com/vi/DTrUytWKptM/hqdefault.jpg",
-          "channel": "Deniz Hoca"
-        },
-        {
-          "id": "rV0KOQn70UA",
-          "title": "DİVAN SANATÇILARI +3 NET / 15 Günde AYT Edebiyat Kampı 2027 / 7.Gün",
-          "url": "https://www.youtube.com/watch?v=rV0KOQn70UA",
-          "thumbnail": "https://i.ytimg.com/vi/rV0KOQn70UA/hqdefault.jpg",
-          "channel": "Deniz Hoca"
-        },
-        {
-          "id": "AT6xqpaNbdk",
-          "title": "DİVAN EDEBİYATI +1 NET / 15 Günde AYT Edebiyat Kampı 2027 / 6.Gün",
-          "url": "https://www.youtube.com/watch?v=AT6xqpaNbdk",
-          "thumbnail": "https://i.ytimg.com/vi/AT6xqpaNbdk/hqdefault.jpg",
-          "channel": "Deniz Hoca"
-        },
-        {
-          "id": "IcEzciIvwh4",
-          "title": "10.SINIF TÜRKÇE BAĞLAM TEMELLİ SORU VE ÇÖZÜMLERİ / 2.Tema Kelimelerin Ritmi",
-          "url": "https://www.youtube.com/watch?v=IcEzciIvwh4",
-          "thumbnail": "https://i.ytimg.com/vi/IcEzciIvwh4/hqdefault.jpg",
-          "channel": "Deniz Hoca"
         }
       ],
-      "refreshedAt": "2027-01-01T10:17:19.985Z"
+      "refreshedAt": "2027-01-02T09:41:14.508Z"
     }
   }
 }
